@@ -20,6 +20,9 @@ academic_date: Mar 2026
 academic_date_label: Publication month
 academic_sort: '2026-03-01'
 academic_year: '2026'
+citation_venue: "Procedia Computer Science"
+volume: "278"
+pages: "1202–1209"
 ---
 The work combines blockchain, data quality and semantic enrichment in a healthcare data management framework.
 

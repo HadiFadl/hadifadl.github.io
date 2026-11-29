@@ -9,5 +9,6 @@ tags:
   - data quality
   - context awareness
 subtitle: Tech Blog
+type: article
 ---
 In this article, I will briefly discuss how context awareness can be applied in different life sectors such as education, religion, and others.

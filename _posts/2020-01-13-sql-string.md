@@ -10,5 +10,6 @@ tags:
   - data types
   - sql server
 subtitle: SQL Shack
+type: article
 ---
 This article is a supplement to the previously published article, An overview of SQL String Functions . This time, we will describe another bunch of SQL string functions used in SQL Server.

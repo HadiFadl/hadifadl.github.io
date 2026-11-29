@@ -8,5 +8,6 @@ external_url: 'https://www.sqlshack.com/data-access-modes-in-ssis-ole-db-destina
 tags:
   - ssis
 subtitle: SQL Shack
+type: article
 ---
 This article compares the SSIS OLE DB Destination SQL command with the “Table or View” data access mode

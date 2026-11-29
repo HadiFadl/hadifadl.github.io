@@ -9,5 +9,6 @@ tags:
   - sql server
   - ssis
 subtitle: MSSQLTips.com
+type: article
 ---
 This article provides more than 50 questions that can be used within an SSIS job interview.

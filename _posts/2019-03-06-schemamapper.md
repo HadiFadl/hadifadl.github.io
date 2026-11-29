@@ -10,5 +10,6 @@ tags:
   - schema Mapping
   - data integration
 subtitle: Tech Blog
+type: announcement
 ---
 SchemaMapper is a C# data integration class library that facilitates data import process from external sources having different schema definitions.

@@ -10,5 +10,6 @@ tags:
   - sql server
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 How to split a comma seperated value passed as a parameter to an SQL Command used in the SSIS OLE DB Source when the database does not support STRING_SPLIT() system function?

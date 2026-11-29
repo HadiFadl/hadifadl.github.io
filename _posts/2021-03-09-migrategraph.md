@@ -10,5 +10,6 @@ tags:
   - graph database
   - neo4j
 subtitle: SQL Shack
+type: article
 ---
 This article provides a step-by-step guide for migrating SQL Server graph databases to Neo4j using C#.

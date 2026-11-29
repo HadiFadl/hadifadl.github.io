@@ -11,5 +11,6 @@ tags:
   - sql server
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 This answer explains how to to loop over multiple flat files and insert them into seperate SQL Server tables.

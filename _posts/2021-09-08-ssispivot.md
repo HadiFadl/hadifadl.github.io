@@ -8,5 +8,6 @@ external_url: 'https://www.sqlshack.com/ssis-pivot-transformations-vs-unpivot-tr
 tags:
   - ssis
 subtitle: SQL Shack
+type: article
 ---
 This article explains the SSIS pivot transformation and how it differs from the unpivot transformation.

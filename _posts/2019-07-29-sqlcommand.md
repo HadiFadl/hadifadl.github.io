@@ -9,5 +9,6 @@ tags:
   - c#
   - sql
 subtitle: Data Developers
+type: article
 ---
 How can I extract all objects mentioned in a SQL Command using C#?

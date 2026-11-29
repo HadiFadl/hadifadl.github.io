@@ -1,3 +1,7 @@
+# Hadi Fadlallah — Personal website
+
+Custom Jekyll portfolio. See [CONTENT-GUIDE.md](CONTENT-GUIDE.md) for adding posts and [MIGRATION-NOTES.md](MIGRATION-NOTES.md) for deployment and verification notes. Original theme documentation follows.
+
 [![](https://i.imgur.com/zNBkzj1.png)](https://beautifuljekyll.com/plans/)
 
 # Beautiful Jekyll

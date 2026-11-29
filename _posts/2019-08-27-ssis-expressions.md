@@ -9,5 +9,6 @@ tags:
   - ssis
   - expressions
 subtitle: SQL Shack
+type: article
 ---
 In this article, I will first give an introduction about SSIS expressions, then I will describe briefly the Expression Task and how to Evaluate a variable as expression. Then I will do a comparison between these two features to illustrate the similarities and differences between them.

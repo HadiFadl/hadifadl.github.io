@@ -10,5 +10,6 @@ tags:
   - graph database
   - neo4j
 subtitle: SQL Shack
+type: article
 ---
 This article is an extension of the previsouly published article "Migrating SQL Server graph databases to Neo4j", where we will explain how to export the supported indexes and constraints from SQL Server to the Neo4j graph database.

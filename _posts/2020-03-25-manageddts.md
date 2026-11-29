@@ -12,5 +12,6 @@ tags:
   - ssis
   - sql server
 subtitle: SQL Shack
+type: article
 ---
 In this article, we will first illustrate how to create, save and execute SSIS packages using ManagedDTS in C#, then we will do a small comparison with Biml.

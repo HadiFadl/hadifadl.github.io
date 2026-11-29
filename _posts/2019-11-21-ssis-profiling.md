@@ -10,6 +10,7 @@ tags:
   - sql server
   - data profiling
 subtitle: SQL Shack
+type: article
 ---
 The Data Profiling task in SSIS is an important task that can be used to assess the quality of data sources. Unfortunately, this component is not widely used by many business intelligence developers.
 

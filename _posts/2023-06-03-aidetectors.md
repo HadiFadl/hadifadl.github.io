@@ -9,5 +9,6 @@ tags:
   - chatgpt
   - AI content detectors
 subtitle: Tech Blog
+type: article
 ---
 In this article, we will examine the effectiveness of several popular AI detectors by subjecting them to a human-written paragraph and an AI-generated text. Subsequently, we will analyze and discuss the outcomes obtained from these tests.

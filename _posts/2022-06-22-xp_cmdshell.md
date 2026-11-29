@@ -8,5 +8,6 @@ external_url: 'https://www.sqlshack.com/xp_cmdshell-and-sp_xp_cmdshell_proxy_acc
 tags:
   - sql server
 subtitle: SQL Shack
+type: article
 ---
 This article explains the xp_cmdshell and sp_xp_cmdshell_proxy_account system stored procedures in SQL Server and how developers can use them to execute Windows commands.

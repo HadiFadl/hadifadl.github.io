@@ -9,5 +9,6 @@ tags:
   - chatgpt
   - prompt engineering
 subtitle: Tech Blog
+type: article
 ---
 In this article, we will be asking several questions about prompt engineering. It is worth noting that while ChatGPT has been trained over a vast amount of data up to 2021, prompt engineering has only recently become a buzzword in 2023.

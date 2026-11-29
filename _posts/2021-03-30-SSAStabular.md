@@ -10,5 +10,6 @@ tags:
   - ssas
   - tabular
 subtitle: SQL Shack
+type: article
 ---
 This article will explain how to use the Business Intelligence Markup Language to create an SSAS tabular model.

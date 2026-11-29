@@ -10,5 +10,6 @@ tags:
   - olap
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 Explaining the contents hierarchy of the SSAS multidimensional cube data directory.

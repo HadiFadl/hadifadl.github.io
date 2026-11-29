@@ -13,7 +13,9 @@ layout: null
     <link>{{ '' | absolute_url }}</link>
     <atom:link href="{{ 'feed.xml' | absolute_url }}" rel="self" type="application/rss+xml" />
     {% assign excerpt_length = site.excerpt_length | default: 50 %}
-    {% for post in site.posts limit:20 %}
+    {% assign feed_count = 0 %}
+    {% for post in site.posts %}
+    {% unless post.show_in_news == false %}
       <item>
         <title>{{ post.title | strip_html | xml_escape }}</title>
         <description>
@@ -24,6 +26,9 @@ layout: null
         <link>{{ post.url | absolute_url }}</link>
         <guid isPermaLink="true">{{ post.url | absolute_url }}</guid>
       </item>
+      {% assign feed_count = feed_count | plus: 1 %}
+      {% if feed_count == 20 %}{% break %}{% endif %}
+      {% endunless %}
     {% endfor %}
   </channel>
 </rss>

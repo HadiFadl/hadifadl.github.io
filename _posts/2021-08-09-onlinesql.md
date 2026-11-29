@@ -9,5 +9,6 @@ tags:
   - sql
   - tsql
 subtitle: SQL Shack
+type: article
 ---
 This article will mention some of the most popular free SQL online compilers that help developers debug and test their SQL code without installing an SQL instance locally or buying one on the cloud.

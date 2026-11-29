@@ -10,6 +10,8 @@ tags:
   - tsql
   - books
 subtitle: Stack Overflow
+type: recognition
+credential_image: /assets/img/screenshot-book-contribution.jpg
 ---
 I just discovered that I’m listed as a contributor in two published books on Microsoft SQL Server:
 

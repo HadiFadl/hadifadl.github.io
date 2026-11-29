@@ -10,5 +10,6 @@ tags:
   - csv
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 Handling NUL (\x00) value in flat files using SQL Server Integration Services.

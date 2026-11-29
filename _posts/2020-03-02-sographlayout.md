@@ -10,5 +10,6 @@ tags:
   - c#
   - ssis
 subtitle: Stack Overflow
+type: article
 ---
 What is the SSIS package GraphLayout? Is it readable in programmatically generated SSIS package?

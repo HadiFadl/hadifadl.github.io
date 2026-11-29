@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /onlinecourses/
 title: Online Courses
 subtitle: Completed online courses certificates
 ---

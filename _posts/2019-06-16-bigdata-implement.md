@@ -10,6 +10,7 @@ tags:
   - data engineering
   - tds
 subtitle: Towards Data Science
+type: article
 ---
 From many years, “Big Data” has become widespread and trendy. The Big Data technologies started to fill the gap between the traditional data technologies (RDBMS, File systems … ) and the high evolution of the data and business needs.
 While implementing these technologies is a must for many large-scale organization to ensure the business continuity, many organization are aiming to adopt these technologies without really knowing if they can improve their business.

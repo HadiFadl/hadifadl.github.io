@@ -10,5 +10,6 @@ tags:
   - ssis
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 A step-by-step guide to extract hyperlinks from excel files and store them into SQL Server using SSIS

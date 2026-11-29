@@ -10,5 +10,6 @@ tags:
   - sp_executesql
   - sql server
 subtitle: SQL Shack
+type: article
 ---
 This article explains how to use the sp_executesql system stored procedure to run static and dynamic SQL queries and how to pass input and output parameters while using it.

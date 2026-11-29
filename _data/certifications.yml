@@ -1,0 +1,68 @@
+- title: ACM Certified Reviewer
+  year: '2026'
+  note: Listed in CV
+  image: /assets/img/avatar-certificate.jpg
+- title: Elsevier Certified Peer Reviewer
+  year: '2026'
+  note: Listed in CV
+  image: /assets/img/avatar-certificate.jpg
+- title: QuerySurge Certified BI Report Tester
+  year: '2024'
+  note: Listed in CV
+  image: /assets/img/avatar-certificate.jpg
+- title: KNIME Analytics Platform L1
+  year: '2024'
+  note: Listed in CV
+  image: /assets/img/avatar-certificate.jpg
+- title: HackerRank SQL (Advanced) skill assessment
+  score: 100% (2/2)
+  image: /assets/certificate/HackerRank_AdvancedSQL.jpg
+  year: '2022'
+- title: Certified DevOps for Data Tester
+  score: 90% (45/50)
+  image: /assets/certificate/CertifiedDevOpsforDataTester_Badge.jpg
+  year: '2022'
+- title: QuerySurge Certified ETL Tester
+  score: 84% (42/50)
+  image: /assets/certificate/CertifiedETLTester_Badge.jpg
+  year: '2022'
+- title: Redis Certified Developer
+  score: 81.14% (568/700)
+  image: /assets/certificate/Redis_CertifiedDeveloper_44725023.jpg
+  year: '2022'
+- title: HackerRank SQL (Intermediate) skill assessment
+  year: '2022'
+  note: Listed in CV
+  image: /assets/img/avatar-certificate.jpg
+- title: HackerRank SQL (Basic) skill assessment
+  year: '2022'
+  note: Listed in CV
+  image: /assets/img/avatar-certificate.jpg
+- title: C100DEV - MongoDB Certified Developer Associate Exam
+  score: 84.33% (506/600)
+  image: /assets/certificate/MongoDB_137942193.jpg
+  year: '2021'
+- title: Neo4j Graph Data Science Certified
+  score: 82.8% (48/58)
+  image: /assets/certificate/Neo4jGraphDataScience.jpg
+  year: '2021'
+- title: Neo4j 4.0 Certified
+  score: 82.7%  (43/52)
+  image: /assets/certificate/Neo4j 4.png
+  year: '2021'
+- title: ArangoDB Certified Professional
+  score: 89.5% (51/57)
+  image: /assets/certificate/ArangoDB CP.png
+  year: '2021'
+- title: Neo4j Certification
+  score: 85.3%  (82/102)
+  image: /assets/certificate/Neo4j CP.png
+  year: '2021'
+- title: DataCamp Data Analyst with Python
+  year: '2019'
+  note: Listed in CV
+  image: /assets/img/avatar-certificate.jpg
+- title: DataCamp Python Programmer
+  year: '2018'
+  note: Listed in CV
+  image: /assets/img/avatar-certificate.jpg

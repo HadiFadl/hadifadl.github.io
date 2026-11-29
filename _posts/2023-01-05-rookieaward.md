@@ -7,6 +7,7 @@ image: /assets/img/avatar-announcement.jpg
 tags:
   - awards
 subtitle: MSSQLTips.com
+type: announcement
 ---
 
 Dear Audience, 2022 was my first year as a [contributing author for MSSQLTips.com](https://www.mssqltips.com/sqlserverauthor/412/hadi-fadlallah/?utm_source=HadiFadlallah). I have written an article series (6 articles) named "SSIS Bad Habits" where I explained several bad practices that decrease the SSIS packages performance.

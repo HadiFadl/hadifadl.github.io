@@ -10,6 +10,7 @@ tags:
   - ssis
   - mongodb
 subtitle: MSSQLTips.com
+type: article
 ---
 This article gives an overview of the approaches to migrating SQL Server data to a MongoDB database.
 

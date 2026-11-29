@@ -9,5 +9,6 @@ tags:
   - ssis
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 A solution for retrieving the SSIS packages metadata without installing SQL Server nor Integration Services.

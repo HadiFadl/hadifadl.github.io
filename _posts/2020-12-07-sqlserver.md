@@ -9,5 +9,6 @@ tags:
   - big data
   - sql server
 subtitle: Tech Blog
+type: article
 ---
 This article will briefly mention nine features added starting SQL Server 2008 that make SQL Server more than a traditional database management system.

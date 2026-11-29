@@ -8,5 +8,6 @@ external_url: 'https://www.sqlshack.com/an-overview-of-the-sql-server-isnumeric-
 tags:
   - sql server
 subtitle: SQL Shack
+type: article
 ---
 This article gives an overview of the SQL Server ISNUMERIC built-in system function. It explains how to use this function, illustrates its limitations, and provides some alternatives.

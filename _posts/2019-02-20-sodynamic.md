@@ -9,5 +9,6 @@ tags:
   - ssis
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 Some ideas for to develop a dynamic approach fr mapping input and output columns automatically in SSIS data import operations.

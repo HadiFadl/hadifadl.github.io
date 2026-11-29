@@ -27,12 +27,6 @@ subtitle: Completed online courses certificates
 
 -------------------------------------------
 
-<a href="https://www.learnquest.cz/"><img src="/assets/img/websites/LearnQuest.png" height="45pt" /></a>
-
-- [Cloud Computing Basics (Cloud 101)](https://coursera.org/share/89922b82bcce31e424fdb05a41dffb0d)
-
--------------------------------------------
-
 <a href="https://university.mongodb.com/"><img src="/assets/img/websites/mongodbuniversity.png" height="45pt" /></a>
 
 - [M001: MongoDB Basics](https://university.mongodb.com/course_completion/58cd2549-a304-4af6-870a-3078565cb01b?utm_source=copy&utm_medium=social&utm_campaign=university_social_sharing)
@@ -57,23 +51,6 @@ subtitle: Completed online courses certificates
 - [Using a Machine Learning Workflow for Link Prediction](https://graphacademy.neo4j.com/training/certificates/6bb553e9411a76c2a87d0d2bc45c330dbd98a132c05d2e2ddb54096e82a636bf.pdf)
 
 -----------------
-<a href="https://www.colorado.edu/"><img src="/assets/img/websites/colorado.PNG" width="320pt" height="60pt" /></a>
-
-- [ Clinical Data Models and Data Quality Assessments](https://www.coursera.org/account/accomplishments/certificate/WGV5V3D4F3TV)
-
------------------
-<a href="https://www.ucdavis.edu/"><img src="/assets/img/websites/ucdavis.jpg" width="200pt" height="60pt" /></a>
-
-- [Healthcare Data Quality and Governance](https://www.coursera.org/account/accomplishments/verify/XTQ9T2JX7T3B)
-
------------------
-
-<a href="https://online.stanford.edu/"><img src="/assets/img/websites/stanfordonline_logo.png" width="260pt" height="60pt" /></a>
-
-- [Machine Learning](https://www.coursera.org/account/accomplishments/verify/EAKTMGVS9WGE)
-
------------------
-
 <a href="https://developers.facebook.com/developercircles/"><img src="/assets/img/websites/FacebookDeveloperCirclesHero.jpg" width="260pt" height="60pt" /></a>
 
 - [Data Science and Machine Learning](https://courses.edraak.org/certificates/64d173fcaa1d41d1bf3e2c36f58b526d)

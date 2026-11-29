@@ -113,6 +113,6 @@ The original theme's files are retained where not replaced. The new site uses na
 ## Academic dates
 Keep `date` as the website announcement date (and keep existing URLs). Set `academic_date` to the verified display date or range, `academic_date_label` to its meaning (e.g. Published online, Conference dates, Review completed, Invited), `academic_year` to the year, and `academic_sort` to an ISO date used only for ordering. For year/month-only dates, use a representative sort date, never display it as an exact date. Do not use conference dates as invitation or review dates.
 
-Coursera programs are in `_data/coursera_professional.yml`; individual courses in `_data/coursera_courses.yml`. Add credential links and dates when verified.
+Coursera professional certificate programs are in `_data/coursera_professional.yml`. Add credential links and dates when verified.
 
 Use a bibliographic publication year for `academic_year`; service entries may instead use conference edition year. For unknown review years use `Not specified` and an internal sort key of `0000-01-01`. Do not display internal sort keys. Historical CV imports are hidden from news.

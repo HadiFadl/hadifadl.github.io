@@ -3,12 +3,13 @@
   image: /assets/img/avatar-certificate.jpg
 - title: Elsevier Certified Peer Reviewer
   year: '2026'
+  issued: "June 1, 2026"
   image: /assets/img/avatar-certificate.jpg
 - title: QuerySurge Certified BI Report Tester
   year: '2024'
   image: /assets/img/avatar-certificate.jpg
   url: "https://www.credly.com/badges/f2004566-2095-43b1-abf3-9db08facce37"
-- title: KNIME Analytics Platform L1
+- title: KNIME Basic Proficiency in KNIME Analytics Platform
   year: '2024'
   image: /assets/img/avatar-certificate.jpg
   url: "https://www.credly.com/badges/9c49d983-5458-47e6-8a95-093f8008e8ee/public_url"
@@ -21,6 +22,7 @@
   score: 90% (45/50)
   image: /assets/certificate/CertifiedDevOpsforDataTester_Badge.jpg
   year: '2022'
+  issued: "November 20, 2022"
   url: "https://www.credly.com/badges/25f15728-5db9-4b7a-a9ec-504fff014a9a"
 - title: QuerySurge Certified ETL Tester
   score: 84% (42/50)
@@ -31,14 +33,6 @@
   image: /assets/certificate/Redis_CertifiedDeveloper_44725023.jpg
   year: '2022'
   url: "https://www.credential.net/41f7f372-3729-40c3-8ba6-1daa6e572576#acc.BMNnQzlJ"
-- title: HackerRank SQL (Intermediate) skill assessment
-  year: '2022'
-  image: /assets/img/avatar-certificate.jpg
-  url: "https://www.hackerrank.com/certificates/dd95cb9a2ef5"
-- title: HackerRank SQL (Basic) skill assessment
-  year: '2022'
-  image: /assets/img/avatar-certificate.jpg
-  url: "https://www.hackerrank.com/certificates/1664f2e81104"
 - title: C100DEV - MongoDB Certified Developer Associate Exam
   score: 84.33% (506/600)
   image: /assets/certificate/MongoDB_137942193.jpg
@@ -62,11 +56,17 @@
   image: /assets/certificate/Neo4j CP.png
   year: '2021'
   url: "https://graphacademy.neo4j.com/c/352d58ad-b60a-46bb-9dbf-684ed5f858be"
-- title: DataCamp Data Analyst with Python
+- title: Beirut AI Bootcamp — Certificate of Completion
+  year: '2021'
+  issued: January 29, 2021
+  image: /assets/img/avatar-certificate.jpg
+- title: DataCamp Data Analyst in Python
   year: '2019'
+  issued: "June 26, 2019"
   image: /assets/img/avatar-certificate.jpg
   url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/992afaf2faf8f41681fd8bd0430b4d354221f3b4"
-- title: DataCamp Python Programmer
+- title: DataCamp Python Developer
   year: '2018'
+  issued: "March 15, 2018"
   image: /assets/img/avatar-certificate.jpg
   url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/bc114332e5a40c4329c028994be45c8a6b69915b"

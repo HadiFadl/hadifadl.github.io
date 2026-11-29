@@ -19,4 +19,4 @@ academic_date: '2026'
 academic_date_label: Preprint year
 academic_sort: '2026-01-01'
 ---
-SSRN preprint listed in the November 2026 CV. Not represented as a peer-reviewed publication.
+A benchmark and evaluation framework for autonomous, context-aware data quality assessment.

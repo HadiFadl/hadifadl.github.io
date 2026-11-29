@@ -9,11 +9,10 @@ show_in_news: false
 tags:
 - academic service
 role: Reviewer
-status: Reported in CV
-subtitle: Conference / workshop peer review
+subtitle: Workshop peer review · FiCloud 2025
 academic_year: '2025'
 academic_date: '2025'
 academic_date_label: Conference edition
 academic_sort: '2025-01-01'
 ---
-Peer-review service listed in the November 2026 CV. Exact review dates are not supplied. Conference edition years are not review completion dates.
+

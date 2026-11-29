@@ -31,6 +31,3 @@ Thanks to MSSQLTips.com, Greg Robidoux, and everyone who voted, shared, or refer
 Sincerely,
 
 Hadi
-
-
-The award recognizes 2022 contributions. This website announcement is dated February 10, 2023; the November 2026 CV lists March 2023. The exact award date requires confirmation.

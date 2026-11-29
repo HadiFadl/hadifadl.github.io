@@ -26,7 +26,4 @@ This work addresses the conversion of context-aware quality assessment plans int
 
 **Source:** [IEEE MENACOMM 2026](https://doi.org/10.1109/MENACOMM69507.2026.11532924).
 
-*The academic date shown above is separate from the website post date.*
-
-
-Conference dates: May 12–14, 2026. Exact online publication date not independently established.
+Conference dates: May 12–14, 2026.

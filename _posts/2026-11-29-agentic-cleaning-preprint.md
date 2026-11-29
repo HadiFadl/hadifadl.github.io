@@ -21,10 +21,8 @@ academic_date_label: Preprint posted
 academic_sort: '2026-08-01'
 academic_year: '2026'
 ---
-Preprint record indexed by DBLP. This entry is not represented as a peer-reviewed publication.
+An experimental study of the capabilities and trade-offs of agentic data cleaning without a clean reference.
 
 **Authors:** Hadi Fadlallah
 
 **Source:** [arXiv (2026)](https://arxiv.org/abs/2608.14765).
-
-*The academic date shown above is separate from the website post date.*

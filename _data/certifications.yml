@@ -1,17 +1,17 @@
 - title: ACM Certified Reviewer
   year: '2026'
-  image: /assets/img/avatar-certificate.jpg
+  image: /assets/certificate/acm-certified-reviewer.jpg
 - title: Elsevier Certified Peer Reviewer
   year: '2026'
   issued: "June 1, 2026"
-  image: /assets/img/avatar-certificate.jpg
+  image: /assets/certificate/elsevier-certified-peer-reviewer.jpg
 - title: QuerySurge Certified BI Report Tester
   year: '2024'
   image: /assets/img/avatar-certificate.jpg
   url: "https://www.credly.com/badges/f2004566-2095-43b1-abf3-9db08facce37"
 - title: KNIME Basic Proficiency in KNIME Analytics Platform
   year: '2024'
-  image: /assets/img/avatar-certificate.jpg
+  image: /assets/certificate/knime-basic-proficiency.jpg
   url: "https://www.credly.com/badges/9c49d983-5458-47e6-8a95-093f8008e8ee/public_url"
 - title: HackerRank SQL (Advanced) skill assessment
   score: 100% (2/2)
@@ -20,7 +20,7 @@
   url: "https://www.hackerrank.com/certificates/8d20eb7d4595"
 - title: Certified DevOps for Data Tester
   score: 90% (45/50)
-  image: /assets/certificate/CertifiedDevOpsforDataTester_Badge.jpg
+  image: /assets/certificate/querysurge-devops-data-tester.jpg
   year: '2022'
   issued: "November 20, 2022"
   url: "https://www.credly.com/badges/25f15728-5db9-4b7a-a9ec-504fff014a9a"
@@ -59,14 +59,14 @@
 - title: Beirut AI Bootcamp — Certificate of Completion
   year: '2021'
   issued: January 29, 2021
-  image: /assets/img/avatar-certificate.jpg
+  image: /assets/certificate/beirut-ai-bootcamp.jpg
 - title: DataCamp Data Analyst in Python
   year: '2019'
   issued: "June 26, 2019"
-  image: /assets/img/avatar-certificate.jpg
+  image: /assets/certificate/datacamp-data-analyst-python.jpg
   url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/992afaf2faf8f41681fd8bd0430b4d354221f3b4"
 - title: DataCamp Python Developer
   year: '2018'
   issued: "March 15, 2018"
-  image: /assets/img/avatar-certificate.jpg
+  image: /assets/certificate/datacamp-python-developer.jpg
   url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/bc114332e5a40c4329c028994be45c8a6b69915b"

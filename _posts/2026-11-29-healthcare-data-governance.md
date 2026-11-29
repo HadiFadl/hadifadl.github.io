@@ -26,5 +26,3 @@ The work combines blockchain, data quality and semantic enrichment in a healthca
 **Authors:** Rima Kilany Chamoun; Aya Ayoubi; Rita Azzi; Hadi Fadlallah
 
 **Source:** [Procedia Computer Science, volume 278 (HCist 2025 proceedings)](https://doi.org/10.1016/j.procs.2026.03.101).
-
-*The academic date shown above is separate from the website post date.*

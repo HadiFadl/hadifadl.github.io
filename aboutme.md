@@ -36,7 +36,7 @@ subtitle: Assistant Professor and Data Professional
 
 ## Professional experience
 
-- **Diraya** — Data consultant, December 2024–present (as of November 2026); data engineer, August–December 2024.
+- **Diraya** — Data consultant, December 2024–present; data engineer, August–December 2024.
 - **Cog Developers** — Data consultant, July 2024–July 2025.
 - **BrainKets** — Data consultant, July 2023–June 2024.
 - **Munchy Bytes Software Solutions** — Data engineer and BI developer, October 2014–August 2024.

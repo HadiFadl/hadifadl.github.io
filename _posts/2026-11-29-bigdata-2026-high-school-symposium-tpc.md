@@ -9,11 +9,11 @@ show_in_news: false
 tags:
 - academic service
 role: TPC member
-status: Reported in CV
 subtitle: Technical program committee
 academic_year: '2026'
 academic_date: '2026'
 academic_date_label: Conference edition
 academic_sort: '2026-01-01'
+external_url: https://bigdataieee.org/BigData2026/organization/program-committee/
 ---
-Academic service listed in the November 29, 2026 CV. Exact invitation, appointment or review completion dates are not specified. Conference edition years are not completion dates.
+

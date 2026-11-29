@@ -26,7 +26,4 @@ This study examines how temporal evidence supports LLM-assisted decisions about 
 
 **Source:** [IEEE ICONET 2026](https://doi.org/10.1109/ICONET71383.2026.11794620).
 
-*The academic date shown above is separate from the website post date.*
-
-
-Conference dates: Oct 15–16, 2026. Exact online publication date not independently established.
+Conference dates: Oct 15–16, 2026.

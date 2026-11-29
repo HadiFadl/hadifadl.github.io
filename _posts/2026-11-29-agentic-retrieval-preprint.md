@@ -20,10 +20,8 @@ academic_date_label: Preprint posted
 academic_sort: '2026-06-01'
 academic_year: '2026'
 ---
-Preprint record indexed by DBLP. This entry is not represented as a peer-reviewed publication.
+A retrieval-based agentic framework for autonomous, context-aware data quality assessment.
 
 **Authors:** Hadi Fadlallah; Ibrahim Dhaini; Fatima Mubarak; Rima Kilany
 
 **Source:** [arXiv (2026)](https://arxiv.org/abs/2606.13692).
-
-*The academic date shown above is separate from the website post date.*

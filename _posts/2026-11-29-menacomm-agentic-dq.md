@@ -26,7 +26,4 @@ This work explores an agentic AI approach to context-aware and autonomous data q
 
 **Source:** [IEEE MENACOMM 2026](https://doi.org/10.1109/MENACOMM69507.2026.11532938).
 
-*The academic date shown above is separate from the website post date.*
-
-
-Conference dates: May 12–14, 2026. IEEE Xplore records May 27, 2026 as the date added.
+Conference dates: May 12–14, 2026.

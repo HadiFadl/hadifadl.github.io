@@ -8,5 +8,6 @@ external_url: 'https://www.mssqltips.com/sqlservertip/8126/power-bi-to-visualize
 tags:
   - power bi
 subtitle: MSSQLTips.com
+type: article
 ---
 In a previous tip, we provided a data profiling script for SQL Server to collect information. The script was intended to collect information about the structure and data in a specific database. Still, the large number of columns in the result table made it harder to investigate and analyze the output.

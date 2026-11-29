@@ -9,5 +9,6 @@ tags:
   - ssrs
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 Trying to fix out the date time format issue in SQL Server Reporting Services.

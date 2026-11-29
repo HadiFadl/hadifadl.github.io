@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /workshops/
 title: Attended Workshops
 subtitle: Attended workshops and training courses certificates
 ---

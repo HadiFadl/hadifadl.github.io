@@ -7,6 +7,9 @@
 
 # Name of website
 title: "Hadi Fadlallah"
+url: "https://hadifadl.github.io"
+baseurl: ""
+description: "Research, data engineering, data quality and technical writing."
 
 # Your name to show in the footer
 author: Hadi Fadlallah
@@ -15,19 +18,12 @@ author: Hadi Fadlallah
 
 navbar-links:
   Home: /
-  # Subscribe: "https://mailchi.mp/7449c258ba46/subscribe-to-thedataengineerblog"
-  Articles / Slides:
-  - Published Series: "series"
-  - SQL Shack: "https://www.sqlshack.com/author/hadi/"
-  - MSSQLTips.com: "https://www.mssqltips.com/sqlserverauthor/412/hadi-fadlallah/?utm_source=HadiFadlallah"
-  - Medium: "https://hadi-fadlullah.medium.com/"
-  - Data Developers: "https://data-dev.blogspot.com"
-  - Slideshare: "https://slideshare.net/HadiFad"
-  - DBLP: https://dblp.uni-trier.de/pid/239/6719.html
-  - Scopus: https://www.scopus.com/authid/detail.uri?authorId=57209104361
-  Tags: "tags"
-  About Me: "aboutme"
-  
+  Research: /research/
+  Articles: /articles/
+  Certifications & Awards: /certification/
+  News: /news/
+  About: /aboutme/
+
 # --- Logo --- #
 
 # Image to show in the navigation bar - works best with a square image
@@ -212,11 +208,10 @@ date_format: "%B %-d, %Y"
 # --- You don't need to touch anything below here (but you can if you want) --- #
 
 # Output options (more information on Jekyll's site)
-timezone: "Lebanon/Beirut"
+timezone: "Asia/Beirut"
 markdown: kramdown
 highlighter: rouge
 permalink: /:year-:month-:day-:title/
-paginate: 25
 
 kramdown:
   input: GFM
@@ -247,9 +242,12 @@ exclude:
   - README.md
   - screenshot.png
   - docs/
+  - CONTENT-GUIDE.md
+  - MIGRATION-NOTES.md
+  - Appraisals
+  - beautiful-jekyll-theme.gemspec
 
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
 
 # Beautiful Jekyll / Dean Attali

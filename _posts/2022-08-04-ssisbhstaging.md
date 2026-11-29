@@ -9,5 +9,6 @@ tags:
   - sql server
   - ssis
 subtitle: MSSQLTips.com
+type: article
 ---
 This article explains when databases are not suitable for data staging and what formats SSIS developers should use to stage their data when ETL jobs are developed using SQL Server Integration Services.

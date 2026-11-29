@@ -9,5 +9,6 @@ tags:
   - hadoop
   - ssis
 subtitle: SQL Shack
+type: article
 ---
 In this article, we will give a brief introduction of Hadoop and how it is integrated with SQL Server. Then, we will illustrate how to connect to the Hadoop cluster on-premises using the SSIS Hadoop connection manager and the related tasks.

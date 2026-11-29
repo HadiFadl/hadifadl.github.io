@@ -9,5 +9,6 @@ tags:
   - sql server
   - ssis
 subtitle: MSSQLTips.com
+type: article
 ---
 This tutorial explains the main cause of the performance problem faced while merging different data sources in SQL Server Integration Services and provides a few alternatives.

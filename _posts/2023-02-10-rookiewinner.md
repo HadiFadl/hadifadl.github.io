@@ -1,14 +1,19 @@
 ---
 layout: post
-title: 'MSSQLTips Rookie of the year winner'
+title: MSSQLTips 2022 Rookie of the Year
 published: true
 date: '2023-02-10'
 image: /assets/img/avatar-award.jpg
 tags:
-  - awards
+- awards
 subtitle: MSSQLTips.com
+type: award
+credential_image: /assets/certificate/Hadi_2022RookieoftheYear.jpg
+academic_year: '2023'
+academic_date: '2023'
+academic_date_label: Award recognition
+academic_sort: '2023-02-10'
 ---
-
 I am very thankful for being awarded the MSSQLTips.com Rookie of the year. I am pleased that this award was based on the [SSIS Bad Habits article series](/series) I published in 2022. A special thanks to Jeremy Kadlec, who encouraged me to complete this article series before the end of the year.
 
 <p align="center">
@@ -26,3 +31,6 @@ Thanks to MSSQLTips.com, Greg Robidoux, and everyone who voted, shared, or refer
 Sincerely,
 
 Hadi
+
+
+The award recognizes 2022 contributions. This website announcement is dated February 10, 2023; the November 2026 CV lists March 2023. The exact award date requires confirmation.

@@ -1,0 +1,14 @@
+- name: Google Scholar
+  url: https://scholar.google.com/citations?user=X-tjT_EAAAAJ&hl=en
+- name: DBLP
+  url: https://dblp.uni-trier.de/pid/239/6719.html
+- name: Scopus
+  url: https://www.scopus.com/authid/detail.uri?authorId=57209104361
+- name: ORCID
+  url: https://orcid.org/0000-0003-1160-5980
+- name: LinkedIn
+  url: https://www.linkedin.com/in/hadi-fadlallah/
+- name: GitHub
+  url: https://github.com/hadifadl
+- name: Stack Overflow
+  url: https://stackoverflow.com/users/7031230/hadi

@@ -11,5 +11,6 @@ tags:
   - sql server
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 Is it Possible to Load data to MongoDB Using SSIS? If yes tools required to achieve? Does MongoDB Support all the SQL Operations?

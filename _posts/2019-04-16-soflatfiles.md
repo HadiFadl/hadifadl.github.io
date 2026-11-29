@@ -9,5 +9,6 @@ tags:
   - ssis
   - csv
 subtitle: Stack Overflow
+type: article
 ---
 A step-by-step guide to split a mixed record type fixed width file having two headers into two separate flat files.

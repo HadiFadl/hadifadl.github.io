@@ -9,5 +9,6 @@ tags:
   - sql server
   - sql
 subtitle: SQL Shack
+type: article
 ---
 This article explains the different approaches used to insert multiple rows into SQL Server tables.

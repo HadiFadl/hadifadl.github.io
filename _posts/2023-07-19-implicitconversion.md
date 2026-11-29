@@ -9,5 +9,6 @@ tags:
   - sql server
   - sql
 subtitle: MSSQLTips.com
+type: article
 ---
 This article explains how implicit conversions affect SQL query performance and cause the query optimizer to perform an index scan instead of index seek while searching for a specific value.

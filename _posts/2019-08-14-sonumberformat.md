@@ -10,5 +10,6 @@ tags:
   - excel
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 Using NumberFormat property while manipulating Microsoft Excel worksheets using SSIS.

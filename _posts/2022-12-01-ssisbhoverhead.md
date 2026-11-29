@@ -9,5 +9,6 @@ tags:
   - sql server
   - ssis
 subtitle: MSSQLTips.com
+type: article
 ---
 This tip will explain some mistakes SSIS developers usually make when designing ETL and how they should be avoided.

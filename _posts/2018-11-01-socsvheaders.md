@@ -9,5 +9,6 @@ tags:
   - ssis
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 A solution for validating flat files headers using SSIS script component.

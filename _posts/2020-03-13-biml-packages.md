@@ -10,5 +10,6 @@ tags:
   - c#
   - ssis
 subtitle: SQL Shack
+type: article
 ---
 In this article, we will explain how to generate SSIS packages using business intelligence markup language by providing a step-by-step guide where we will illustrate how to configure each object and how to use variables, expressions and parameters within the package.

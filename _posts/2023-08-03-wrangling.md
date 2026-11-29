@@ -11,5 +11,6 @@ tags:
   - data wrangling
   - data quality
 subtitle: MSSQLTips.com
+type: article
 ---
 I will briefly remind you about the data wrangling concept in this article. Then, I will dive into the SQL Server functions used to create a custom data wrangling tool.

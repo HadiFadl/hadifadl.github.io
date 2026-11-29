@@ -9,5 +9,6 @@ tags:
   - python
   - sql server
 subtitle: SQL Shack
+type: article
 ---
 This article briefly explains how to execute scripts written in Python in SQL Server and how Machine Learning services facilitate this process.

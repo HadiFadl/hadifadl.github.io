@@ -9,5 +9,6 @@ tags:
   - sql server
   - ssis
 subtitle: MSSQLTips.com
+type: article
 ---
 This article explains data staging and staging methods in SSIS, and how to choose the appropriate approach while designing your data pipeline.

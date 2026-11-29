@@ -9,5 +9,6 @@ tags:
   - chatgpt
   - data engineering
 subtitle: Tech Blog
+type: article
 ---
 Interviewing ChatGPT is an article series where we delve into various technical domains by conversing with ChatGPT. With its knowledge base and natural language processing capabilities, ChatGPT can provide insights and answers to various technical questions. In this article, we will be asking several questions about data engineering.

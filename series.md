@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /series/
 title: Published Article Series
 subtitle: List of published article series on different blogs
 ---

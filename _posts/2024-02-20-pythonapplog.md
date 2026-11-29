@@ -10,5 +10,6 @@ tags:
   - data visualization
   - time series
 subtitle: MSSQLTips.com
+type: article
 ---
 In this article, I'll show you how to check out an app's log using the Python Matplotlib library and see when warnings and errors happen.

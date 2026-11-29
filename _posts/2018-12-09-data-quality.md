@@ -10,5 +10,6 @@ tags:
   - data engineering
   - tds
 subtitle: Towards Data Science
+type: article
 ---
 There are many definitions of data quality, in general, data quality is the assessment of how much the data is usable and fits its serving context.

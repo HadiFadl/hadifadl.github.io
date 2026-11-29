@@ -9,5 +9,6 @@ tags:
   - sp_whoisactive
   - sql server
 subtitle: SQL Shack
+type: article
 ---
 In this article, we will talk about sp_WhoIsActive stored procedure and how we can use it to monitor currently running activities in SQL Server.

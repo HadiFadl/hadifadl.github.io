@@ -9,5 +9,6 @@ tags:
   - sql server
   - sql
 subtitle: SQL Shack
+type: article
 ---
 This article explains some of the popular SQL Server monitoring tools and techniques.

@@ -11,5 +11,6 @@ tags:
   - stack overflow
   - tds
 subtitle: Stack Overflow
+type: article
 ---
 Explaining the validation types performed when using OLE DB destination component in SSIS

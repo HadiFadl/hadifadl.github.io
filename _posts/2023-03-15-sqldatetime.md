@@ -9,5 +9,6 @@ tags:
   - sql server
   - sql
 subtitle: MSSQLTips.com
+type: article
 ---
 This tutorial explains different data types that can be used to store date time values and illustrates when to use each one in scripts, stored procedures and more.

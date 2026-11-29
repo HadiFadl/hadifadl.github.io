@@ -4,13 +4,21 @@ title: 'Context-aware big data quality assessment: a scoping review'
 published: true
 date: '2023-06-13'
 image: /assets/img/avatar-research.jpg
-external_url: 'https://doi.org/10.1145/3603707'
+external_url: https://doi.org/10.1145/3603707
 tags:
-  - big data
-  - data quality
-  - context awareness
-  - research
+- big data
+- data quality
+- context awareness
+- research
 subtitle: ACM Journal of Data and Information Quality
+type: publication
+publication_type: Journal
+featured: true
+doi: 10.1145/3603707
+academic_date: Jun 13, 2023
+academic_date_label: Published online
+academic_sort: '2023-06-13'
+academic_year: '2023'
 ---
 The term data quality refers to measuring the fitness of data regarding the intended usage. Poor data quality leads to inadequate, inconsistent, and erroneous decisions that could escalate the computational cost, cause a decline in profits, and cause customer churn. Thus, data quality is crucial for researchers and industry practitioners.
 Different factors drive the assessment of data quality. Data context is deemed one of the key factors due to the contextual diversity of real-world use cases of various entities such as people and organizations. Data used in a specific context (e.g., an organization policy) may need to be more efficacious for another context. Hence, implementing a data quality assessment solution in different contexts is challenging.

@@ -10,5 +10,6 @@ tags:
   - c#
   - ssis
 subtitle: SQL Shack
+type: article
 ---
 In this article, we will explain how to store these VB or C# scripts within external files and use them within Biml scripts. Also, we will mention how to create extension methods within these C# scripts.

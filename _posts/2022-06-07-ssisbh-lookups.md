@@ -9,5 +9,6 @@ tags:
   - sql server
   - ssis
 subtitle: MSSQLTips.com
+type: article
 ---
 This tutorial explains how lookups may highly decrease SSIS package performance and when they should only be used in Business Intelligence projects.

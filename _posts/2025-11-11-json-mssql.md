@@ -9,6 +9,7 @@ tags:
   - sql server
   - json
 subtitle: MSSQLTips.com
+type: article
 ---
 When working with SQL Server, sooner or later you’ll need to deal with JSON. APIs, log files, and even some third-party integrations send data in JSON format. The challenge is that JSON doesn’t map directly to tables. Especially when the data includes nested objects or arrays.
 

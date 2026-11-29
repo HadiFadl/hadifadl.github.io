@@ -11,5 +11,6 @@ tags:
   - data profiling
   - data quality
 subtitle: MSSQLTips.com
+type: article
 ---
 This step-by-step technical article will explore how to perform data profiling on a database using SQL code. We will use a combination of SQL queries to gather various metrics and statistics about the data, such as column data types, null values, data length, and more. Ultimately, all SQL code portions are combined within a comprehensive script I used for years to examine SQL Server databases.

@@ -9,5 +9,6 @@ tags:
   - ssis
   - script task
 subtitle: Data Developers
+type: article
 ---
 Hanlding SSIS script task error: "Exception has been thrown by the target of an invocation"

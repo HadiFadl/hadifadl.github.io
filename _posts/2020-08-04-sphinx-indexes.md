@@ -9,6 +9,7 @@ tags:
   - sphinx search
   - sql server
 subtitle: SQL Shack
+type: article
 ---
 In this article, we will talk about building full-text indexes using Sphinx. We will be covering seven topics:
 - The Sphinx configuration file

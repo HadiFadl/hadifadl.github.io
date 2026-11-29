@@ -10,5 +10,6 @@ tags:
   - c#
   - ssis
 subtitle: SQL Shack
+type: article
 ---
  In this article, we will explain how to generate scripts from existing SSIS packages by showing all related options. Then, we will analyze the generated script and identify how each object is mentioned in the script.

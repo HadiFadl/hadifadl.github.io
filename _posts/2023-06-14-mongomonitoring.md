@@ -9,5 +9,6 @@ tags:
   - mongodb
   - monitoring
 subtitle: SQL Shack
+type: article
 ---
 This article explains what database monitoring is and why it is essential. Then, it illustrates the different methods for monitoring MongoDB NoSQL databases.

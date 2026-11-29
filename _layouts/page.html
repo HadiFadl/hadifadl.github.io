@@ -1,14 +1,4 @@
 ---
-layout: base
+layout: portfolio
 ---
-
-{% include header.html type="page" %}
-
-<div class="container-md" role="main">
-  <div class="row">
-    <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
-      {{ content }}
-      {% include comments.html %}
-    </div>
-  </div>
-</div>
+<div class="page-head"><span class="eyebrow">Hadi Fadlallah</span><h1>{{ page.title | escape }}</h1>{% if page.subtitle %}<p>{{ page.subtitle }}</p>{% endif %}</div><div class="prose">{{ content }}{% include comments.html %}</div>

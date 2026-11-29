@@ -9,5 +9,6 @@ tags:
   - ssrs
   - stack overflow
 subtitle: Stack Overflow
+type: article
 ---
 Dividing reports into multiple groups using SQL Server reporting services.

@@ -10,5 +10,6 @@ tags:
   - c#
   - ssis
 subtitle: SQL Shack
+type: article
 ---
 In this article, we will explain BimlScript, which is an extension of this markup language with VB or C# scripts.

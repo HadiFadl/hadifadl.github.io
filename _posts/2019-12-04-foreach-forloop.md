@@ -9,5 +9,6 @@ tags:
   - ssis
   - loops
 subtitle: SQL Shack
+type: article
 ---
 In this article, first, we will briefly describe foreach loops and for loops. Then, we will give an overview of SSIS Foreach Loop Container and For Loop Container. Finally, we will compare these two containers.

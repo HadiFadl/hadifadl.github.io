@@ -10,5 +10,6 @@ tags:
   - data visualization
   - time series
 subtitle: MSSQLTips.com
+type: article
 ---
 In this article, we look at how to visualize time-series data using Excel with a walkthrough of how this is done with a sample dataset.

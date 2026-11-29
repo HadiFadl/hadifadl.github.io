@@ -10,5 +10,6 @@ tags:
   - data types
   - sql server
 subtitle: SQL Shack
+type: article
 ---
 In this article, we will explain how a string to date conversion can be achieved implicitly, or explicitly in SQL Server using built-in functions such as CAST(), TRY_CAST(), CONVERT(), TRY_CONVERT() and TRY_PARSE().

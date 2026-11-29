@@ -19,6 +19,8 @@ academic_date: '2026'
 academic_date_label: Publication year
 academic_sort: '2026-01-01'
 academic_year: '2026'
+citation_venue: "Proceedings of the 2026 IEEE International Conference on Intelligent Computing and Next-Generation Technologies (ICONET)"
+pages: "1–6"
 ---
 This study benchmarks prompting strategies for agentic data quality assessment.
 

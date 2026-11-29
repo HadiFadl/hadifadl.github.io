@@ -16,4 +16,4 @@ academic_date: '2026'
 academic_date_label: Conference edition
 academic_sort: '2026-01-01'
 ---
-
+Reviewer for the 2nd International Conference on Artificial Intelligence and Technological Solutions (ICAITech 2026).

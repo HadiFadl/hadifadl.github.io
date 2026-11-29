@@ -10,6 +10,9 @@ tags:
 - academic service
 role: Reviewer
 subtitle: Journal peer review
-academic_sort: '0000-01-01'
+academic_sort: '2024-04-01'
+academic_year: '2024'
+academic_date: Apr 2024
+academic_date_label: Certificate issued
 ---
-
+Peer review of manuscripts submitted to the Journal of Engineering Research (ISSN 2307-1877). Certificate of Appreciation issued in April 2024 by the HEREM 2024 organizing committee.

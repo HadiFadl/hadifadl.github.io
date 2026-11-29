@@ -5,6 +5,7 @@ date: '2026-09-05'
 published: true
 type: academic_service
 image: /assets/img/avatar-research.jpg
+credential_image: /assets/certificate/academic-service/journal-of-engineering-research-2024-review.jpg
 show_in_news: false
 tags:
 - academic service

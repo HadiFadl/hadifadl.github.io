@@ -1,0 +1,18 @@
+- title: "CAP Lab — Interactive Distributed Database Simulator"
+  kind: "Virtual laboratory"
+  description: "Explore the CAP theorem on an interactive map. Experiment with network partitions, replica failures, consistency policies, leader election and database operations using classroom presentation and student exploration modes."
+  image: "https://hadifadl.github.io/cap-lab/assets/cap-lab-presentation.png"
+  image_alt: "CAP Lab presentation mode with geographically distributed replicas and guided experiment"
+  url: "https://hadifadl.github.io/cap-lab/"
+  source: "https://github.com/HadiFadl/cap-lab"
+  action: "Open CAP Lab"
+  topics: ["CAP theorem", "Replication", "Distributed databases"]
+- title: "CAP Challenge — The Distributed Database Game"
+  kind: "Educational game"
+  description: "The companion game to CAP Lab challenges students to complete five guided missions about quorum, conflicting writes, leader failover, primary availability and the trade-offs between CP and AP."
+  image: "https://hadifadl.github.io/cap-lab/game/assets/mission-selection.png"
+  image_alt: "CAP Challenge mission-selection screen"
+  url: "https://hadifadl.github.io/cap-lab/game/"
+  source: "https://github.com/HadiFadl/cap-lab/tree/main/game"
+  action: "Play CAP Challenge"
+  topics: ["Gamified learning", "Network partitions", "Consistency"]

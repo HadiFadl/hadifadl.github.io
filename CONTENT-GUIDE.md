@@ -122,3 +122,9 @@ Use a bibliographic publication year for `academic_year`; service entries may in
 Homepage contribution counts are derived from posts and credential data. Research and article topic filters use titles and tags; optionally set `topics: [context, quality]` for research or `topics: [sql, etl]` for articles to add explicit topic matches. Research topic keys: context, bigdata, quality, ai, governance. Article keys: sql, etl, bigdata, ai, bi, quality. A post may match more than one. Keep titles and tags accurate.
 
 For publication pages use `authors` as a semicolon-separated list in publication order, `citation_venue` for the full venue, and optional `volume`, `issue`, `pages` and `doi`. BibTeX and citation copying use these fields. Omit information that is not available. Use `credential_image` for academic-service certificates; the website displays a preview with a full-image link. Service grouping uses the role and journal/conference description.
+
+## Teaching projects and dated invitation news
+
+Add projects to `_data/teaching_projects.yml` with title, kind, description, image, image_alt, url, source, action and topics. The Teaching page renders the cards automatically.
+
+For invitation news, create a separate dated announcement post using the actual invitation date, with a title such as “Invited to serve as a TPC member for [conference]” or “Invited to serve as a Reviewer for [conference]”. Set `type: announcement` and link the relevant existing academic-service entry using `external_url` or a Markdown link. Keep the original service post and its historical URL unchanged; the announcement should not inflate academic-service counts. Do not substitute conference or certificate dates for invitation dates.

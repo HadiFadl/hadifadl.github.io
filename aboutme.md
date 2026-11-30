@@ -14,9 +14,16 @@ description: Hadi Fadlallah — researcher and data professional.
     <span class="eyebrow">About me</span>
     <h1 id="about-name">Hadi Fadlallah<span>, Ph.D.</span></h1>
     <p class="about-role">Researcher &amp; data professional</p>
+    <div class="about-highlights" aria-label="Professional and academic highlights">
+      <div class="about-highlight"><span class="highlight-kicker">Teaching</span><strong>University Lecturer</strong><span>Since September 2021</span></div>
+      <div class="about-highlight"><span class="highlight-kicker">Industry</span><strong>Data Engineer</strong><span>10+ years of experience</span></div>
+      <div class="about-highlight"><span class="highlight-kicker">Technical writing</span><strong>Writer &amp; Editor</strong><span>Since 2018</span></div>
+      <div class="about-highlight"><span class="highlight-kicker">Doctorate</span><strong>Joint Ph.D.</strong><span>Computer Science &amp; Data Science</span></div>
+      <div class="about-highlight"><span class="highlight-kicker">Graduate education</span><strong>Two master's degrees</strong><span>Computer Science &amp; Business Computing</span></div>
+    </div>
     <div class="about-bio">
-      <p>I am a data professional with over a decade of experience, mainly in data integration and engineering. I also teach data science and related topics, conduct research, and write technical articles.</p>
-      <p>I hold a Ph.D. in data science, with a research focus on context-aware big data quality, and two master's degrees in computer science and business computing. My research interests include data quality, context awareness and artificial intelligence.</p>
+      <p>I am a university lecturer and data engineer with more than a decade of experience in data integration and engineering. I teach data science and related topics, conduct research, and write technical articles. I am also the co-founder and main editor of <a href="https://medium.com/munchy-bytes">Tech Blog</a>.</p>
+      <p>My research focuses on context-aware big data quality, intelligent data governance and artificial intelligence.</p>
     </div>
     <nav class="about-links" aria-label="Academic and professional profiles">
       <a class="button primary" href="{{ scholar.url | escape }}"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5z"/><path d="M6 11v6c3 3 9 3 12 0v-6M22 9v7"/></svg>Google Scholar <span aria-hidden="true">↗</span></a>

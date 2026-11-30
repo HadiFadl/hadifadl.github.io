@@ -156,3 +156,117 @@
   issued: "April 7, 2025"
   sort_date: '2025-04-07'
   image: /assets/certificate/ieee-pu-generative-ai-in-action.jpg
+
+- title: "Data Visualization Literacy"
+  category: skill_assessment
+  issuer: "Pluralsight Skill IQ"
+  score_label: "Skill IQ"
+  score: "Expert · 211 · 84th percentile"
+  issued: "January 20, 2020"
+  year: '2020'
+  sort_date: '2020-01-20'
+  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  assessment_status: "Retired assessment"
+  url: "https://app.pluralsight.com/profile/hadi-fadlallah"
+  link_label: "View Pluralsight profile"
+
+- title: "Data Analytics Literacy"
+  category: skill_assessment
+  issuer: "Pluralsight Skill IQ"
+  score_label: "Skill IQ"
+  score: "Expert · 218 · 87th percentile"
+  issued: "January 19, 2020"
+  year: '2020'
+  sort_date: '2020-01-19'
+  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  assessment_status: "Retired assessment"
+  url: "https://app.pluralsight.com/profile/hadi-fadlallah"
+  link_label: "View Pluralsight profile"
+
+- title: "Querying Data with SQL from PostgreSQL"
+  category: skill_assessment
+  issuer: "Pluralsight Skill IQ"
+  score_label: "Skill IQ"
+  score: "Expert · 238 · 93rd percentile"
+  issued: "May 2, 2019"
+  year: '2019'
+  sort_date: '2019-05-02'
+  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  assessment_status: "Retired assessment"
+  url: "https://app.pluralsight.com/profile/hadi-fadlallah"
+  link_label: "View Pluralsight profile"
+
+- title: "Data Modeling"
+  category: skill_assessment
+  issuer: "Pluralsight Skill IQ"
+  score_label: "Skill IQ"
+  score: "Expert · 206 · 82nd percentile"
+  issued: "April 16, 2019"
+  year: '2019'
+  sort_date: '2019-04-16'
+  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  assessment_status: "Retired assessment"
+  url: "https://app.pluralsight.com/profile/hadi-fadlallah"
+  link_label: "View Pluralsight profile"
+
+- title: "Querying Data with T-SQL"
+  category: skill_assessment
+  issuer: "Pluralsight Skill IQ"
+  score_label: "Skill IQ"
+  score: "Expert · 259 · 97th percentile"
+  issued: "April 16, 2019"
+  year: '2019'
+  sort_date: '2019-04-16'
+  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  assessment_status: "Retired assessment"
+  url: "https://app.pluralsight.com/profile/hadi-fadlallah"
+  link_label: "View Pluralsight profile"
+
+- title: "Data Integration with Microsoft SSIS"
+  category: skill_assessment
+  issuer: "Pluralsight Skill IQ"
+  score_label: "Skill IQ"
+  score: "Expert · 271 · 98th percentile"
+  issued: "April 16, 2019"
+  year: '2019'
+  sort_date: '2019-04-16'
+  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  url: "https://app.pluralsight.com/profile/hadi-fadlallah"
+  link_label: "View Pluralsight profile"
+
+- title: "C#"
+  category: skill_assessment
+  issuer: "Pluralsight Skill IQ"
+  score_label: "Skill IQ"
+  score: "Expert · 206 · 83rd percentile"
+  issued: "April 15, 2019"
+  year: '2019'
+  sort_date: '2019-04-15'
+  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  url: "https://app.pluralsight.com/profile/hadi-fadlallah"
+  link_label: "View Pluralsight profile"
+
+- title: "MySQL"
+  category: skill_assessment
+  issuer: "Pluralsight Skill IQ"
+  score_label: "Skill IQ"
+  score: "Expert · 241 · 94th percentile"
+  issued: "February 2, 2018"
+  year: '2018'
+  sort_date: '2018-02-02'
+  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  url: "https://app.pluralsight.com/profile/hadi-fadlallah"
+  link_label: "View Pluralsight profile"
+
+- title: "Using Microsoft Office 2016"
+  category: skill_assessment
+  issuer: "Pluralsight Skill IQ"
+  score_label: "Skill IQ"
+  score: "Expert · 244 · 94th percentile"
+  issued: "February 2, 2018"
+  year: '2018'
+  sort_date: '2018-02-02'
+  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  assessment_status: "Retired assessment"
+  url: "https://app.pluralsight.com/profile/hadi-fadlallah"
+  link_label: "View Pluralsight profile"

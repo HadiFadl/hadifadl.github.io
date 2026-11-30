@@ -4,7 +4,7 @@ title: IEEE Big Data 2026 – Industry and Government Track
 date: '2026-11-29'
 published: true
 type: academic_service
-image: /assets/img/avatar-research.jpg
+image: /assets/img/avatar-tpc.jpg
 show_in_news: false
 tags:
 - academic service

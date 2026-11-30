@@ -5,7 +5,7 @@ date: '2024-11-01'
 permalink: /news/2024-11/invited-menacomm-2025/
 type: announcement
 subtitle: Academic service invitation
-image: /assets/img/avatar-research.jpg
+image: /assets/img/avatar-tpc.jpg
 show_in_news: true
 academic_year: '2024'
 academic_date: "November 2024"

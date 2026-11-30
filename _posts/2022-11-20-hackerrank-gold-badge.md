@@ -7,7 +7,7 @@ permalink: /recognition/hackerrank-gold-badge/
 image: /assets/img/avatar-guru.jpg
 subtitle: HackerRank
 type: recognition
-show_in_news: false
+show_in_news: true
 academic_date: "Nov 20, 2022"
 academic_date_label: "SQL Advanced assessment"
 credential_url: "https://www.hackerrank.com/profile/hadi_fadlullah"

@@ -6,7 +6,7 @@ date: '2020-09-15'
 image: /assets/img/avatar-stackoverflow.jpg
 subtitle: Stack Overflow
 type: recognition
-show_in_news: false
+show_in_news: true
 external_url: "https://stackoverflow.com/help/badges/9902/etl"
 tags:
   - etl

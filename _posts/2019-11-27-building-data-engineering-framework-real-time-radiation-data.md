@@ -8,6 +8,7 @@ credential_image: /assets/img/teaching/building-data-engineering-framework-certi
 subtitle: "University of Sciences and Arts in Lebanon (USAL)"
 type: workshops
 teaching_event: true
+presentation_pdf: /assets/presentations/oradiex.pdf
 show_in_news: true
 tags:
   - seminar

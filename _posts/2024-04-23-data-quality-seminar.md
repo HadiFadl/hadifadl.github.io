@@ -7,6 +7,7 @@ image: /assets/img/teaching/data-quality-seminar.jpg
 subtitle: "Ektidar Project"
 type: workshops
 teaching_event: true
+presentation_pdf: /assets/presentations/data-quality-and-time-series.pdf
 show_in_news: true
 tags:
   - seminar

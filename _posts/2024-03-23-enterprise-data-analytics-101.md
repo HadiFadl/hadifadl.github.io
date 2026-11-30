@@ -7,6 +7,7 @@ image: /assets/img/teaching/enterprise-data-analytics-101.jpg
 subtitle: "Binary Brains · USAL Library"
 type: workshops
 teaching_event: true
+presentation_pdf: /assets/presentations/enterprise-data-analytics-101.pdf
 show_in_news: true
 tags:
   - workshop

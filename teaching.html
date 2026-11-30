@@ -63,6 +63,7 @@ description: Teaching experience, interactive laboratories, educational games, h
         <div class="tags">{% for tag in post.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | uri_escape }}">{{ tag | escape }}</a>{% endfor %}</div>
         <div class="teaching-project-links">
           <a class="button primary" href="{{ post.url | relative_url }}">More details →</a>
+          {% if post.presentation_pdf %}<a class="button" href="{{ post.presentation_pdf | relative_url }}" target="_blank" rel="noopener">View presentation (PDF) ↗</a>{% endif %}
           {% if post.credential_image %}
           <a class="button" href="{{ post.credential_image | relative_url }}" data-certificate data-certificate-title="{{ post.title | escape }}">View certificate ↗</a>
           {% elsif post.image %}

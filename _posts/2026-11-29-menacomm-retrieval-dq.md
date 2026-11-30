@@ -1,7 +1,8 @@
 ---
 layout: post
 title: A Retrieval-Augmented Framework for Executable Context-Aware Data Quality Assessment
-date: '2026-11-29'
+date: '2026-05-01'
+permalink: /2026-11-29-menacomm-retrieval-dq/
 published: true
 type: publication
 image: /assets/img/avatar-research.jpg
@@ -15,9 +16,9 @@ show_in_news: false
 tags:
 - research
 - data quality
-academic_date: '2026'
-academic_date_label: Publication year
-academic_sort: '2026-01-01'
+academic_date: "May 2026"
+academic_date_label: Publication month
+academic_sort: '2026-05-01'
 academic_year: '2026'
 citation_venue: "Proceedings of the 6th IEEE Middle East & North Africa Communications Conference (MENACOMM)"
 pages: "1–6"

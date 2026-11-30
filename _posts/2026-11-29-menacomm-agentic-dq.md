@@ -1,7 +1,8 @@
 ---
 layout: post
 title: Agentic AI for Context-Aware and Autonomous Data Quality Assessment
-date: '2026-11-29'
+date: '2026-05-27'
+permalink: /2026-11-29-menacomm-agentic-dq/
 published: true
 type: publication
 image: /assets/img/avatar-research.jpg
@@ -15,8 +16,8 @@ show_in_news: false
 tags:
 - research
 - data quality
-academic_date: May 27, 2026
-academic_date_label: Added to IEEE Xplore
+academic_date: "May 2026"
+academic_date_label: Publication month
 academic_sort: '2026-05-27'
 academic_year: '2026'
 citation_venue: "Proceedings of the 6th IEEE Middle East & North Africa Communications Conference (MENACOMM)"

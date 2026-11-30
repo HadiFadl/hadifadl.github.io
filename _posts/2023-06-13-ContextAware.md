@@ -2,7 +2,8 @@
 layout: post
 title: 'Context-aware big data quality assessment: a scoping review'
 published: true
-date: '2023-06-13'
+date: '2023-08-01'
+permalink: /2023-06-13-contextaware/
 image: /assets/img/avatar-research.jpg
 external_url: https://doi.org/10.1145/3603707
 tags:
@@ -15,9 +16,9 @@ type: publication
 publication_type: Journal
 featured: true
 doi: 10.1145/3603707
-academic_date: Jun 13, 2023
-academic_date_label: Published online
-academic_sort: '2023-06-13'
+academic_date: "August 2023"
+academic_date_label: Publication month
+academic_sort: '2023-08-01'
 academic_year: '2023'
 authors: "Fadlallah, H.; Kilany, R.; Dhayne, H.; El Haddad, R.; Haque, R.; Taher, Y.; Jaber, A."
 citation_venue: "Journal of Data and Information Quality"

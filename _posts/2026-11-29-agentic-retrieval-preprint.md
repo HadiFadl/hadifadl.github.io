@@ -1,7 +1,8 @@
 ---
 layout: post
 title: An Agentic Retrieval Framework for Autonomous Context-Aware Data Quality Assessment
-date: '2026-11-29'
+date: '2026-05-01'
+permalink: /2026-11-29-agentic-retrieval-preprint/
 published: true
 type: publication
 image: /assets/img/avatar-research.jpg
@@ -15,9 +16,9 @@ show_in_news: false
 tags:
 - research
 - data quality
-academic_date: Jun 2026
-academic_date_label: Preprint posted
-academic_sort: '2026-06-01'
+academic_date: "May 2026"
+academic_date_label: Preprint month
+academic_sort: '2026-05-01'
 academic_year: '2026'
 ---
 A retrieval-based agentic framework for autonomous, context-aware data quality assessment.

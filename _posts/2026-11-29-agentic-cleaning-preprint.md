@@ -2,7 +2,8 @@
 layout: post
 title: 'Agentic Data Cleaning Without a Clean Reference: An Experimental Study of
   Capabilities and Trade-offs'
-date: '2026-11-29'
+date: '2026-08-01'
+permalink: /2026-11-29-agentic-cleaning-preprint/
 published: true
 type: publication
 image: /assets/img/avatar-research.jpg
@@ -16,8 +17,8 @@ show_in_news: false
 tags:
 - research
 - data quality
-academic_date: Aug 2026
-academic_date_label: Preprint posted
+academic_date: "August 2026"
+academic_date_label: Preprint month
 academic_sort: '2026-08-01'
 academic_year: '2026'
 ---

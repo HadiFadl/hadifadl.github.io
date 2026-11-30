@@ -1,7 +1,8 @@
 ---
 layout: post
 title: "Context Representation and Management for Intelligent Data Quality Assessment: A Scoping Review"
-date: '2026-09-05'
+date: '2026-08-28'
+permalink: /2026-09-05-revisiting-context-aware-dq/
 published: true
 type: publication
 image: /assets/img/avatar-research.jpg

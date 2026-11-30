@@ -2,7 +2,8 @@
 layout: post
 title: 'Next-Generation Multimodal Data Governance in Healthcare: Integrating Blockchain,
   Quality Assurance, and Semantic Intelligence'
-date: '2026-11-29'
+date: '2026-01-01'
+permalink: /2026-11-29-healthcare-data-governance/
 published: true
 type: publication
 image: /assets/img/avatar-research.jpg
@@ -16,9 +17,9 @@ show_in_news: false
 tags:
 - research
 - data quality
-academic_date: Mar 2026
+academic_date: "January 2026"
 academic_date_label: Publication month
-academic_sort: '2026-03-01'
+academic_sort: '2026-01-01'
 academic_year: '2026'
 citation_venue: "Procedia Computer Science"
 volume: "278"

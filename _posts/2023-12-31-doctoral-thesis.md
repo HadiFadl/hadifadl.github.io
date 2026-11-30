@@ -2,7 +2,8 @@
 layout: post
 title: An Integrated Context-aware Framework for Data Quality in the Domain of Big
   Data
-date: '2023-12-31'
+date: '2023-11-01'
+permalink: /2023-12-31-doctoral-thesis/
 published: true
 type: publication
 image: /assets/img/avatar-research.jpg
@@ -15,8 +16,8 @@ show_in_news: false
 tags:
 - research
 - data quality
-academic_date: Nov 2023
-academic_date_label: Thesis defense
+academic_date: "November 2023"
+academic_date_label: Thesis month
 academic_sort: '2023-11-01'
 academic_year: '2023'
 ---

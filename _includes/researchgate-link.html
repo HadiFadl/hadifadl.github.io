@@ -3,7 +3,5 @@
   {%- assign rg_url = rg_pub.researchgate_url | default: site.data.researchgate[rg_pub.external_url] -%}
   {%- if rg_url and rg_url != empty -%}
     <a{% if include.button %} class="button"{% endif %} href="{{ rg_url | escape }}">Read on ResearchGate ↗</a>
-  {%- else -%}
-    <a{% if include.button %} class="button"{% endif %} href="https://www.researchgate.net/search/publication?q={{ rg_pub.title | append: ' Hadi Fadlallah' | url_encode | escape }}">Find on ResearchGate ↗</a>
   {%- endif -%}
 {%- endif -%}

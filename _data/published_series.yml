@@ -10,7 +10,7 @@
   - title: "SSIS Bad Habits: Slow Lookup transformations"
     url: "https://www.mssqltips.com/sqlservertip/7271/slow-lookup-transformation-in-ssis/?utm_source=HadiFadlallah"
   - title: "SSIS Bad Habits: Inefficient Data Staging Strategies - Part 2"
-    url: "https://www.mssqltips.com/sqlservertip/7216/ssis-load-staging-data-flow-task-bulk-insert-task/?utm_source=HadiFadlallah"
+    url: "https://www.mssqltips.com/sqlservertip/7336/text-excel-xml-json-ssis-data-file-imports/"
   - title: "SSIS Bad Habits: Decreasing SSIS Package Performance"
     url: "https://www.mssqltips.com/sqlservertip/7475/ssis-performance-tuning-design-etl-pipelines/?utm_source=HadiFadlallah"
 - title: "SSIS features face-to-face"

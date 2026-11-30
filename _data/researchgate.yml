@@ -1,0 +1,18 @@
+# Direct ResearchGate records, keyed by the existing publication source URL.
+# For new publications, add a matching record here or set researchgate_url in front matter.
+"http://ceur-ws.org/Vol-2343/paper17.pdf": "https://www.researchgate.net/publication/332409568_RaDEn_A_Scalable_and_Efficient_Radiation_Data_Engineering"
+"http://ceur-ws.org/Vol-2622/paper8.pdf": "https://www.researchgate.net/publication/340487375_ORADIEX_A_Big_Data_driven_smart_framework_for_real-time_surveillance_and_analysis_of_individual_exposure_to_radioactive_pollution"
+"https://doi.org/10.1145/3603706": "https://www.researchgate.net/publication/371543268_BIGQA_Declarative_Big_Data_Quality_Assessment"
+"https://doi.org/10.1145/3603707": "https://www.researchgate.net/publication/371541611_Context-aware_big_data_quality_assessment_a_scoping_review"
+"https://doi.org/10.1109/IMCET59736.2023.10368231": "https://www.researchgate.net/publication/375380380_CTXDQ_An_Automated_Context-Driven_Data_Quality_Assessment"
+"https://doi.org/10.1109/IMCET59736.2023.10368261": "https://www.researchgate.net/publication/375380189_Addressing_the_Velocity_Challenge_of_Big_Data_in_Radiation_Pollution_Monitoring_Implementation_and_Demonstration"
+"https://hal.science/tel-05622329": "https://www.researchgate.net/publication/410829638_An_Integrated_Context-aware_Framework_for_Data_Quality_in_the_Domain_of_Big_Data"
+"https://doi.org/10.1109/MENACOMM62946.2025.10910992": "https://www.researchgate.net/publication/389270489_FedDQ_An_Intelligent_Federated_Data_Quality_Assessment_for_Wireless_Sensors_Network"
+"https://dx.doi.org/10.1504/IJDMMM.2025.150987": "https://www.researchgate.net/publication/399591400_Automated_Big_Data_Quality_Assessment_Using_Knowledge_Graph_Embeddings"
+"https://papers.ssrn.com/abstract=7159578": "https://www.researchgate.net/publication/411226190_A_Conceptual_Reference_Architecture_for_Closed-Loop_Intelligent_Data_Quality_Governance"
+"https://papers.ssrn.com/abstract=7159518": "https://www.researchgate.net/publication/411357519_From_Machine_Learning_to_Agentic_AI_A_Systematic_Survey_of_Intelligent_Data_Quality_Assessment"
+"https://arxiv.org/abs/2606.13692": "https://www.researchgate.net/publication/407061832_An_Agentic_Retrieval_Framework_for_Autonomous_Context-Aware_Data_Quality_Assessment"
+"https://arxiv.org/abs/2608.14765": "https://www.researchgate.net/publication/412349019_Agentic_Data_Cleaning_Without_a_Clean_Reference_An_Experimental_Study_of_Capabilities_and_Trade-offs"
+"https://doi.org/10.1109/MENACOMM69507.2026.11532938": "https://www.researchgate.net/publication/404805531_Agentic_AI_for_Context-Aware_and_Autonomous_Data_Quality_Assessment"
+"https://doi.org/10.1109/MENACOMM69507.2026.11532924": "https://www.researchgate.net/publication/404805058_A_Retrieval-Augmented_Framework_for_Executable_Context-Aware_Data_Quality_Assessment"
+"https://doi.org/10.1016/j.procs.2026.03.101": "https://www.researchgate.net/publication/403092906_Next-Generation_Multimodal_Data_Governance_in_Healthcare_Integrating_Blockchain_Quality_Assurance_and_Semantic_Intelligence"

@@ -11,7 +11,7 @@ const assert = require('node:assert/strict');
  async function count(selector){return page.locator(selector).count();}
  await go('/');
  const metrics=await page.locator('.portfolio-stats strong').allTextContents();assert.equal(metrics.length,4);metrics.forEach(n=>assert.ok(Number(n)>0));
- assert.equal(await count('.main-column .homepage-news'),1);assert.equal(await count('.sidebar .side-panel h2'),3);
+ assert.equal(await count('.main-column .homepage-news'),1);assert.ok((await page.locator('.sidebar .side-panel h2').allTextContents()).includes('Selected publications'));
  await go('/aboutme/');assert.equal(await count('.about-highlights .about-highlight'),5);assert.equal(await count('.about-bio a[href="https://medium.com/munchy-bytes"]'),1);
  await go('/teaching/');assert.equal(await count('.teaching-project'),2);assert.equal(await count('.teaching-project-links a[href="https://hadifadl.github.io/cap-lab/game/"]'),1);
  await go('/research/');assert.equal(await count('#academic-service a[href="https://www.webofscience.com/wos/author/record/QDO-6838-2026"]'),1);

@@ -11,7 +11,7 @@ const assert = require('node:assert/strict');
  async function count(selector){return page.locator(selector).count();}
  await go('/');
  const metrics=await page.locator('.portfolio-stats strong').allTextContents();assert.equal(metrics.length,4);metrics.forEach(n=>assert.ok(Number(n)>0));
- assert.equal(await count('.main-column .homepage-news'),1);assert.ok((await page.locator('.sidebar .side-panel h2').allTextContents()).includes('Selected publications'));
+ assert.equal(await count('.main-column .homepage-news'),1);assert.equal(await count('.main-column h2:text-is("Academic service")'),0);assert.ok((await page.locator('.sidebar .side-panel h2').allTextContents()).includes('Selected publications'));
  await go('/news/');assert.equal(await count('[data-entry][data-type="announcement"][data-title^="Invited to serve as a "]'),15);
  const invite=page.locator('[data-entry][data-title*="WCAISR 2027"]').filter({hasText:'Invited to serve'});assert.equal(await invite.count(),1);assert.ok((await invite.innerText()).includes('Invited: November 2026'));
  await go('/news/2026-11/invited-wcaisr-2027/');assert.ok((await page.locator('.post-heading .eyebrow').innerText()).includes('Invited: November 2026'));

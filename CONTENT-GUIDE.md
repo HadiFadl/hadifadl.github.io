@@ -142,3 +142,5 @@ Manage course credentials in `_data/online_courses.yml`, grouped by provider. Ea
 For Coursera, list only individual courses that are not components of any professional certificate already listed on the site. Check the course title and provider against those programs before adding a course; retain the professional certificate instead of duplicating its component courses. Do not add unidentified verification links, and check for existing credential URLs before adding courses from any provider.
 
 Exclude DataCamp individual courses and skills tracks from the online-course archive because the DataCamp career-track credentials are already listed under Certifications.
+
+Exclude individual MongoDB University, Neo4j GraphAcademy, and Redis University courses from the online-course archive because the corresponding certifications are already listed under Certifications.

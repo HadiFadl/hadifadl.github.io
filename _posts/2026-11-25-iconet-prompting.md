@@ -15,9 +15,9 @@ show_in_news: true
 tags:
 - research
 - data quality
-academic_date: '2026'
-academic_date_label: Publication year
-academic_sort: '2026-01-01'
+academic_date: "November 2026"
+academic_date_label: Publication month
+academic_sort: '2026-11-01'
 academic_year: '2026'
 citation_venue: "Proceedings of the 2026 IEEE International Conference on Intelligent Computing and Next-Generation Technologies (ICONET)"
 pages: "1–6"

@@ -14,8 +14,8 @@ authors: Hadi Fadlallah
 doi: 10.2139/ssrn.7360141
 external_url: https://papers.ssrn.com/abstract=7360141
 academic_year: '2026'
-academic_date: '2026'
-academic_date_label: Preprint year
-academic_sort: '2026-01-01'
+academic_date: "August 28, 2026"
+academic_date_label: Preprint posted
+academic_sort: '2026-08-28'
 ---
 A scoping review of context representation and management for intelligent data quality assessment.

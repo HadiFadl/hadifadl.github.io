@@ -11,3 +11,14 @@ description: Teaching experience, interactive laboratories, educational games, h
 <article class="teaching-project">{% if project.image %}<a class="teaching-screenshot" href="{{ project.url | escape }}"><img src="{{ project.image | relative_url | escape }}" alt="{{ project.image_alt | escape }}" loading="lazy" width="800" height="450"></a>{% endif %}<div class="teaching-project-body"><span class="eyebrow">{{ project.kind | escape }}</span><h2>{{ project.title | escape }}</h2><p>{{ project.description | escape }}</p><div class="tags">{% for topic in project.topics %}<span>{{ topic | escape }}</span>{% endfor %}</div><div class="teaching-project-links"><a class="button primary" href="{{ project.url | escape }}">{{ project.action | escape }} ↗</a>{% if project.source %}<a class="button" href="{{ project.source | escape }}">Source &amp; documentation ↗</a>{% endif %}</div></div></article>
 {% endfor %}
 </div>
+
+<section id="workshops-seminars" class="separated">
+  <div class="section-head"><h2>Workshops &amp; Seminars</h2></div>
+  <p class="course-intro">Selected workshops and seminars delivered in academic and community settings.</p>
+  <div class="stack">
+    {% assign teaching_events = site.posts | where: 'teaching_event', true %}
+    {% for post in teaching_events %}
+      {% include portfolio-card.html post=post %}
+    {% endfor %}
+  </div>
+</section>

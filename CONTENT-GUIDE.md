@@ -140,3 +140,5 @@ For each credential, set `sort_date` to its actual issue date in ISO `YYYY-MM-DD
 Manage course credentials in `_data/online_courses.yml`, grouped by provider. Each item has a `title`, credential `url`, and `group` (e.g. Courses, Skills Tracks, Badges). Both the Certifications page and legacy `/onlinecourses/` page render from the same data file. Do not duplicate professional certificates already listed in the Certifications section.
 
 For Coursera, list only individual courses that are not components of any professional certificate already listed on the site. Check the course title and provider against those programs before adding a course; retain the professional certificate instead of duplicating its component courses. Do not add unidentified verification links, and check for existing credential URLs before adding courses from any provider.
+
+Exclude DataCamp individual courses and skills tracks from the online-course archive because the DataCamp career-track credentials are already listed under Certifications.

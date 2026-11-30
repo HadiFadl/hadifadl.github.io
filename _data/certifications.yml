@@ -78,6 +78,7 @@
   image: /assets/certificate/CertifiedETLTester_Badge.jpg
   year: '2022'
   sort_date: '2022'
+  url: "https://www.credly.com/badges/10b86294-457c-40ef-9bf6-85b3524fdcc5"
 - title: Redis Certified Developer
   category: certification
   score: 81.14% (568/700)

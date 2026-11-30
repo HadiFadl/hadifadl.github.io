@@ -8,11 +8,11 @@ image: /assets/img/avatar-research.jpg
 show_in_news: false
 tags:
 - academic service
-- editorial appointment
+- journal peer review
 role: Reviewing Editor
-subtitle: Editorial appointment
+subtitle: Springer Nature Reviewer Programme · Journal peer review
 academic_date: "November 2026"
-academic_date_label: Appointed
+academic_date_label: Joined
 academic_sort: '2026-11-01'
 ---
-Appointed as a Reviewing Editor at Springer Nature in November 2026.
+Joined the [Springer Nature Reviewer Programme](https://www.springernature.com/gp/reviewers/recruitment) as a Reviewing Editor in November 2026. This is a peer-review role supporting the evaluation of journal manuscripts.

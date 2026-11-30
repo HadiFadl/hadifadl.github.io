@@ -144,3 +144,7 @@ For Coursera, list only individual courses that are not components of any profes
 Exclude DataCamp individual courses and skills tracks from the online-course archive because the DataCamp career-track credentials are already listed under Certifications.
 
 Exclude individual MongoDB University, Neo4j GraphAcademy, and Redis University courses from the online-course archive because the corresponding certifications are already listed under Certifications.
+
+## Published article series
+
+Manage the series in `_data/published_series.yml`. Each group has a title, description, and ordered list of article titles and URLs. The `/series/` page derives its counts from the data and uses the same expandable layout as Online courses. The homepage and Articles page link to this archive.

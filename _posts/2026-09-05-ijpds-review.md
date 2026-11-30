@@ -4,7 +4,7 @@ title: International Journal of Population Data Science
 date: '2026-09-05'
 published: true
 type: academic_service
-image: /assets/img/avatar-research.jpg
+image: /assets/img/avatar-reviewing.jpg
 show_in_news: false
 tags:
 - academic service

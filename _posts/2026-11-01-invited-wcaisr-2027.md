@@ -5,7 +5,7 @@ date: '2026-11-01'
 permalink: /news/2026-11/invited-wcaisr-2027/
 type: announcement
 subtitle: Academic service invitation
-image: /assets/img/avatar-research.jpg
+image: /assets/img/avatar-reviewing.jpg
 show_in_news: true
 academic_year: '2026'
 academic_date: "November 2026"

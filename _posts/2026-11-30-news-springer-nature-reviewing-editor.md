@@ -5,7 +5,7 @@ date: '2026-11-30'
 permalink: /news/2026-11/springer-nature-reviewing-editor/
 type: announcement
 subtitle: Academic service
-image: /assets/img/avatar-research.jpg
+image: /assets/img/avatar-reviewing.jpg
 show_in_news: true
 academic_year: '2026'
 academic_date: "November 2026"

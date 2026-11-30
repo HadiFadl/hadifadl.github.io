@@ -5,7 +5,7 @@ date: '2025-04-01'
 permalink: /news/2025-04/invited-mobiapps-2025/
 type: announcement
 subtitle: Academic service invitation
-image: /assets/img/avatar-research.jpg
+image: /assets/img/avatar-reviewing.jpg
 show_in_news: true
 academic_year: '2025'
 academic_date: "April 2025"

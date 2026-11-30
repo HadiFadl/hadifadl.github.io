@@ -5,7 +5,7 @@ title: 2nd International Conference on Artificial Intelligence and Technological
 date: '2026-09-05'
 published: true
 type: academic_service
-image: /assets/img/avatar-research.jpg
+image: /assets/img/avatar-reviewing.jpg
 credential_image: /assets/certificate/academic-service/icaitech-2026-review.jpg
 show_in_news: false
 tags:

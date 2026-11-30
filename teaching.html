@@ -2,10 +2,10 @@
 layout: portfolio
 title: Teaching
 permalink: /teaching/
-description: Teaching experience, interactive laboratories, educational games and student technical writing.
+description: Teaching experience, interactive laboratories, educational games, hands-on workshops and student technical writing.
 ---
 <div class="page-head"><span class="eyebrow">Education · Interactive learning</span><h1>Teaching experience</h1><p>University teaching since September 2021, with a focus on data science, data engineering and distributed data systems.</p></div>
-<section class="teaching-intro"><div><span class="eyebrow">Learning by experimentation</span><h2>Educational projects</h2><p>Resources and initiatives that help students explore theoretical concepts through practical experiments, guided challenges and technical writing.</p></div><div class="teaching-subjects"><span>Data science</span><span>Big data</span><span>Databases</span><span>Data visualization</span></div></section>
+<section class="teaching-intro"><div><span class="eyebrow">Learning by experimentation</span><h2>Educational projects</h2><p>Resources and initiatives that help students explore theoretical concepts through practical experiments, guided challenges, hands-on workshops and technical writing.</p></div><div class="teaching-subjects"><span>Data science</span><span>Big data</span><span>Databases</span><span>Data visualization</span></div></section>
 <div class="teaching-projects">
 {% for project in site.data.teaching_projects %}
 <article class="teaching-project">{% if project.image %}<a class="teaching-screenshot" href="{{ project.url | escape }}"><img src="{{ project.image | relative_url | escape }}" alt="{{ project.image_alt | escape }}" loading="lazy" width="800" height="450"></a>{% endif %}<div class="teaching-project-body"><span class="eyebrow">{{ project.kind | escape }}</span><h2>{{ project.title | escape }}</h2><p>{{ project.description | escape }}</p><div class="tags">{% for topic in project.topics %}<span>{{ topic | escape }}</span>{% endfor %}</div><div class="teaching-project-links"><a class="button primary" href="{{ project.url | escape }}">{{ project.action | escape }} ↗</a>{% if project.source %}<a class="button" href="{{ project.source | escape }}">Source &amp; documentation ↗</a>{% endif %}</div></div></article>

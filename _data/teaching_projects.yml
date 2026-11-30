@@ -22,3 +22,9 @@
   url: "https://medium.com/munchy-bytes"
   action: "Explore Tech Blog"
   topics: ["Technical writing", "Student mentoring", "Knowledge sharing"]
+- title: "Microsoft Dashboard in a Day (DIAD)"
+  kind: "Hands-on workshop"
+  description: "Delivered Microsoft's Dashboard in a Day workshop to university students enrolled in my data visualization courses, helping them develop practical skills in data preparation, modeling, interactive reporting and dashboard design using Power BI."
+  url: "https://learn.microsoft.com/en-us/training/paths/dashboard-in-a-day/"
+  action: "Workshop resources"
+  topics: ["Power BI", "Data visualization", "Business intelligence"]

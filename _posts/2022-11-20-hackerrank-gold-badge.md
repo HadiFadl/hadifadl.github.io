@@ -4,7 +4,7 @@ title: "HackerRank SQL Gold Badge"
 published: true
 date: '2022-11-20'
 permalink: /recognition/hackerrank-gold-badge/
-image: /assets/img/websites/hackerrank.svg
+image: /assets/img/avatar-guru.jpg
 subtitle: HackerRank
 type: recognition
 show_in_news: false

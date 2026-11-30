@@ -19,8 +19,6 @@ academic_date: '2026'
 academic_date_label: Publication year
 academic_sort: '2026-01-01'
 academic_year: '2026'
-citation_venue: "Proceedings of the 6th IEEE Middle East & North Africa Communications Conference (MENACOMM)"
-pages: "1–6"
 ---
 This work addresses the conversion of context-aware quality assessment plans into executable validation logic.
 

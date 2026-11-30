@@ -19,11 +19,6 @@ academic_date: Jun 13, 2023
 academic_date_label: Published online
 academic_sort: '2023-06-13'
 academic_year: '2023'
-authors: "Fadlallah, H.; Kilany, R.; Dhayne, H.; El Haddad, R.; Haque, R.; Taher, Y.; Jaber, A."
-citation_venue: "Journal of Data and Information Quality"
-volume: "15"
-issue: "3"
-pages: "1–33"
 ---
 The term data quality refers to measuring the fitness of data regarding the intended usage. Poor data quality leads to inadequate, inconsistent, and erroneous decisions that could escalate the computational cost, cause a decline in profits, and cause customer churn. Thus, data quality is crucial for researchers and industry practitioners.
 Different factors drive the assessment of data quality. Data context is deemed one of the key factors due to the contextual diversity of real-world use cases of various entities such as people and organizations. Data used in a specific context (e.g., an organization policy) may need to be more efficacious for another context. Hence, implementing a data quality assessment solution in different contexts is challenging.

@@ -25,8 +25,8 @@
   action: "Explore Tech Blog"
   topics: ["Technical writing", "Student mentoring", "Knowledge sharing"]
 - title: "Microsoft Dashboard in a Day (DIAD)"
-  kind: "Hands-on workshop"
-  description: "Delivered Microsoft's Dashboard in a Day workshop to university students enrolled in my data visualization courses, helping them develop practical skills in data preparation, modeling, interactive reporting and dashboard design using Power BI."
+  kind: "Course-integrated workshop"
+  description: "Delivered Microsoft's Dashboard in a Day (DIAD) workshop as part of my university data visualization courses, helping students develop practical skills in data preparation, modeling, interactive reporting and dashboard design using Power BI."
   image: "/assets/img/teaching/power-bi-diad-dashboard.jpg"
   image_alt: "Power BI manufacturer analysis dashboard used in the Dashboard in a Day workshop"
   url: "https://learn.microsoft.com/en-us/training/paths/dashboard-in-a-day/"

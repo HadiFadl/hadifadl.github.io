@@ -20,6 +20,8 @@ const assert = require('node:assert/strict');
  await go('/teaching/');assert.equal(await count('.teaching-project'),2);assert.equal(await count('.teaching-project-links a[href="https://hadifadl.github.io/cap-lab/game/"]'),1);
  await go('/research/');assert.equal(await count('#academic-service a[href="https://www.webofscience.com/wos/author/record/QDO-6838-2026"]'),1);
  const pubs=await count('#publications [data-entry]');assert.ok(pubs>=13);
+ const typeLabels={'Journal':'Journal article','Conference':'Conference paper','Preprint':'Preprint','Doctoral thesis':'Doctoral thesis'};const typeColors=[];for(const [type,label] of Object.entries(typeLabels)){const badge=page.locator('#publications [data-subtype="'+type+'"] .kind').first();assert.equal((await badge.textContent()).trim(),label);typeColors.push(await badge.evaluate(e=>getComputedStyle(e).backgroundColor));}assert.equal(new Set(typeColors).size,4);
+ await page.locator('#theme').click();const darkColors=[];for(const type of Object.keys(typeLabels)){darkColors.push(await page.locator('#publications [data-subtype="'+type+'"] .kind').first().evaluate(e=>getComputedStyle(e).backgroundColor));}assert.equal(new Set(darkColors).size,4);await page.locator('#theme').click();
  assert.equal(await count('.research-map'),0);
  assert.equal(await count('#publications [data-entry]:not([hidden])'),pubs);
  await page.locator('#publications [data-search]').fill('BIGQA');

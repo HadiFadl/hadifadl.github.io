@@ -1,5 +1,6 @@
 - provider: "Coursera"
   url: "https://www.coursera.org/"
+  logo: "/assets/img/websites/coursera.svg"
   items:
   - title: "Clinical Data Models and Data Quality Assessments"
     url: "https://www.coursera.org/account/accomplishments/verify/WGV5V3D4F3TV"

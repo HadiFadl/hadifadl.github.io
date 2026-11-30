@@ -46,3 +46,24 @@ html[data-theme=dark] .kind.kind-publication-journal{background:#213e32;color:#a
 /* Published series: reuse the course accordion layout and emphasize internal navigation. */
 .series-description{font-size:.88rem;line-height:1.6;color:var(--muted);margin:10px 0 8px}.series-shortcut{display:flex;justify-content:flex-start;margin-bottom:14px}.button.small{min-height:30px;padding:5px 10px;font-size:.78rem}.article-profile-links{align-items:center}.article-profile-links .button.primary{font-size:.87rem;margin-right:4px}
 
+
+/* Searchable tag index: scoped to the portfolio tag archive. */
+.tag-index-total{color:var(--muted);font-size:.82rem;font-weight:650;white-space:nowrap}
+.tag-index-controls{margin:0 0 16px}
+.tag-index-controls>label{display:block;font-size:.8rem;font-weight:650;color:var(--muted);margin-bottom:5px}
+.tag-index-search{display:flex;gap:10px;align-items:center}
+.tag-index-search input{flex:1;min-width:0;width:100%;height:40px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:8px 12px;font:inherit;font-size:.88rem}
+.tag-index-controls .result-count{margin:8px 0 0}
+.tag-directory-list{display:flex;flex-wrap:wrap;gap:8px}
+.tag-directory-item{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);color:var(--ink);font-size:.85rem;font-weight:600;overflow-wrap:anywhere}
+.tag-directory-item:hover,.tag-directory-item[aria-current=true]{border-color:var(--accent);color:var(--accent);background:var(--accent2);text-decoration:none}
+.tag-entry-count{display:inline-flex;align-items:center;justify-content:center;min-width:25px;padding:0 6px;flex-shrink:0;border-radius:5px;background:var(--surface);color:var(--muted);font-size:.74rem;font-variant-numeric:tabular-nums}
+.tag-index [data-tag-empty]{margin-top:16px}
+.tag-result-group{min-width:0;margin:0 0 26px}
+.tag-result-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.tag-result-heading h3{font-size:1.18rem;overflow-wrap:anywhere}
+.tag-result-group .stack{gap:8px}
+.tag-result-group .entry{box-shadow:none}
+.tag-result-group .entry .source{overflow-wrap:anywhere}
+.tag-result-group .entry-actions{row-gap:4px}
+@media(max-width:760px){.tag-directory-list{gap:6px}.tag-directory-item{font-size:.79rem;padding:6px 8px}.tag-index-search{gap:6px}.tag-result-heading h3{font-size:1.07rem}}

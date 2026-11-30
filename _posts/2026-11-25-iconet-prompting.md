@@ -1,7 +1,8 @@
 ---
 layout: post
 title: Benchmarking Prompting Strategies for Agentic Data Quality Assessment
-date: '2026-11-25'
+date: '2026-10-15'
+permalink: /2026-11-25-iconet-prompting/
 published: true
 type: publication
 image: /assets/img/avatar-research.jpg
@@ -15,9 +16,9 @@ show_in_news: true
 tags:
 - research
 - data quality
-academic_date: "November 2026"
-academic_date_label: Publication month
-academic_sort: '2026-11-01'
+academic_date: "October 15, 2026"
+academic_date_label: Conference date
+academic_sort: '2026-10-15'
 academic_year: '2026'
 citation_venue: "Proceedings of the 2026 IEEE International Conference on Intelligent Computing and Next-Generation Technologies (ICONET)"
 pages: "1–6"

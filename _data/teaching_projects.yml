@@ -19,12 +19,16 @@
 - title: "Tech Blog — Student Technical Writing"
   kind: "Student mentoring"
   description: "As co-founder and main editor of Tech Blog, I have helped dozens of students turn their ideas and projects into technical articles, guiding them in communicating their work clearly and sharing their knowledge with a wider audience."
+  image: "/assets/img/teaching/tech-blog-screenshot.jpg"
+  image_alt: "Tech Blog publication homepage and recently published articles"
   url: "https://medium.com/munchy-bytes"
   action: "Explore Tech Blog"
   topics: ["Technical writing", "Student mentoring", "Knowledge sharing"]
 - title: "Microsoft Dashboard in a Day (DIAD)"
   kind: "Hands-on workshop"
   description: "Delivered Microsoft's Dashboard in a Day workshop to university students enrolled in my data visualization courses, helping them develop practical skills in data preparation, modeling, interactive reporting and dashboard design using Power BI."
+  image: "/assets/img/teaching/power-bi-diad-dashboard.jpg"
+  image_alt: "Power BI manufacturer analysis dashboard used in the Dashboard in a Day workshop"
   url: "https://learn.microsoft.com/en-us/training/paths/dashboard-in-a-day/"
   action: "Workshop resources"
   topics: ["Power BI", "Data visualization", "Business intelligence"]

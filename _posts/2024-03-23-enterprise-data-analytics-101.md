@@ -3,9 +3,9 @@ layout: post
 title: "Enterprise Data Analytics 101"
 published: true
 date: '2024-03-23'
-image: /assets/img/avatar-teaching.jpg
+image: /assets/img/teaching/enterprise-data-analytics-101.jpg
 subtitle: "Binary Brains · USAL Library"
-type: teaching
+type: workshops
 teaching_event: true
 show_in_news: true
 tags:
@@ -15,5 +15,7 @@ tags:
   - query optimization
 ---
 A workshop co-presented with Mohammad Shaalan, covering the fundamentals of data warehousing and query optimization.
+
+[View seminar poster ↗]({{ '/assets/img/teaching/enterprise-data-analytics-101.jpg' | relative_url }})
 
 [← Back to workshops and seminars]({{ '/teaching/' | relative_url }}#workshops-seminars)

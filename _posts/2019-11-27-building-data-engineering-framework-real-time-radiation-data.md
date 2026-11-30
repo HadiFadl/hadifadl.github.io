@@ -3,9 +3,10 @@ layout: post
 title: "Building a Data Engineering Framework for Real-Time Radiation Data"
 published: true
 date: '2019-11-27'
-image: /assets/img/avatar-teaching.jpg
+image: /assets/img/teaching/building-data-engineering-framework-certificate.jpg
+credential_image: /assets/img/teaching/building-data-engineering-framework-certificate.jpg
 subtitle: "University of Sciences and Arts in Lebanon (USAL)"
-type: teaching
+type: workshops
 teaching_event: true
 show_in_news: true
 tags:

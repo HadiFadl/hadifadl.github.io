@@ -42,4 +42,3 @@ html[data-theme=dark] .kind.kind-publication-journal{background:#213e32;color:#a
 /* Published series: reuse the course accordion layout and emphasize internal navigation. */
 .series-description{font-size:.88rem;line-height:1.6;color:var(--muted);margin:10px 0 8px}.series-shortcut{display:flex;justify-content:flex-start;margin-bottom:14px}.button.small{min-height:30px;padding:5px 10px;font-size:.78rem}.article-profile-links{align-items:center}.article-profile-links .button.primary{font-size:.87rem;margin-right:4px}
 
-.series-cover{margin:0 auto 24px;width:min(100%,340px);text-align:center}.series-cover img{display:block;width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line)}@media(max-width:520px){.series-cover{width:min(75%,260px);margin-bottom:18px}}

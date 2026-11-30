@@ -147,4 +147,4 @@ Exclude individual MongoDB University, Neo4j GraphAcademy, and Redis University 
 
 ## Published article series
 
-Manage the series in `_data/published_series.yml`. Each group has a title, description, and ordered list of article titles and URLs. The `/series/` page derives its counts from the data and uses the same expandable layout as Online courses. The homepage and Articles page link to this archive.
+Manage the series in `_data/published_series.yml`. Each group has a title, description, logo (a local image path), and ordered list of article titles and URLs. The `/series/` page derives its counts from the data and uses the same expandable layout as Online courses. The homepage and Articles page link to this archive.

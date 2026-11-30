@@ -1,4 +1,5 @@
 - title: "SSIS Bad Habits"
+  logo: "/assets/img/posts/ssislogo.png"
   description: "I have been working with SSIS for more than ten years and answering related questions on Stack Overflow for more than five years. During this period, I noted several bad practices that may affect the package performance used by SSIS users. I decided to start writing a series to explain those practices’ side effects and provide valuable resources."
   items:
   - title: "SSIS Bad Habits: Using Sort and Merge Join Components"
@@ -14,6 +15,7 @@
   - title: "SSIS Bad Habits: Decreasing SSIS Package Performance"
     url: "https://www.mssqltips.com/sqlservertip/7475/ssis-performance-tuning-design-etl-pipelines/?utm_source=HadiFadlallah"
 - title: "SSIS features face-to-face"
+  logo: "/assets/img/posts/ssislogo.png"
   description: "A series that aims to remove any confusion and to illustrate some of the differences between similar features provided by SQL Server Integration Services."
   items:
   - title: "SSIS OLE DB Source: SQL Command vs Table or View"
@@ -53,6 +55,7 @@
   - title: "SSIS term extraction vs. term lookup"
     url: "https://www.sqlshack.com/ssis-term-extraction-vs-term-lookup/"
 - title: "Learn Biml"
+  logo: "/assets/img/posts/bimllogo.png"
   description: "An introduction to Business Intelligence Markup Language (BIML)."
   items:
   - title: "Getting started with Biml"
@@ -76,6 +79,7 @@
   - title: "Building SSAS Tabular models using Biml"
     url: "https://www.sqlshack.com/building-ssas-tabular-models-using-biml/"
 - title: "SSIS Hadoop Components"
+  logo: "/assets/img/posts/hadooplogo.png"
   description: "A series that explains the SSIS Hadoop features added in SQL Server 2016."
   items:
   - title: "SSIS Hadoop Connection Manager and related tasks"
@@ -85,6 +89,7 @@
   - title: "Connecting to Apache Hive and Apache Pig using SSIS Hadoop components"
     url: "https://www.sqlshack.com/connecting-to-apache-hive-and-apache-pig-using-ssis-hadoop-components/"
 - title: "Sphinx search engine"
+  logo: "/assets/img/posts/sphinxlogo.png"
   description: "A series that explains how to install and use this search engine to create full-text indexes over relational databases (SQL Server)."
   items:
   - title: "Getting started with Sphinx search engine"
@@ -94,6 +99,7 @@
   - title: "Manticore search: a continuation of the Sphinx search engine"
     url: "https://www.sqlshack.com/manticore-search-a-continuation-of-the-sphinx-search-engine/"
 - title: "Integrating SQL Server with NoSQL databases"
+  logo: "/assets/img/avatar-nosql.jpg"
   description: "A series that explains different NoSQL database technologies, and how to integrate them with SQL Server databases"
   items:
   - title: "Import data from MongoDB to SQL Server using SSIS"
@@ -107,6 +113,7 @@
   - title: "Migrating SQL Server graph databases to ArangoDB"
     url: "https://www.sqlshack.com/migrating-sql-server-graph-databases-to-arangodb/"
 - title: "Installing Hadoop ecosystem technologies on Windows"
+  logo: "/assets/img/posts/hadooplogo.png"
   description: "A series that helps system administrator or data engineers while installing Big Data technologies on Windows operating system"
   items:
   - title: "Installing Hadoop 3.2.1 Single node cluster on Windows 10"
@@ -118,6 +125,7 @@
   - title: "Reasons to not install Hadoop on Windows"
     url: "https://medium.com/munchy-bytes/reasons-to-not-install-hadoop-on-windows-5bf22f3f0005"
 - title: "Installing Hadoop ecosystem technologies on Ubuntu"
+  logo: "/assets/img/posts/hadooplogo.png"
   description: "A series that helps system administrator or data engineers while installing Big Data technologies on Ubuntu operating system"
   items:
   - title: "Installing Hadoop 3.1.0 multi-node cluster on Ubuntu 16.04 Step by Step"

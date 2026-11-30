@@ -148,3 +148,7 @@ Exclude individual MongoDB University, Neo4j GraphAcademy, and Redis University 
 ## Published article series
 
 Manage the series in `_data/published_series.yml`. Each group has a title, description, logo (a local image path), and ordered list of article titles and URLs. The `/series/` page derives its counts from the data and uses the same expandable layout as Online courses. The homepage and Articles page link to this archive.
+
+## Undated recognition
+
+For achievements with no known issue date, use `_data/undated_recognition.yml` and a standalone detail page rather than a dated post. These entries appear after dated recognition entries; do not invent dates. Set `credential_url` to the public verification link.

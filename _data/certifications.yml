@@ -1,73 +1,127 @@
 - title: ACM Certified Reviewer
+  category: certification
   year: '2026'
   image: /assets/certificate/acm-certified-reviewer.jpg
 - title: Elsevier Certified Peer Reviewer
+  category: certification
   year: '2026'
   issued: "June 1, 2026"
   image: /assets/certificate/elsevier-certified-peer-reviewer.jpg
 - title: QuerySurge Certified BI Tester
+  category: certification
   year: '2024'
   issued: August 19, 2024
   image: /assets/certificate/querysurge-bi-tester.jpg
   url: "https://www.credly.com/badges/f2004566-2095-43b1-abf3-9db08facce37"
 - title: KNIME Basic Proficiency in KNIME Analytics Platform
+  category: certification
   year: '2024'
   image: /assets/certificate/knime-basic-proficiency.jpg
   url: "https://www.credly.com/badges/9c49d983-5458-47e6-8a95-093f8008e8ee/public_url"
 - title: HackerRank SQL (Advanced) skill assessment
+  category: skill_assessment
   score: 100% (2/2)
   image: /assets/certificate/HackerRank_AdvancedSQL.jpg
   year: '2022'
   url: "https://www.hackerrank.com/certificates/8d20eb7d4595"
 - title: Certified DevOps for Data Tester
+  category: certification
   score: 90% (45/50)
   image: /assets/certificate/querysurge-devops-data-tester.jpg
   year: '2022'
   issued: "November 20, 2022"
   url: "https://www.credly.com/badges/25f15728-5db9-4b7a-a9ec-504fff014a9a"
 - title: QuerySurge Certified ETL Tester
+  category: certification
   score: 84% (42/50)
   image: /assets/certificate/CertifiedETLTester_Badge.jpg
   year: '2022'
 - title: Redis Certified Developer
+  category: certification
   score: 81.14% (568/700)
   image: /assets/certificate/Redis_CertifiedDeveloper_44725023.jpg
   year: '2022'
   url: "https://www.credential.net/41f7f372-3729-40c3-8ba6-1daa6e572576#acc.BMNnQzlJ"
 - title: C100DEV - MongoDB Certified Developer Associate Exam
+  category: certification
   score: 84.33% (506/600)
   image: /assets/certificate/MongoDB_137942193.jpg
   year: '2021'
   url: "https://www.credly.com/badges/dfd3df23-216b-47d0-a158-d9be4b83183f"
 - title: Neo4j Graph Data Science Certified
+  category: certification
   score: 82.8% (48/58)
   image: /assets/certificate/Neo4jGraphDataScience.jpg
   year: '2021'
   url: "https://graphacademy.neo4j.com/c/3c8c457d-5fd2-4a0a-bb5a-062794664658"
 - title: Neo4j 4.0 Certified
+  category: certification
   score: 82.7%  (43/52)
   image: /assets/certificate/Neo4j 4.png
   year: '2021'
 - title: ArangoDB Certified Professional
+  category: certification
   score: 89.5% (51/57)
   image: /assets/certificate/ArangoDB CP.png
   year: '2021'
 - title: Neo4j Certification
+  category: certification
   score: 85.3%  (82/102)
   image: /assets/certificate/Neo4j CP.png
   year: '2021'
   url: "https://graphacademy.neo4j.com/c/352d58ad-b60a-46bb-9dbf-684ed5f858be"
 - title: Beirut AI Bootcamp — Certificate of Completion
+  category: workshop
   year: '2021'
   issued: January 29, 2021
   image: /assets/certificate/beirut-ai-bootcamp.jpg
 - title: DataCamp Data Analyst in Python
+  category: certification
   year: '2019'
   issued: "June 26, 2019"
   image: /assets/certificate/datacamp-data-analyst-python.jpg
   url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/992afaf2faf8f41681fd8bd0430b4d354221f3b4"
 - title: DataCamp Python Developer
+  category: certification
   year: '2018'
   issued: "March 15, 2018"
   image: /assets/certificate/datacamp-python-developer.jpg
   url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/bc114332e5a40c4329c028994be45c8a6b69915b"
+- title: "AI and Computer Vision"
+  category: workshop
+  issuer: "Microsoft Learn"
+  year: '2021'
+  image: "/assets/certificate/Microsoft_AI.png"
+- title: "Introduction to AI technical workshop"
+  category: workshop
+  issuer: "Beirut AI"
+  year: '2021'
+  image: "/assets/certificate/IntrotoAI.png"
+- title: "First AI Weekend — Technical Track"
+  category: workshop
+  issuer: "Beirut AI"
+  year: '2020'
+  image: "/assets/certificate/AiWeekend.png"
+- title: "Data Science and Machine Learning workshop"
+  category: workshop
+  issuer: "Developer Circles Beirut"
+  year: '2018'
+  image: "/assets/certificate/Data Science and Machine Learning.jpg"
+- title: "MIT App Inventor course"
+  category: workshop
+  issuer: "University of Sciences and Arts in Lebanon"
+  year: '2017'
+  image: "/assets/certificate/Mobile Application Course.jpg"
+- title: "Ethical Hacking workshop"
+  category: workshop
+  issuer: "SAIT Experts"
+  year: '2017'
+  image: "/assets/certificate/Ethical Hacking.jpg"
+- title: "System and Network Administration"
+  category: workshop
+  year: '2017'
+  image: "/assets/certificate/System And Network Administration.jpg"
+- title: "Programming SQL Server"
+  category: workshop
+  year: '2016'
+  image: "/assets/certificate/Programming SQL Server.jpg"

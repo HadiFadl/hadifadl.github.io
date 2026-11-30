@@ -128,3 +128,7 @@ For publication pages use `authors` as a semicolon-separated list in publication
 Add projects to `_data/teaching_projects.yml` with title, kind, description, image, image_alt, url, source, action and topics. The Teaching page renders the cards automatically.
 
 For invitation news, create a separate dated announcement post using the actual invitation date, with a title such as “Invited to serve as a TPC member for [conference]” or “Invited to serve as a Reviewer for [conference]”. Set `type: announcement` and link the relevant existing academic-service entry using `external_url` or a Markdown link. Keep the original service post and its historical URL unchanged; the announcement should not inflate academic-service counts. Do not substitute conference or certificate dates for invitation dates.
+
+## Credential categories
+
+Use `category: certification`, `category: workshop`, or `category: skill_assessment` in `_data/certifications.yml`. Coursera professional certificates use `category: certification` in `_data/coursera_professional.yml` and appear in the same Certifications grid. Awards and other recognition remain separate. Do not duplicate a workshop or bootcamp in multiple categories.

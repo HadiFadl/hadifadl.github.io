@@ -64,10 +64,13 @@
   url: "https://www.credly.com/badges/25f15728-5db9-4b7a-a9ec-504fff014a9a"
 - title: HackerRank SQL (Advanced) skill assessment
   category: skill_assessment
+  pinned: true
+  issuer: "HackerRank"
   score: 100% (2/2)
   image: /assets/certificate/HackerRank_AdvancedSQL.jpg
   year: '2022'
-  sort_date: '2022'
+  issued: "November 20, 2022"
+  sort_date: '2022-11-20'
   url: "https://www.hackerrank.com/certificates/8d20eb7d4595"
 - title: QuerySurge Certified ETL Tester
   category: certification
@@ -141,7 +144,7 @@
   issued: "January 20, 2020"
   year: '2020'
   sort_date: '2020-01-20'
-  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  image: "/assets/img/websites/pluralsight-skill-iq.png"
   assessment_status: "Retired assessment"
   url: "https://app.pluralsight.com/profile/hadi-fadlallah"
   link_label: "View Pluralsight profile"
@@ -154,7 +157,7 @@
   issued: "January 19, 2020"
   year: '2020'
   sort_date: '2020-01-19'
-  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  image: "/assets/img/websites/pluralsight-skill-iq.png"
   assessment_status: "Retired assessment"
   url: "https://app.pluralsight.com/profile/hadi-fadlallah"
   link_label: "View Pluralsight profile"
@@ -180,7 +183,7 @@
   issued: "May 2, 2019"
   year: '2019'
   sort_date: '2019-05-02'
-  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  image: "/assets/img/websites/pluralsight-skill-iq.png"
   assessment_status: "Retired assessment"
   url: "https://app.pluralsight.com/profile/hadi-fadlallah"
   link_label: "View Pluralsight profile"
@@ -193,7 +196,7 @@
   issued: "April 16, 2019"
   year: '2019'
   sort_date: '2019-04-16'
-  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  image: "/assets/img/websites/pluralsight-skill-iq.png"
   assessment_status: "Retired assessment"
   url: "https://app.pluralsight.com/profile/hadi-fadlallah"
   link_label: "View Pluralsight profile"
@@ -206,7 +209,7 @@
   issued: "April 16, 2019"
   year: '2019'
   sort_date: '2019-04-16'
-  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  image: "/assets/img/websites/pluralsight-skill-iq.png"
   assessment_status: "Retired assessment"
   url: "https://app.pluralsight.com/profile/hadi-fadlallah"
   link_label: "View Pluralsight profile"
@@ -219,7 +222,7 @@
   issued: "April 16, 2019"
   year: '2019'
   sort_date: '2019-04-16'
-  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  image: "/assets/img/websites/pluralsight-skill-iq.png"
   url: "https://app.pluralsight.com/profile/hadi-fadlallah"
   link_label: "View Pluralsight profile"
 
@@ -231,7 +234,7 @@
   issued: "April 15, 2019"
   year: '2019'
   sort_date: '2019-04-15'
-  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  image: "/assets/img/websites/pluralsight-skill-iq.png"
   url: "https://app.pluralsight.com/profile/hadi-fadlallah"
   link_label: "View Pluralsight profile"
 
@@ -250,7 +253,7 @@
   issued: "February 2, 2018"
   year: '2018'
   sort_date: '2018-02-02'
-  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  image: "/assets/img/websites/pluralsight-skill-iq.png"
   url: "https://app.pluralsight.com/profile/hadi-fadlallah"
   link_label: "View Pluralsight profile"
 
@@ -262,7 +265,7 @@
   issued: "February 2, 2018"
   year: '2018'
   sort_date: '2018-02-02'
-  image: "/assets/img/websites/pluralsight-skill-iq.svg"
+  image: "/assets/img/websites/pluralsight-skill-iq.png"
   assessment_status: "Retired assessment"
   url: "https://app.pluralsight.com/profile/hadi-fadlallah"
   link_label: "View Pluralsight profile"

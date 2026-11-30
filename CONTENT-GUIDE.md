@@ -132,3 +132,5 @@ For invitation news, create a separate dated announcement post using the actual 
 ## Credential categories
 
 Use `category: certification`, `category: workshop`, or `category: skill_assessment` in `_data/certifications.yml`. Coursera professional certificates use `category: certification` in `_data/coursera_professional.yml` and appear in the same Certifications grid. Awards and other recognition remain separate. Do not duplicate a workshop or bootcamp in multiple categories.
+
+For each credential, set `sort_date` to its actual issue date in ISO `YYYY-MM-DD` format, or just `YYYY` if the month/day is unknown. Sections sort newest first. Year-only entries appear after dated entries from the same year; dates shown to visitors remain unchanged.

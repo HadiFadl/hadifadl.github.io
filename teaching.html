@@ -4,21 +4,73 @@ title: Teaching
 permalink: /teaching/
 description: Teaching experience, interactive laboratories, educational games, hands-on workshops and student technical writing.
 ---
-<div class="page-head"><span class="eyebrow">Education · Interactive learning</span><h1>Teaching experience</h1><p>University teaching since September 2021, with a focus on data science, data engineering and distributed data systems.</p></div>
-<section class="teaching-intro"><div><span class="eyebrow">Learning by experimentation</span><h2>Educational projects</h2><p>Resources and initiatives that help students explore theoretical concepts through practical experiments, guided challenges, hands-on workshops and technical writing.</p></div><div class="teaching-subjects"><span>Data science</span><span>Big data</span><span>Databases</span><span>Data visualization</span></div></section>
-<div class="teaching-projects">
-{% for project in site.data.teaching_projects %}
-<article class="teaching-project">{% if project.image %}<a class="teaching-screenshot" href="{{ project.url | escape }}"><img src="{{ project.image | relative_url | escape }}" alt="{{ project.image_alt | escape }}" loading="lazy" width="800" height="450"></a>{% endif %}<div class="teaching-project-body"><span class="eyebrow">{{ project.kind | escape }}</span><h2>{{ project.title | escape }}</h2><p>{{ project.description | escape }}</p><div class="tags">{% for topic in project.topics %}<span>{{ topic | escape }}</span>{% endfor %}</div><div class="teaching-project-links"><a class="button primary" href="{{ project.url | escape }}">{{ project.action | escape }} ↗</a>{% if project.source %}<a class="button" href="{{ project.source | escape }}">Source &amp; documentation ↗</a>{% endif %}</div></div></article>
-{% endfor %}
+<div class="page-head">
+  <span class="eyebrow">Education · Interactive learning</span>
+  <h1>Teaching experience</h1>
+  <p>University teaching since September 2021, with a focus on data science, data engineering and distributed data systems.</p>
 </div>
+<nav class="section-nav" aria-label="Teaching sections">
+  <a href="#educational-projects">Educational projects</a>
+  <a href="#workshops-seminars">Workshops &amp; seminars</a>
+</nav>
 
-<section id="workshops-seminars" class="separated">
-  <div class="section-head"><h2>Workshops &amp; Seminars</h2></div>
+<section id="educational-projects" aria-labelledby="educational-projects-heading">
+  <div class="section-head"><h2 id="educational-projects-heading">Educational projects</h2></div>
+  <p class="course-intro">Resources and initiatives that help students explore theoretical concepts through practical experiments, guided challenges, hands-on workshops and technical writing.</p>
+  <div class="teaching-projects">
+    {% for project in site.data.teaching_projects %}
+    <article class="teaching-project">
+      {% if project.image %}
+      <a class="teaching-screenshot" href="{{ project.url | escape }}">
+        <img src="{{ project.image | relative_url | escape }}" alt="{{ project.image_alt | escape }}" loading="lazy" width="800" height="450">
+      </a>
+      {% endif %}
+      <div class="teaching-project-body">
+        <div class="teaching-card-meta"><span class="eyebrow">{{ project.kind | escape }}</span></div>
+        <h3>{{ project.title | escape }}</h3>
+        <p>{{ project.description | escape }}</p>
+        <div class="tags">{% for topic in project.topics %}<span>{{ topic | escape }}</span>{% endfor %}</div>
+        <div class="teaching-project-links">
+          <a class="button primary" href="{{ project.url | escape }}">{{ project.action | escape }} ↗</a>
+          {% if project.source %}<a class="button" href="{{ project.source | escape }}">Source &amp; documentation ↗</a>{% endif %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="workshops-seminars" class="separated" aria-labelledby="workshops-seminars-heading">
+  <div class="section-head"><h2 id="workshops-seminars-heading">Workshops &amp; seminars</h2></div>
   <p class="course-intro">Selected workshops and seminars delivered in academic and community settings.</p>
-  <div class="stack">
+  <div class="teaching-projects">
     {% assign teaching_events = site.posts | where: 'teaching_event', true %}
     {% for post in teaching_events %}
-      {% include portfolio-card.html post=post %}
+    <article class="teaching-project">
+      {% if post.image %}
+      <a class="teaching-screenshot" href="{{ post.url | relative_url }}">
+        <img src="{{ post.image | relative_url | escape }}" alt="{{ post.title | escape }} — {% if post.credential_image %}certificate{% else %}event poster{% endif %}" loading="lazy">
+      </a>
+      {% endif %}
+      <div class="teaching-project-body">
+        <div class="teaching-card-meta">
+          <span class="eyebrow">{% if post.tags contains 'seminar' %}Seminar{% elsif post.tags contains 'workshop' %}Workshop{% else %}Workshop &amp; seminar{% endif %}</span>
+          <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %d, %Y' }}</time>
+        </div>
+        <h3>{{ post.title | escape }}</h3>
+        {% if post.subtitle %}<p class="teaching-event-source">{{ post.subtitle | escape }}</p>{% endif %}
+        <p>{{ post.excerpt | strip_html | strip_newlines | strip | escape }}</p>
+        <div class="tags">{% for tag in post.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | uri_escape }}">{{ tag | escape }}</a>{% endfor %}</div>
+        <div class="teaching-project-links">
+          <a class="button primary" href="{{ post.url | relative_url }}">More details →</a>
+          {% if post.credential_image %}
+          <a class="button" href="{{ post.credential_image | relative_url }}" data-certificate data-certificate-title="{{ post.title | escape }}">View certificate ↗</a>
+          {% elsif post.image %}
+          <a class="button" href="{{ post.image | relative_url }}">View poster ↗</a>
+          {% endif %}
+        </div>
+      </div>
+    </article>
     {% endfor %}
   </div>
 </section>

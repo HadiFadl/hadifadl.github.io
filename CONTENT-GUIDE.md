@@ -116,3 +116,9 @@ Keep `date` as the website announcement date (and keep existing URLs). Set `acad
 Coursera professional certificate programs are in `_data/coursera_professional.yml`. Add credential links and dates when verified.
 
 Use a bibliographic publication year for `academic_year`; service entries may instead use conference edition year. For unknown review years use `Not specified` and an internal sort key of `0000-01-01`. Do not display internal sort keys. Historical CV imports are hidden from news.
+
+## Discovery and publication details
+
+Homepage contribution counts are derived from posts and credential data. Research and article topic filters use titles and tags; optionally set `topics: [context, quality]` for research or `topics: [sql, etl]` for articles to add explicit topic matches. Research topic keys: context, bigdata, quality, ai, governance. Article keys: sql, etl, bigdata, ai, bi, quality. A post may match more than one. Keep titles and tags accurate.
+
+For publication pages use `authors` as a semicolon-separated list in publication order, `citation_venue` for the full venue, and optional `volume`, `issue`, `pages` and `doi`. BibTeX and citation copying use these fields. Omit information that is not available. Use `credential_image` for academic-service certificates; the website displays a preview with a full-image link. Service grouping uses the role and journal/conference description.

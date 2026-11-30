@@ -19,6 +19,8 @@ academic_date: May 27, 2026
 academic_date_label: Added to IEEE Xplore
 academic_sort: '2026-05-27'
 academic_year: '2026'
+citation_venue: "Proceedings of the 6th IEEE Middle East & North Africa Communications Conference (MENACOMM)"
+pages: "1–6"
 ---
 This work explores an agentic AI approach to context-aware and autonomous data quality assessment.
 

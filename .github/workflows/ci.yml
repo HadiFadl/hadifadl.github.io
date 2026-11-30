@@ -13,3 +13,9 @@ jobs:
         run: bundle exec jekyll build --strict_front_matter
         env:
           JEKYLL_ENV: production
+      - name: Test browser interactions
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 --directory _site >/tmp/portfolio-server.log 2>&1 &
+          node .github/tests/portfolio-browser.cjs

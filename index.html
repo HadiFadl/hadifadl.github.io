@@ -10,7 +10,7 @@ title: Hadi Fadlallah
 <a href="{{ '/articles/' | relative_url }}"><strong>{{ articles.size }}</strong><span>Technical article entries</span></a>
 <a href="{{ '/research/' | relative_url }}#academic-service"><strong>{{ service_entries.size }}</strong><span>Academic service entries</span></a>
 <a href="{{ '/certification/' | relative_url }}"><strong>{{ credential_count }}</strong><span>Credential &amp; training entries</span></a>
-<a href="https://stackoverflow.com/users/7031230/hadi?tab=answers"><strong>1500+</strong><span>Answers on Stack Overflow</span></a>
+<a href="https://stackoverflow.com/users/7031230/hadi?tab=answers"><strong>~1500</strong><span>Answers on Stack Overflow</span></a>
 </section>
 <div class="home-grid"><div class="main-column"><section class="homepage-news" aria-labelledby="home-news-title"><div class="section-head"><div><span class="eyebrow">What's new</span><h2 id="home-news-title">Latest news &amp; updates</h2></div><a href="{{ '/news/' | relative_url }}">All →</a></div><div class="stack">{% assign shown = 0 %}{% for post in site.posts %}{% unless post.show_in_news == false %}{% include portfolio-card.html post=post %}{% assign shown = shown | plus: 1 %}{% if shown == 8 %}{% break %}{% endif %}{% endunless %}{% endfor %}</div><a class="button full" href="{{ '/news/' | relative_url }}">Browse the news archive →</a></section>
 </div>

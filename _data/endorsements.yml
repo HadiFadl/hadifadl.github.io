@@ -1,5 +1,9 @@
 - name: "Bill Fellows"
-  role: "SQL Server & SSIS community"
+  role: "Former Microsoft Data Platform MVP"
+  profile_url: "https://stackoverflow.com/users/181965/billinkc"
+  role_url: "https://www.dcac.com/2021/07/12/today-we-welcome-bill-fellows-to-dcac/"
+  distinction: "No. 1 all-time SSIS answerer on Stack Overflow"
+  distinction_url: "https://stackoverflow.com/tags/ssis/topusers"
   initials: "BF"
   tag: "Community Recognition"
   quotes:
@@ -20,13 +24,15 @@
   screenshot: "/assets/img/endorsements/brian-lockwood.webp"
 
 - name: "John Miner"
-  role: "Data Architect"
+  role: "Senior Data Architect · Microsoft Data Platform MVP"
+  profile_url: "https://mvp.microsoft.com/en-US/MVP/profile/d59307f9-3c9a-e411-93f2-9cb65495d3c4"
   initials: "JM"
   tag: "Award Endorsement"
   quotes:
     - "I am endorsing Hadi Fadlallah for Rookie of the year award. He wrote some great articles SSIS bad habits."
   highlight: "MSSQLTips Rookie of the Year 2022"
   source: "LinkedIn article"
+  screenshot: "/assets/img/endorsements/john-miner.webp"
   url: "https://www.linkedin.com/pulse/author-year-2022-mssqltips-john-miner/"
   link_label: "Read original article"
 

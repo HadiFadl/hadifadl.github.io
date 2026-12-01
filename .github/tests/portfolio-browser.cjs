@@ -22,11 +22,17 @@ const assert = require('node:assert/strict');
  assert.equal(await count('#recommendations .endorsement-initials'),4);
  assert.equal(await count('#recommendations .endorsement-role'),4);
  assert.equal(await count('#recommendations .endorsement-highlight'),4);
- assert.equal(await count('#recommendations .endorsement-link'),4);
+ assert.equal(await count('#recommendations .endorsement-link'),5);
  const endorsementSizes=await page.locator('#recommendations .endorsement-card').evaluateAll(cards=>cards.map(card=>card.getBoundingClientRect().height));assert.ok(Math.max(...endorsementSizes)-Math.min(...endorsementSizes)<2,'Endorsement cards should have equal heights on desktop');
 
  assert.deepEqual(await page.locator('#recommendations .endorsement-card h3').allTextContents(),['Bill Fellows','Brian Lockwood','John Miner','Vesna Strahinić']);
- assert.equal(await count('#recommendations a[data-certificate]'),2);
+ assert.equal(await count('#recommendations a[data-certificate]'),3);
+ assert.equal(await count('#recommendations a[data-certificate][href="/assets/img/endorsements/john-miner.webp"]'),1);
+ assert.equal(await count('#recommendations a[href="https://stackoverflow.com/users/181965/billinkc"]'),1);
+ assert.equal(await count('#recommendations a[href="https://stackoverflow.com/tags/ssis/topusers"]'),1);
+ assert.equal(await count('#recommendations a[href="https://www.dcac.com/2021/07/12/today-we-welcome-bill-fellows-to-dcac/"]'),1);
+ assert.equal(await count('#recommendations a[href="https://mvp.microsoft.com/en-US/MVP/profile/d59307f9-3c9a-e411-93f2-9cb65495d3c4"]'),1);
+
  assert.equal(await count('#recommendations a[href="https://www.linkedin.com/pulse/author-year-2022-mssqltips-john-miner/"]'),1);
  assert.equal(await count('#recommendations a[href="https://www.linkedin.com/in/hadi-fadlallah/details/recommendations/"]'),2);
  for(const link of await page.locator('#recommendations a[data-certificate]').all()){await link.click();await page.locator('dialog[open] img').waitFor();await page.locator('dialog[open] img').evaluate(i=>i.decode());await page.locator('dialog[open] button').click();assert.equal(await count('dialog[open]'),0);}

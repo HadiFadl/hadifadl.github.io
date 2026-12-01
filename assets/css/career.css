@@ -62,3 +62,13 @@ html[data-theme=dark] .career-academic{--career-color:#8cddd0}
 .endorsement-actions{display:flex;justify-content:center;margin-top:18px}
 .endorsement-actions .button{gap:8px;text-align:center}
 @media(max-width:760px){.endorsement-grid{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;gap:12px}.endorsement-card{padding:16px;gap:12px}.endorsement-quote{padding:12px}}
+
+/* Endorsement profile and source links */
+.endorsement-profile{color:var(--ink);text-decoration:none}
+.endorsement-profile:hover,.endorsement-role a:hover,.endorsement-distinction a:hover{text-decoration:underline;color:var(--accent)}
+.endorsement-role a{color:inherit}
+.endorsement-distinction{font-size:.76rem;line-height:1.4;margin-top:3px;font-weight:650}
+.endorsement-person{align-items:flex-start;min-height:72px}
+.endorsement-source-row{display:grid;gap:6px}
+.endorsement-source-links{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+@media(max-width:760px){.endorsement-person{min-height:0}}

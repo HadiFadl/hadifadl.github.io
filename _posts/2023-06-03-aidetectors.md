@@ -11,4 +11,6 @@ tags:
 subtitle: Tech Blog
 type: article
 ---
-In this article, we will examine the effectiveness of several popular AI detectors by subjecting them to a human-written paragraph and an AI-generated text. Subsequently, we will analyze and discuss the outcomes obtained from these tests.
+This article examines the reliability of AI-generated text detection through a small experiment conducted in 2023. Eight popular detectors, including GPTZero, Copyleaks and OpenAI's former classifier, were tested using two samples: a ChatGPT-generated introduction and a human-written paragraph proofread with Grammarly.
+
+Four detectors incorrectly labeled the human-written sample as AI-generated. The article also reports inconsistent classifications of the generated sample and discusses the risks of false positives and false negatives in publishing. The findings illustrate limitations of the tested systems rather than establishing general accuracy rates.

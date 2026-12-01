@@ -11,4 +11,6 @@ tags:
 subtitle: Tech Blog
 type: article
 ---
-In this article, we will be asking several questions about prompt engineering. It is worth noting that while ChatGPT has been trained over a vast amount of data up to 2021, prompt engineering has only recently become a buzzword in 2023.
+Presented as an interview with ChatGPT in April 2023, this article explores the model's understanding of prompt engineering, its history, perceived importance and potential applications. The questions cover contextual information, prompt complexity, few-shot learning, prompt tuning and the relationship with broader language model development techniques.
+
+The conversation also asks for learning resources, practical experimentation strategies, certification options and expectations for the field. The answers are published without editing, making the article a historical record of ChatGPT's responses rather than an independently validated technical guide.

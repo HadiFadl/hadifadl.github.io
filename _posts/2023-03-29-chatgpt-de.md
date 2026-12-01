@@ -11,4 +11,6 @@ tags:
 subtitle: Tech Blog
 type: article
 ---
-Interviewing ChatGPT is an article series where we delve into various technical domains by conversing with ChatGPT. With its knowledge base and natural language processing capabilities, ChatGPT can provide insights and answers to various technical questions. In this article, we will be asking several questions about data engineering.
+This March 2023 interview with ChatGPT explores data engineering through questions about its purpose, evolution, core concepts and learning pathways. The conversation covers data modeling, integration, warehousing, governance, cloud infrastructure and the growing importance of distributed and real-time processing.
+
+ChatGPT discusses open-source technologies such as Hadoop, Spark, Kafka and Airflow alongside commercial platforms, and suggests programming skills, practical projects and certifications for learners. The original responses are reproduced without editing, providing a historical perspective on how the model described the field at that time.

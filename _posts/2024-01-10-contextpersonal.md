@@ -11,4 +11,6 @@ tags:
 subtitle: Tech Blog
 type: article
 ---
-In this article, I will briefly discuss how context awareness can be applied in different life sectors such as education, religion, and others.
+Drawing on doctoral research into context-aware data quality assessment, this essay considers how the same information can require different quality criteria depending on its intended use. A customer dataset, for example, may be evaluated differently for online transactions and market research.
+
+The discussion extends this principle to student assessment, religious judgments and everyday interpersonal decisions. It argues that recognizing individual circumstances and the limits of available information can encourage more thoughtful evaluation, empathy and adaptability, without requiring acceptance of harmful behavior.

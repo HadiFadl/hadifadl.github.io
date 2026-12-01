@@ -102,13 +102,13 @@ Use the existing `image` field exactly as before. Original `avatar-*` images are
 
 ## Deployment (safe trial)
 
-1. Back up the live repository or create a branch from its latest master commit.
-2. Unzip the redesigned repository. Compare its contents with the latest repository; this source snapshot is from May 12, 2026, with the last post dated February 26, 2026. **Do not overwrite newer posts or assets.** Preserve any content added since the snapshot. New posts should use the metadata above.
-3. Commit the changes to a trial branch or a separate test repository. For a project test repository, configure its `baseurl` if necessary; original legacy posts contain root-relative image links, so a test at a root domain is preferred for complete fidelity.
-4. In GitHub Pages Settings use Deploy from a branch, root folder, on your intended test/publishing branch. Check the Pages build log. Inspect all pages and test post links, image links, filters and mobile layout before merging.
-5. Once verified, merge into the live publishing branch. No live site changes were made when generating this ZIP.
+1. Create a development branch from the latest `master` commit.
+2. Add or edit content using the metadata above, keeping existing dates and permalinks intact.
+3. Check the GitHub Actions Jekyll build and browser tests for the development branch. For local preview, use `bundle exec jekyll serve` after installing the dependencies.
+4. Inspect the main pages, post links, images, filters and mobile layout. Keep production GitHub Pages pointed at `master` during validation.
+5. Merge the development branch only after verification.
 
-The original theme's files are retained where not replaced. The new site uses native Jekyll Liquid, CSS and plain JavaScript. The local environment could not install Jekyll, so the actual GitHub Pages build must be confirmed before switching the production site.
+The website uses custom Jekyll Liquid templates, CSS and plain JavaScript. See [README.md](README.md) for the directory structure and [MIGRATION-NOTES.md](MIGRATION-NOTES.md) for compatibility details.
 
 ## Academic dates
 Keep `date` as the website announcement date (and keep existing URLs). Set `academic_date` to the verified display date or range, `academic_date_label` to its meaning (e.g. Published online, Conference dates, Review completed, Invited), `academic_year` to the year, and `academic_sort` to an ISO date used only for ordering. For year/month-only dates, use a representative sort date, never display it as an exact date. Do not use conference dates as invitation or review dates.

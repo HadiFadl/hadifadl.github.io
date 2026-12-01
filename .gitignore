@@ -1,13 +1,17 @@
-# project
-_site
-.sass-cache
-.vagrant
+# Jekyll build and dependencies
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+Gemfile.lock
 
-# general
+# Browser tests and local tooling
+node_modules/
+playwright-report/
+test-results/
+
+# OS metadata
 .DS_Store
 Thumbs.db
 ehthumbs.db
-
-Gemfile.lock
-
-beautiful-jekyll-theme-*.gem

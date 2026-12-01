@@ -13,4 +13,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-I will briefly remind you about the data wrangling concept in this article. Then, I will dive into the SQL Server functions used to create a custom data wrangling tool.
+This article introduces data wrangling and demonstrates how built-in SQL Server functionality can prepare data for analysis. Examples use string manipulation to normalize or extract information from text, conversion functions to parse values and detect incompatible data types, and aggregation to produce useful descriptive statistics.
+
+The discussion also covers joining datasets, restructuring results through pivoting and unpivoting, and organizing complex transformations with common table expressions. These examples illustrate how T-SQL can support cleaning, transformation and integration within database-centered data preparation workflows.

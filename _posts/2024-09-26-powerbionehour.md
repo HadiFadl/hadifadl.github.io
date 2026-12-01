@@ -10,4 +10,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-One of the best business intelligence tools is Microsoft’s Power BI, which makes it possible for organizations to interact with, understand, and make decisions using its data. It connects different sources of data (SQL Server on-premises, cloud databases, Salesforce, etc.), changes raw information into reports, apps and dashboards, and enables data analysis on this information. The significance of Power BI lies in its capacity to simplify complex data so that every employee at any level can work with it, from line managers to supervisors to chief executive officers, thereby promoting a culture of well-informed real-time decisions. It is an essential tool for businesses that wish to use data as an asset by utilizing a user-friendly interface and integrating other Microsoft products (Azure, Microsoft Fabric, Excel, Office 365, SharePoint, etc.) with strong security features.
+This hands-on tutorial introduces Power BI Desktop through a COVID-19 dataset. It explains how to import data, navigate the report and data interfaces, and prepare the dataset using Power Query before building a report.
+
+The demonstration creates a line chart to examine cumulative cases over time and four cards displaying new cases, new deaths, cumulative cases and cumulative deaths. It explains how to configure date fields, aggregation and visual formatting. The resulting interactive report illustrates how selecting a point on the time series updates the associated indicators.

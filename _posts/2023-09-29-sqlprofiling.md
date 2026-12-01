@@ -13,4 +13,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-This step-by-step technical article will explore how to perform data profiling on a database using SQL code. We will use a combination of SQL queries to gather various metrics and statistics about the data, such as column data types, null values, data length, and more. Ultimately, all SQL code portions are combined within a comprehensive script I used for years to examine SQL Server databases.
+This article develops a reusable T-SQL script for profiling SQL Server database tables and columns. It combines system metadata with dynamically generated queries to collect information about column definitions, keys, indexes, partitions, row counts, storage, missing values and observed string lengths.
+
+The script also checks whether certain values suggest alternative temporal data types or contain unexpected dates. Results are consolidated into a global temporary statistics table for further analysis. The resulting database profile helps identify potential design and data quality concerns and provides a foundation for reporting and more targeted investigation.

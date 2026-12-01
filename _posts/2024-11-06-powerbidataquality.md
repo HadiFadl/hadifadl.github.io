@@ -10,4 +10,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-In a previous tip, we provided a data profiling script for SQL Server to collect information. The script was intended to collect information about the structure and data in a specific database. Still, the large number of columns in the result table made it harder to investigate and analyze the output.
+This tutorial develops a Power BI dashboard for exploring the output of a previously published SQL Server data profiling script. It organizes profiling results at table level and creates calculated columns and visual indicators for missing primary keys, clustered indexes and potential storage issues.
+
+Conditionally formatted cards and a table visual highlight excessive declared column lengths, potentially unsuitable data types, unexpected dates and missing values. The report provides an overview of database design and data quality concerns, with suggestions for extending the dashboard to examine individual columns in greater detail.

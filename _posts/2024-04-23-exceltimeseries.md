@@ -12,4 +12,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-In this article, we look at how to visualize time-series data using Excel with a walkthrough of how this is done with a sample dataset.
+This tutorial uses radiation monitoring measurements to demonstrate time-series visualization in Microsoft Excel. It explains how to configure line charts, select temporal and numerical fields, and add a linear trendline to examine changes in radiation dose rates over time.
+
+A moving-average trendline reduces short-term noise and reveals a recurring annual pattern. Additional visualizations examine temperature and rainfall, including the use of different axis scales for variables with contrasting magnitudes. The discussion distinguishes observing recurring behavior from determining whether the pattern is seasonal or cyclical and identifying its underlying causes.

@@ -12,4 +12,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-In this article, I'll show you how to check out an app's log using the Python Matplotlib library and see when warnings and errors happen.
+This article demonstrates how to visualize application log activity using pandas and Matplotlib. It prepares timestamped counts of errors, warnings and informational messages and pivots the data to create separate time series for each message category.
+
+The first example plots all three series together, configuring labels, markers and colors. A second example displays the categories in vertically arranged subplots with a shared time axis and separate count scales. This arrangement makes less frequent events easier to examine when message volumes differ substantially, supporting visual investigation of application behavior.

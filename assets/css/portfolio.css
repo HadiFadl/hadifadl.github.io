@@ -70,3 +70,7 @@ html[data-theme=dark] .kind.kind-publication-journal{background:#213e32;color:#a
 .kind.kind-script{background:#ffedd5;color:#9a3412}html[data-theme=dark] .kind.kind-script{background:#512c15;color:#fdba74}
 
 @media(max-width:760px){.portfolio-stats>a:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* Match the square avatars in the homepage featured article and publication panels. */
+.series-providers .course-logo{width:44px;min-width:44px;height:44px;padding:0;border-radius:8px;background:transparent}
+.series-providers .course-logo img{width:44px;height:44px;max-width:none;max-height:none;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--surface2)}

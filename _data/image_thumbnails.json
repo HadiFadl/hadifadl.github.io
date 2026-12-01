@@ -1,0 +1,1884 @@
+{
+  "/assets/badges/ArangoDB-Certificate.png": {
+    "sha256": "b233d4ab04c0e62ac7ed5c895366e58fc38683b95b398e1964f8bb322099b2c0",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/ArangoDB-Certificate.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/badges/HackerRank-SQLGold.png": {
+    "sha256": "d8a82ac2ad64f0e0736bc54e1830f757b1ca15443ecaa3b6ee8c6c98d3c8709b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/HackerRank-SQLGold.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/badges/Neo4j4.jpg": {
+    "sha256": "bddf3834fa1407be282f4546f24e220ab9a7a47a086bce629bb7a37012c92b06",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/Neo4j4.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/badges/Neo4jCP.jpeg": {
+    "sha256": "43fa44324fa10c0e56190d83c1c844f3190b1856894fbb37ccc959b353a413fc",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/Neo4jCP.jpeg.webp"
+    },
+    "version": 1
+  },
+  "/assets/badges/Neo4j_GDS.png": {
+    "sha256": "b5183d83413f7a65281b9046ae34e484e10937822d64d236776252d9df21040e",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/Neo4j_GDS.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/badges/Redis-Certified-Developer.png": {
+    "sha256": "fe9a38b2bdbd049fa55b0fba27e4317cc351266fd7341af61a3adc203561be7f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/Redis-Certified-Developer.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/badges/arangodb-certified.png": {
+    "sha256": "9d6271483896ad96fd4fd47307d23932865cb4c5d0cbeffb2f95eb76a1574781",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/arangodb-certified.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/badges/certified-devops-for-data-tester.png": {
+    "sha256": "f7d40cf3d28c042ba0de1118b17cd79c114447677811b5ece40849e4b46c586c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/certified-devops-for-data-tester.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/badges/certified-etl-tester.png": {
+    "sha256": "96611ed5a75b1c9cfc31171eea028e64f04e607a4372567c0a7bf652eff3e4bf",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/certified-etl-tester.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/badges/university-badges-dba-lockup.png": {
+    "sha256": "d113709a518e5bd161e2d44222fc9549e8f8767a64ffba72539d69d9b420587c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/university-badges-dba-lockup.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/badges/university-badges-dev-lockup.png": {
+    "sha256": "b0fe032f3486de3f257cc98a84a7902e7cc2eeee6f0426581107c823376d28ee",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/university-badges-dev-lockup.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/AiBootcamp.png": {
+    "sha256": "f278c29e95903b01e234fcafc96adae89e58b379f64285af756054589ed04f2d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/AiBootcamp.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/AiWeekend.png": {
+    "sha256": "f9c2196be647a33c6c91806bb9cf74ddddade2588f542b63cc251c120e75ec83",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/AiWeekend.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/ArangoDB CP.png": {
+    "sha256": "8c6a1a9c3be00d5147a54af306127c0dce8e5575e36172bda5d1d026222f03de",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/ArangoDB CP.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/CertifiedDevOpsforDataTester_Badge.jpg": {
+    "sha256": "d48cd4decc7ef79caf3aa704cf0c5d52848198bd0f86ac763790e5ff6b8d2620",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/CertifiedDevOpsforDataTester_Badge.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/CertifiedETLTester_Badge.jpg": {
+    "sha256": "2a39892b00cf238a094b4a909f292c0c17705787d7e8036c2c0a00e83478e4b5",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/CertifiedETLTester_Badge.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/Data Science and Machine Learning.jpg": {
+    "sha256": "6fba69a12ea1995200f2e8a4d72ec43899b4744d906b94db37e1ea27d998defb",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/Data Science and Machine Learning.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/Ethical Hacking.jpg": {
+    "sha256": "eb4d962bcf3e2af7d1aaa6fbf35a8f451e2ddfef450485b6681198616aaa7aac",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/Ethical Hacking.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/HackerRank_AdvancedSQL.jpg": {
+    "sha256": "304b569adcfcee84db12936245f78ad232bd1a6292699a5e80c2bd0ab6083d6a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/HackerRank_AdvancedSQL.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/HackerRank_AdvancedSQL.png": {
+    "sha256": "571653b3905a5529074e4f04f0fdba666cbb66d864f1cbfd13968873872fb6cc",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/HackerRank_AdvancedSQL.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/Hadi_2022RookieoftheYear.jpg": {
+    "sha256": "1be49f816ea02a58d0f0cf253945f6a65c3f7ba5aff1016886847599b2015955",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/Hadi_2022RookieoftheYear.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/IntrotoAI.png": {
+    "sha256": "6ac9a23f1aa98437f195716ff335faca89419a02572ed25a4c052de8d195f116",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/IntrotoAI.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/Microsoft_AI.png": {
+    "sha256": "7c6ff8989788dc67dcaaf0a35d0a034ba8eea3d836ec4b51e3b859da3f2633f2",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/Microsoft_AI.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/Mobile Application Course.jpg": {
+    "sha256": "d7e24863db1f3fb5348ff5da6d2c4ceeb0db05520f35ff575224bff8261ad19d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/Mobile Application Course.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/MongoDB_137942193.jpg": {
+    "sha256": "d52109a2ff85e662d8952b4d474e6b51d6f63deabd1295076c3af55f7c0a6b07",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/MongoDB_137942193.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/Neo4j 4.png": {
+    "sha256": "a577b82dcd5982a7d770257fae195710fa9a905a00761094eabe8ca809ad1be1",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/Neo4j 4.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/Neo4j CP.png": {
+    "sha256": "1a100dd970ab17d281e118a7e94dd4b77952792d9e15a49c10f4858a512267e0",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/Neo4j CP.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/Neo4jGraphDataScience.jpg": {
+    "sha256": "1dafb04097576762af21877aaf3a4c4681c97d8577a62ac15145f41c0fdf9441",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/Neo4jGraphDataScience.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/Programming SQL Server.jpg": {
+    "sha256": "97c017549bea8d059fcfd18aa211f028e06a3571fe8eee7f1aac60cbe9329c66",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/Programming SQL Server.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/Redis_CertifiedDeveloper_44725023.jpg": {
+    "sha256": "21c53bd2f2000ecaf154b0bd540ac4a2e905e92a00f2deb922fc9bb4880eb911",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/Redis_CertifiedDeveloper_44725023.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/System And Network Administration.jpg": {
+    "sha256": "c24e74df3ec26c941a0ef4934a86798a2ebd06a3192f0a1cf9f14b50123b6639",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/System And Network Administration.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/UL_LamaLab.jpg": {
+    "sha256": "f4dead10987a2326b74e710875bc6db1c23355f6e2490bf1c72190aa7c19ee97",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/UL_LamaLab.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/academic-service/acdsa-2027-review.jpg": {
+    "sha256": "00dbd4fbf5f70acff3c3c78239d89f923496317956974fdca0c3cddcf0ca2306",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/academic-service/acdsa-2027-review.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/academic-service/icaiia-2026-review.jpg": {
+    "sha256": "c59e7cc87a9fefbb00a06744ebf381f29d1632d555a8b5ed012d7e96fd99926b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/academic-service/icaiia-2026-review.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/academic-service/icaitech-2026-review.jpg": {
+    "sha256": "36641415f61b9ff56ac2e1c48767d76ddfc1ed58fd2671913625ab2b30be33d2",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/academic-service/icaitech-2026-review.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/academic-service/icscc-2026-review.jpg": {
+    "sha256": "ebdc915fecb2ba2074ea98df58c5d07d7849352810b9d2c560251840c57cfe72",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/academic-service/icscc-2026-review.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/academic-service/ictmod-2026-review.jpg": {
+    "sha256": "9ca0763c685b7a8e3db9f3038339c14e416c2e02ad0255288ff4f78d4e665ae8",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/academic-service/ictmod-2026-review.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/academic-service/journal-of-engineering-research-2024-review.jpg": {
+    "sha256": "e67304a6c02c08e4b6d471b864ad72dfc7d54636cbbeb5309bcc2da3576d91f9",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/academic-service/journal-of-engineering-research-2024-review.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/academic-service/menacomm-2025-tpc.jpg": {
+    "sha256": "cc1d962db2e95335f949f9b5b55b03ad75611de0180d4ffc345c3d42ba5dd6cb",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/academic-service/menacomm-2025-tpc.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/academic-service/wcaisr-2027-review.jpg": {
+    "sha256": "7ce084b0ae7be13cfac9596e0829885a309195f54586c64258effad72eef303a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/academic-service/wcaisr-2027-review.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/acm-certified-reviewer.jpg": {
+    "sha256": "7e3739fd8f610093e7e2a699538d0f0b30cc42dafa26f78f3cfc52ff04d97a61",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/acm-certified-reviewer.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/beirut-ai-bootcamp.jpg": {
+    "sha256": "2f76d58a4f9d7e020b9666b1e851f9bcc317db0f6c286cec258ab7597d46b597",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/beirut-ai-bootcamp.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/datacamp-data-analyst-python.jpg": {
+    "sha256": "edbdfba6481fba80e3777a7ceff44279484d39d9420d3af17dd41f96eb7128e8",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/datacamp-data-analyst-python.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/datacamp-python-developer.jpg": {
+    "sha256": "ee1c71b9e81379ccb2f61756692e80276925636691823b7d34fb275ae978b1c6",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/datacamp-python-developer.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/elsevier-certified-peer-reviewer.jpg": {
+    "sha256": "297d672b5b41e12c8245ac752f1f4b4330f35cad0ddb21f78e1d8d0f48948236",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/elsevier-certified-peer-reviewer.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/google-ai-professional.jpg": {
+    "sha256": "65e05abb180b8d217fabfc7e426a56e9f7337a079ad8971721e918115b288b18",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/google-ai-professional.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/hackerrank-python-basic.jpg": {
+    "sha256": "8cd6bd0b03e833a4591068a998413e8b99a01a19bc8a229c777671fcc2d1133a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/hackerrank-python-basic.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/hackerrank-sql-basic.jpg": {
+    "sha256": "f1b9ae0e13a4a71607cffbc9822d93f5725c7ef5ef3ab96baa87ba450194a497",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/hackerrank-sql-basic.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/hackerrank-sql-intermediate.jpg": {
+    "sha256": "c88525360ff862c35effa3ca0091c11cd1720775c1536b1131c1fac9beb73a40",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/hackerrank-sql-intermediate.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/ibm-ai-engineering.jpg": {
+    "sha256": "13b57330595121d48b15029e8beeb925362bf0d1d99f057bcac6b5d0ab99ae9f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/ibm-ai-engineering.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/ibm-rag-agentic-ai.jpg": {
+    "sha256": "0df651c5c883ad7f07b3ce7406c539807acb607bebc92348c6d92c746bd26aa3",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/ibm-rag-agentic-ai.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/ieee-pu-generative-ai-in-action.jpg": {
+    "sha256": "e9184619f6857d60989050a3da59ff82ca4ce4ac90a706182d4c955638991d44",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/ieee-pu-generative-ai-in-action.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/knime-basic-proficiency.jpg": {
+    "sha256": "c765fe4b5ddd736c5e7c07a34a77a1bd7bbaf9108c0ba16e0d452108c4c390dd",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/knime-basic-proficiency.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/querysurge-bi-tester.jpg": {
+    "sha256": "1fd4b05be644b81b6d498dd4189c11fed17dc4783850cabbc60311b229606a8b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/querysurge-bi-tester.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/querysurge-devops-data-tester.jpg": {
+    "sha256": "8cfb9d7d6c7b853862bf3b6286c39f7f8cb910e93cf8802d8ef4488ce114eb55",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/querysurge-devops-data-tester.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/certificate/trendsetteraward2025.jpg": {
+    "sha256": "3f269e756a34fc48f72b55c1a50399853449d5c29cd340926bc8df9b043fad80",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/trendsetteraward2025.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/404-southpark.jpg": {
+    "sha256": "cbe5bbae8b1540df67766a9c4d0c9d985d92b84176b4769a2caaa0bcaa11a201",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/404-southpark.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme.jpeg": {
+    "sha256": "98dcbd82a3b3be50f142e35fdace23f3269405c7da565061001261c857d5c921",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme.jpeg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/buymeacoffee.png": {
+    "sha256": "e72b0433624b6dc4187590296d2030f231fdb27c22a1ce1fc49e4c34f24d83cc",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/buymeacoffee.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/lu.png": {
+    "sha256": "3c7dbe1fc9a59a3ca4bdb9cd31482c8c10d7f008c4bea5b5b735e3300ad4bbcc",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/lu.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/mssql_logo.jpg": {
+    "sha256": "77729a3e371d376001aceb1d7962c0e3a100ca800967114a5f4b1be6c71c312e",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/mssql_logo.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/mssql_logo.png": {
+    "sha256": "7cf8d784582d5db6d42fe89f583085b32e32f1ba3225029da16a63036d17b81f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/mssql_logo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/munchybytes.jpg": {
+    "sha256": "c4074856d5a9ed10fcfca2a4f47981e62149ec19add421142be6949a4047f3ed",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/munchybytes.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/munchybytes_wb.png": {
+    "sha256": "2b52d516d196f3d4628f61274838e203bff1fbf564dff262ca9a309c2203c39c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/munchybytes_wb.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/munchybytes_wb2.png": {
+    "sha256": "67e16480d2cb06cfeef76c512c8b115a5c5af772e07d3bf6145b56d2ebf3a05e",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/munchybytes_wb2.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/munchybytes_wb_wide.png": {
+    "sha256": "efb0699e8b02a6b144da0c3ffe913ecdd7397e3b9818e727dc50efcbab4ea437",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/munchybytes_wb_wide.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/nooreed.png": {
+    "sha256": "e779627868b21e4311ad5c4d1c1a742061132e6325d1d6ee752f4c0658e2f7cc",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/nooreed.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/profile.jpg": {
+    "sha256": "65a72b3f3705c867ecd9bfb649f1804210cd1c67f4f30d04acb81e355997a365",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/profile.jpg.webp",
+      "800": "/assets/img/thumbnails/800/img/aboutme/profile.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/sqlshack.png": {
+    "sha256": "c4dd4fb61dbdfc6af4435284bd1074a09f62a48513a216a96eeb31dd7006be42",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/sqlshack.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/stackoverflow_small.png": {
+    "sha256": "411f2c4e98413b3b014fc09f9df81b2acab63bbe9e09498db08da94d76d40fa6",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/stackoverflow_small.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/tds.png": {
+    "sha256": "9822d5542b7cff7aa49e8b249c19553e787fe095608de17d234a587c594415de",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/tds.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/techblog.png": {
+    "sha256": "a89ff28b426ef12ddad0fd6d9525ac7dbd30bc8fa315d94f80c8efdf997a6a3f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/techblog.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/usal.png": {
+    "sha256": "094917f40215b4bb4c22270a3d3fa873b65e563ac420e47d3cde03b62e4cece8",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/usal.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/usal2.png": {
+    "sha256": "b9d6fcec71f24d7b24ae96af48c25cd50800e6702bc041b910d95fe36b1755e4",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/usal2.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/usal3.jpg": {
+    "sha256": "220a9e922382aef6dbecdcfeb48ca82ed89f111e9f826f01044a6c8eeb2e5233",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/usal3.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/usj.jpg": {
+    "sha256": "bc3ac395ca80571e0f8b05b97eaa4aaa0f40b5a4124246841dc0423161ac1f64",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/usj.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/aboutme/usj.png": {
+    "sha256": "6005c1cf6f85faef5b6b4bdee0b359c437e7b3f27e23754705ecf66827f27c66",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/aboutme/usj.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-ai.jpg": {
+    "sha256": "20a9ceb52343227a6f48c38f4b317db9ecfa46583139e733780ece669b312ec2",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-ai.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-announcement.jpg": {
+    "sha256": "a0c98f9559c8671a225a17afe032e3d67067fe1640c4fec4ed780d0809e257e5",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-announcement.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-armwrestling.jpg": {
+    "sha256": "085bef17046aad3b12cffaf1844f41a828c2d9ab869b1a87e8634e93167074e5",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-armwrestling.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-articles.jpg": {
+    "sha256": "8708a2c01f3eb86c9cee7664469f5e06121201cc8a5b1c336d1f79bd53adc7d6",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-articles.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-avocado.jpg": {
+    "sha256": "557530e280b5d511a842b03880cbb49046ee3c652819f128d17ff9d73a94d829",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-avocado.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-award.jpg": {
+    "sha256": "f6f0f30ee192393d0af9b4a2dcb0785e2bf2d27537ae62d845522da8c6ba38ee",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-award.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-bigdata.jpg": {
+    "sha256": "436a2b8ff41601089063dc63d594582f6ee1db629e4a77a7952df10b1b8c8739",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-bigdata.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-biml.jpg": {
+    "sha256": "f412abc302ff0667757fcaa40b801fe9c003040ead4d28aaf2ecd662f6677102",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-biml.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-biml2.jpg": {
+    "sha256": "d3e90c36bd468246c443497adf42af20771cf9064957eb8ab1f287e7a934e9c6",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-biml2.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-book.jpg": {
+    "sha256": "111cf75e15851b36205d220191031432527dc5df49716c31177e6a02a23382db",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-book.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-certificate.jpg": {
+    "sha256": "d6b0a9d199e9cdbc4cb93cd4bf5ff0cdb6d0e3bb0008d81e48311a224e7f3f5d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-certificate.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-chatgpt.jpg": {
+    "sha256": "e3cd7eb23e97c78ffed4da705343e034ba81b467b90072ccccb86f0f87e7d93c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-chatgpt.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-choices.jpg": {
+    "sha256": "b3f85e4c063b8897f2f8550cc6896dcbf251e83783b0280f146218867de4f40c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-choices.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-cleaning.jpg": {
+    "sha256": "1aaed0b56dddf81fbf68f554061d6c836beb0af3c5413fcda26222f8190daf4b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-cleaning.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-cloud.jpg": {
+    "sha256": "6daf2788a513c4ef707644dd82d06c37463a876f9844b618d6ce49f5ad94b10b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-cloud.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-compare.jpg": {
+    "sha256": "1d19d6ed1dd5dc2770915359836b28302540e1c39d4819bbdf893446377a3ce0",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-compare.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-convert.jpg": {
+    "sha256": "4348c4678778ab579e08e1d3b8d4adfcc41a6428cc022ce6d55e7b7e02dd40b9",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-convert.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-csharp.jpg": {
+    "sha256": "a4d7d292e4b3f445ab02c42af371a7fe3a4d90f634668388528d9173d2c14ef4",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-csharp.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-csv.jpg": {
+    "sha256": "2f5b5908b4d5dcb3d50b55846b14bd1c699f4f2ad9f7b58ed3e4153036288f6a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-csv.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-cyringe.jpg": {
+    "sha256": "f8223d0b27785a90692c3223507ad6dbb1479904ac121803719454f25188b4b9",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-cyringe.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-data.jpg": {
+    "sha256": "230bfcce4849d729fe3dfcac8465cf1f32ed7eff81822b3d837b2c1c346aa4e2",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-data.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-databases.jpg": {
+    "sha256": "2274660cfd6f6b67fd9e74cf4231b76a4438d480d460a3c4494c456b52d1c26f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-databases.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-dates.jpg": {
+    "sha256": "fa271d2bd2ce0757fe4f2f5c3c2ea4966a90626d6b4f2b8610dff7697bdced49",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-dates.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-dates2.jpg": {
+    "sha256": "7037c5858b72c10c93a514e5af8e46e8a0c422646a729005271fee022064cbe4",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-dates2.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-db.jpg": {
+    "sha256": "70f5bfe3986567643e45439ad8cfd7313d2fb98f23a562b38d3a1ca21788e8fd",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-db.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-dq.jpg": {
+    "sha256": "905a522b72dfb36b95e7f8a9166944eb428e628bfd5e2e6e6800daada3aff023",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-dq.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-elephant.jpg": {
+    "sha256": "507a97a49ec0f1c4733ca3666c50ce0a70a389a704d61c97c58dcaef9491274b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-elephant.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-error.jpg": {
+    "sha256": "9ae91cdad3db3ba4a1e7137adfaa3df6cf096def9c053dc8c9a1483ddadf44c4",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-error.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-excel.jpg": {
+    "sha256": "b89178d8349ecbf2ee32830428795d8c5d7878d53590e892635b123378783da0",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-excel.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-ezapi.jpg": {
+    "sha256": "b2c5ecccf72642e948f37c2d4cce558a423113043dd5296b956b306daa1e55ff",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-ezapi.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-filetransfer.jpg": {
+    "sha256": "7e596e8b2ab54bc981c24bf42ac9c2772f867d0e450c21aa825e0915bdc95545",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-filetransfer.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-graph.jpg": {
+    "sha256": "929b567bee084b91d3aaedae9a62c38ecfe38223fc7bcf1f8b068032dc481058",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-graph.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-guru.jpg": {
+    "sha256": "86d56386db703c16a897f10b94f05d9633883ddb1a3311a2a68bb2c9dadda634",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-guru.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-hat.jpg": {
+    "sha256": "f37cd3321a0205c9f4c878b0dee19af38dc3608d080a2171228906f3921f75f0",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-hat.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-hive.jpg": {
+    "sha256": "d6d1a136caed1ed72b880bba5f537a39dd0b8a0feeb06a39336da3de6ef5fc32",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-hive.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-hoody.jpg": {
+    "sha256": "a358ea83d97b6288aae465a770359887476ae5f215e778993550186df865f00f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-hoody.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-icon.png": {
+    "sha256": "b485cfff7fa47e7aecf8b0acfec3fe71525d7975c761c3ab351cc8029d1b2159",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-icon.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-integration.jpg": {
+    "sha256": "584e9d1e73d432272360138d13d06c98a331af745b6ae15639500e386f9c0c33",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-integration.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-interview.jpg": {
+    "sha256": "5cb8072abb5fcf3676bdc77745932572bd4b916cb5640d04289d83ea6090ca3c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-interview.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-json.jpg": {
+    "sha256": "8ef42c413913d3076805c19fb6935f975d21686a542f09d367419ea97a918f88",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-json.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-json2.jpg": {
+    "sha256": "5cb2bb585e5dfccc4e1cc3ac6f9960a163e4c84dea30ca69bc2b1ebbd49ca0e7",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-json2.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-manager.jpg": {
+    "sha256": "49b274f79c8ea050e572a025bdb8435fba2fe9ae2e9a23835685a7994bae4511",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-manager.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-manticore.jpg": {
+    "sha256": "84dfd064870e505c08c7047e9d2ca81cec8f2bd622d685991f610dc7f4573ec3",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-manticore.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-mapping.jpg": {
+    "sha256": "32088a5051fe3c7867b401594e4acb3703d07e49e4c8d4624d5295fe28353c15",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-mapping.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-money.jpg": {
+    "sha256": "a01907cfe30c4eaba65678a0144ab8424adc9a5e5823574478cd398a157dc586",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-money.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-mongodb.jpg": {
+    "sha256": "23888e8a7c65dfca1c6200e3dc5860d3240cc50589131bf15ad8b392fb1bc2bf",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-mongodb.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-monitor.jpg": {
+    "sha256": "c565e258a640a3e8291c05aedea6f2598eb2b5a0de8f41567732de9de34f7ba2",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-monitor.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-monitor2.jpg": {
+    "sha256": "da08963831eb386111985e24053826770cd20cb90dee6b38a60c7ec280f9597b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-monitor2.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-neo4j.jpg": {
+    "sha256": "4474f99c4c9eb27adfd57b6ecd62e25399118e396ae745c394cb2ad7f531f05b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-neo4j.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-network.jpg": {
+    "sha256": "7090e7cf83fb24526c373a87078a810df1e91527463708d119e08ff6bcaa0fa0",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-network.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-new.jpg": {
+    "sha256": "54435216e55ff7501321381bc426fb5b00d0cbd1289c97e074e7b26bdc54b84a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-new.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-new.png": {
+    "sha256": "6b1639501448e11f342a8c1e8efab254e17d73cbdc6ed2d6d6f770fc300afe3b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-new.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-nosql.jpg": {
+    "sha256": "e7b085c2013ba3c82f75842f577a1e45a663be33838f4014aec395fc5eb42877",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-nosql.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-olap.jpg": {
+    "sha256": "975ecefacd56b88077069120ce52114b2359fe1f53c88147f2cf08bda6fdcb37",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-olap.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-old-car.jpg": {
+    "sha256": "3bbfc04b22c05819eb6c15f66675f0102b2363772a4c3d913b5ecb731e0d0427",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-old-car.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-performance.jpg": {
+    "sha256": "14cf2da601d524566cb95eb2ea7d5fa367a01817ecd0be09ce6012a8e0ccf4e5",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-performance.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-pig.jpg": {
+    "sha256": "27d788e93c60cdf1bda849e3d2286ced7443efdb3577a817b65fa2fd86b6e641",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-pig.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-processes.jpg": {
+    "sha256": "b85f21d1bc854d1504699242f7581cb390b50c5aa5d37827cc631f8e3682d324",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-processes.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-python.jpg": {
+    "sha256": "707bdf7a3ebf093d45a85ea23729a75f2d3b118e9b14463976075ba69e70b5eb",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-python.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-research.jpg": {
+    "sha256": "7a3f346ba7950c06e3c6dd6e78d80c5e3301b49e7b4442c391867cf7c07c295c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-research.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-reviewing.jpg": {
+    "sha256": "9971e81884d02e1ebd653d65e23ef3f288480e6926c979d4a3b484f05158076b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-reviewing.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-risks.jpg": {
+    "sha256": "c7c91fc86c663b542bedf695a325e03faa707db1ea68bec96d1c014822bd0f34",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-risks.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-shoked.jpg": {
+    "sha256": "949457715e523ab5f8401a2a277c6b22d48e1cdacec4fe90b77d9d3c7b09ea59",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-shoked.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-slug.jpg": {
+    "sha256": "6438f45b4a6268c138f7e12d69d9caa50dee9af64c008bcd02065952bb9e24a2",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-slug.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-slug2.jpg": {
+    "sha256": "4ba0946c777864677bb924ad8fdbcf9988ac52c5363dd68f991d01f24920afa2",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-slug2.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-smoking.jpg": {
+    "sha256": "4901b326188df257e6c930590d570002b371d8f073fc48007f163ef8bc47ca34",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-smoking.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-spark.jpg": {
+    "sha256": "afb6f5e700451ca28dc243c46d2ad936b5a376b4149411b08247c1a73193783a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-spark.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-sphinx.jpg": {
+    "sha256": "ab053ead386c697e201460425e6572a12164e91a67ce3cf9c355b6cbe3e08d7d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-sphinx.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-sphinx.png": {
+    "sha256": "1175bb4e3ce327e4565d856869fe3eef606bc5ecf85c2fcfea20037f1b58ac1b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-sphinx.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-sql.jpg": {
+    "sha256": "1178a286f78b1e4e4abeaeea9a4370b4f90f40202a71c3ab8cc2300b88af7537",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-sql.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-sql2.jpg": {
+    "sha256": "2c9b9ba6a3867c6198f7fcc48141873c1ccf5558e607044d0edbf0ed7cf8af59",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-sql2.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-ssis.jpg": {
+    "sha256": "c25c40b7e2cbacd5e9ae75ea07564f4cea5e4914ab528f6c996ca14ca81e28cc",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-ssis.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-ssis2.jpg": {
+    "sha256": "6c4965108030518cb2388fdbfda2183aa82618cad3dccc7952db8998a62c6158",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-ssis2.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-stackoverflow.jpg": {
+    "sha256": "f3c558e65261f3e4ca739a8305420157bde23d5b1fa548cbe6b3b0d8f2682277",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-stackoverflow.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-streaming.jpg": {
+    "sha256": "1e9d2d716c4c15d42105098b111e30f76e12485834a4852a868e84c2338a16fa",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-streaming.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-struggle.jpg": {
+    "sha256": "ad097baae21fab3c53d1ccb98448576c702fd48c710edfbe71d06d160dabb8cf",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-struggle.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-teaching.jpg": {
+    "sha256": "fbb7baaacc6cba561fe5a9218db9b9b033914a315df91aff7e8a75638a25af94",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-teaching.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-tpc.jpg": {
+    "sha256": "2c10fa03a65b65aceea66dfef99071ec573354ae0efe99f40f12851c82fcfef0",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-tpc.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-warning.jpg": {
+    "sha256": "b0ec8e2e8a23729da388a9e4f8f4215f02b4ca1f50802fecd974b589e88b887a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-warning.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-whisper.jpg": {
+    "sha256": "f9cd0ccfe559e359fa82916c190e21aa69fcf99dd191c3814f92044848258f09",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-whisper.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar-yoga.jpg": {
+    "sha256": "4026e4b05d1c3e17430396d4d88de729fccf8e334035836beb5a10c02b8aef3d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar-yoga.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar.png": {
+    "sha256": "bdeb136471abdd64ebc7b48b403b4507ffd7d98bde9e4423394adb9e9b426497",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/avatar_head.png": {
+    "sha256": "00b575e379c89a6be441547c5157d10f31187e88650a5a41f9a3738ffbb8abfd",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/avatar_head.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/back.png": {
+    "sha256": "4719d38b29c497a6237dab07c9e2a9e45f1169b80b9552c67977c9167b93526a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/back.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/banner-colored.jpg": {
+    "sha256": "b5a3a6cd6f68e7cc78e93e1a392e7def69f32663f8e449392254707947157f25",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/banner-colored.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/banner-colored.png": {
+    "sha256": "27b73748719b54a188f5f04cddf7713b862ab4133ed46fed1556f1b18c34494f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/banner-colored.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/banner.png": {
+    "sha256": "3a392e1c6c5358275a25df27b706e5349f1bcc346b801b57eb137b4e9603f880",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/banner.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/bgimage.png": {
+    "sha256": "8e0c83eb71d657faa2a2c262e92958a31aaf78d06a12f2d9571263c329e275de",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/bgimage.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/mblogo.jpg": {
+    "sha256": "12b651878622d703a04ba5ec4dbe67d1640c8d50c967a5a6c3687bd1c62914b9",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/mblogo.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/path.jpg": {
+    "sha256": "e9c9e7861483cfcc082c24d8509b422a6debaefc3807ab9e4aac292ca1f6a427",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/path.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/4373-visuels-d-entete-de-blog.png": {
+    "sha256": "2fde64b6430cc10342b6f380b440738e6db8a7825a6b240bedf4d3c9d64b429c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/4373-visuels-d-entete-de-blog.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/Calendar-Clipart-PNG-Photo.png": {
+    "sha256": "50431326cc96e2485ed5e0714044342347e97b267a205e73a6e2ba39ffd025ac",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/Calendar-Clipart-PNG-Photo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/Matplotlib_icon.png": {
+    "sha256": "b4b5e92794528fae5d4020c970648ac140406646785ca14206c9e01a3c7d0cf1",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/Matplotlib_icon.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/PowerBi-Logo.png": {
+    "sha256": "23f6d013540cf331aa5600e59e9a8b599f0dad7feb86280b795a183f1be2c15d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/PowerBi-Logo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/Six-Dimensions-of-Data-Quality-iCEDQ.png": {
+    "sha256": "1f6e63f9990ad1b1e9ed46872e0849b355e000be77c6f100ed9e45df38ca99ec",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/Six-Dimensions-of-Data-Quality-iCEDQ.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/Types-of-SQLi-Injection.png": {
+    "sha256": "c7d16832b716af910014c92b9b863c3cd3b3cf18318717149b6310919099809a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/Types-of-SQLi-Injection.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/arangodb.png": {
+    "sha256": "60e708064063ed1a9cc2941cfd23a9ae776f09ed2f8279cd56776ea86faf2bfa",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/arangodb.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/badchoice.jpg": {
+    "sha256": "09035e4ac17d8c3b38a13af0f6e142c01d101515f31245684d58ccd75aa4acae",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/badchoice.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/badhabits.jpg": {
+    "sha256": "aea5dcda320cdaf46adc8b7a7ca258b4d43ffc016c0e4d7bc5345ff55683035f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/badhabits.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/bigdata.png": {
+    "sha256": "0cb531e6a21e0304364a3736fcb74a7ef2e04d1a03668f91f350f49fd665966a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/bigdata.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/bimllogo.png": {
+    "sha256": "4c39e1343cf698fc53976b1e59d027ef75af5f9bca86dba87abf44a66f8466e7",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/bimllogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/certified.png": {
+    "sha256": "256af7127359b7987cfe81acd302e6ab192347202eb331462f42a42635e2a265",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/certified.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/chatgpt.png": {
+    "sha256": "c305b9f809feb9104c13645919f3477b01c8a65bebadff99e2c217e1200f67ee",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/chatgpt.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/configuration.png": {
+    "sha256": "753bb659ff2e7539fbb98fdc9d85a6aff701018ef4aa4d975ec0ae9322e989e2",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/configuration.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/convert.jpeg": {
+    "sha256": "c9cbb0cd89416c9e7d8acb61e1016b874670bd6652ed3f26a1920828e3815482",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/convert.jpeg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/convert.png": {
+    "sha256": "c32e68345eb3707988cc7144b17bf14c4fabfea1ebf690bb11dce7e5bcc4484a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/convert.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/cs.jpg": {
+    "sha256": "6f36127ce879b229a5717f5d4a0ea1ed8421e79452b7c8d9ed506cc26c56fda8",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/cs.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/cs.png": {
+    "sha256": "3fc1ed6f63807a636707d8e7e2c0da58e57a42f5ebfaae404ae1e03af448f559",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/cs.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/csharplogo.png": {
+    "sha256": "11708ca752bd4a62893d31c142ff4d246f471fef4cce95265a91eed203b879b7",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/csharplogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/data_statistics.png": {
+    "sha256": "207211b9d3298de0ed276f23268e3337e2322ea5c94d6c98c7300ebceb063ce5",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/data_statistics.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/datapipeline.png": {
+    "sha256": "90b7929d83a2d9233f854dd12a28679d8752c3134018195bc985ed205556f683",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/datapipeline.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/dataquality.png": {
+    "sha256": "2c69185d452df843b2958a1b6e0e0587d9c1c6638f19baec403f8b7281c8db22",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/dataquality.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/dbreport.png": {
+    "sha256": "f463b5d90af6e55018c6948e76ef2b22e0765f95eaa2422eb7ee9d003b292513",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/dbreport.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/ezapi_.png": {
+    "sha256": "e07b0694f9956006aa4a615bb00a9fb9542de5c95cded45376c18541d2e860e6",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/ezapi_.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/hadooplogo.png": {
+    "sha256": "73ea77bc89382b79c0b021420715c710dc5f533ebeb83df12a2a25d7c3998e44",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/hadooplogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/hivelogo.png": {
+    "sha256": "5f2cea9130f773d100a8bab8b9ef3dc576c9e0c80e0df724d3e550abb512d10d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/hivelogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/indexscan.png": {
+    "sha256": "53d621cf4b359ad775d59fad10685fbc61a07e3f175f61db7c1b323d7d6d0100",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/indexscan.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/inefficient.jpg": {
+    "sha256": "8069a28090a2a88074da03a8114a4e5bb278a7acc574a344a593b28ad84c738a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/inefficient.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/interview.jpg": {
+    "sha256": "d9e7eb5f0e9ad38a83da09e447d1ee8fb2ede00c87e9df6b01e38db91232ca60",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/interview.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/json.png": {
+    "sha256": "e6bd9c2ff0ca87a4c67f550d0390db7f18ba71937af3c073ec58efe37eafaf47",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/json.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/jsonlogo.png": {
+    "sha256": "36d0a945f0768497af76b90f77d96e99ba77c7aa747f54aea132a353c6491b36",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/jsonlogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/kafkalogo.png": {
+    "sha256": "957bbebc8f27163ed6db919382755b35f82d83462e39858ab9dba21411d57301",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/kafkalogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/laec.png": {
+    "sha256": "9cfbc68aab97e76045526fe6d389edb5d15e3f7f27d6d191af3e983ecc5984db",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/laec.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/manticorelogo.png": {
+    "sha256": "39767c6ad8994b5babcac88195b37309f0c09bd208e9cde3a0006b0e54d82670",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/manticorelogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/medal.png": {
+    "sha256": "4a17e6cfaab7d02c0aed197727454cc2957c3b601d7ee19e77183ed46f242321",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/medal.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/melissalogo.jpg": {
+    "sha256": "e13cca8ee7eb607429ea80fe00fde953f1429b2ba74cc7bf6d44c3eed50620c2",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/melissalogo.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/mongodblogo.png": {
+    "sha256": "7b82acebd5d8f9debf96971ab93c5d904700cc4172e6e7dec7b96a92582cf49d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/mongodblogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/msexcelxls.png": {
+    "sha256": "18234f98756788ba1ea11cc06a3770bab6cbe56344f7f0177c8932f78317ba50",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/msexcelxls.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/mssqltips2022awards.jpg": {
+    "sha256": "948e14d7d67a41d4f6ed6791048975be673f79affaa8ebdbf97a9989ad5262fa",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/mssqltips2022awards.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/mssqltips400x400.png": {
+    "sha256": "5f353259f5ada0b52b3fd9a3afa6699b1bd8390f7eaf91050cc526a7a6bf88ab",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/mssqltips400x400.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/munchybytes_wb.png": {
+    "sha256": "2b52d516d196f3d4628f61274838e203bff1fbf564dff262ca9a309c2203c39c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/munchybytes_wb.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/neo4j.png": {
+    "sha256": "4f79298dd73abfef9e9261947c89da414f5e8db65c8b3382a5db1ddc3dfde788",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/neo4j.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/neo4j_logo_globe.png": {
+    "sha256": "6b6fa9e0646ca679efc7f8f330f51794b74e26d7041fefe7032bf1f706427501",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/neo4j_logo_globe.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/nugetlogo.jpg": {
+    "sha256": "cef886d8d10572e3d59937d03f07a690f5d62f05961b829f4b8cf9c5c2847068",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/nugetlogo.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/personalquality.jpg": {
+    "sha256": "0ebc1b40d62b49b579ce72d74dd579a8192d1ab0bc06b913be47535596904f6c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/personalquality.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/piglogo.png": {
+    "sha256": "e1d6de06121bc07ccd2d8396b35b727fb1e4e1c00b9c1f96c9cce4eb973e7eba",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/piglogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/poor_performance.jpg": {
+    "sha256": "7d6487060f6229dcc790e72aa13f14253d8ef47dd5b9f12068c1c8855271190a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/poor_performance.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/powerbi.png": {
+    "sha256": "1e1711c47943972312cf2e82d8458d27cb5a1de7dc151fbf93b20790aabd6fe8",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/powerbi.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/profilerlogo.jpg": {
+    "sha256": "90fb804fca8df51afa1af6ce2c737cf27e09f32303ad519196f9e04053b63b39",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/profilerlogo.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/python.png": {
+    "sha256": "616311565040787f23739e005ca166572bc4b4e4128e8e0a7f153e8299d735c4",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/python.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/sm_logo.jpg": {
+    "sha256": "168cd5cd2cc142377802f4dd2e333318bfadd45ca4c3d16de46906f6d1916192",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/sm_logo.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/snail.jpg": {
+    "sha256": "dc0d25053d33a0493b0fa66be55cfdc803f8e3cb1ae98ed599fceb4fda66fe21",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/snail.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/sparklogo.png": {
+    "sha256": "73012ac4814603f0765da990a76bc91c31eb9dd4923b2c650caa11dbe9973bff",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/sparklogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/speaking.jpg": {
+    "sha256": "0dd1969c4ebffa22a5fa884587658029e92a16df9b2c0385cc7e729443a1bef8",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/speaking.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/sphinxlogo.png": {
+    "sha256": "ae83e5ea2b897a62b3eed44a65dafc5aad31bc66b294f449241f947a0eb26db3",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/sphinxlogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/sql.png": {
+    "sha256": "bfbd9e98c72aae4c8af7ebbff1828be36141887748e23098bd78c6be320d125d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/sql.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/ssas_logo.jpg": {
+    "sha256": "5c0ff3af540fe944c8240106f9f6b290c1c0adf07e06eb77fa35a56d64ba0923",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/ssas_logo.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/ssaslogo.jpg": {
+    "sha256": "5c0ff3af540fe944c8240106f9f6b290c1c0adf07e06eb77fa35a56d64ba0923",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/ssaslogo.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/ssislogo.jpg": {
+    "sha256": "0647f185faf469426d95a2876b3dbe63b482b84dae7059e8dbbc21f2840b6da1",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/ssislogo.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/ssislogo.png": {
+    "sha256": "f3d3c1438bcdabc01cd1c1922136ad6a1f2601253c7d946b8edd32ef09a6be32",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/ssislogo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/techblog_avatar.png": {
+    "sha256": "45996be5b305e5237b6f9d343fcbf8b1f8131546b2d25a32b6525aedf120dc87",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/techblog_avatar.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/thinking.png": {
+    "sha256": "42cd1ed668754320fd642093993be8bb6cda5f1e3fd3afb763f0a16139112c82",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/thinking.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/trophie.jpg": {
+    "sha256": "ee314098327229c3733dc68d6add4c1e6bf0204ecee774cbeee0059a43be3648",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/trophie.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/trophie.png": {
+    "sha256": "95df5ee91e7b1385d9bd48b5b1b0631711c639985e996dfddf58fc359ac5201a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/trophie.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/versus.jpg": {
+    "sha256": "f77a034cc15ea947a26601407ed0a60172102726680fedac40708936ce0d91fb",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/versus.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/versus2.jpg": {
+    "sha256": "672afce5e8e22afda9aa7c5ec2938a9aad62c428d295295a8915e959f691cb38",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/versus2.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/wrangling.jpg": {
+    "sha256": "cbb50cf0bf39117bc4d88c6028fdc9e0034be9dfcc972f383286e2e820e2006f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/wrangling.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/posts/wrangling.png": {
+    "sha256": "f60a0c38c4d60fbac40b89f0093d521b5bd52f0e8e3480997b9f9c493f62a585",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/posts/wrangling.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/profile.jpg": {
+    "sha256": "a8ebbe0b35d54cd59cd17f0b5cc790903983a8e27ab75eb28a145599558fadbf",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/profile.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/recognition/linkedin-top-data-quality-voice.webp": {
+    "sha256": "42b71dd9a17df935beaef2cac5ab92677aabbccd99cc4c9f00ceaff191734072",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/recognition/linkedin-top-data-quality-voice.webp.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/recognition/microsoft-mvp-nomination.webp": {
+    "sha256": "be5e0879de12b7333236e96ae36984a24347640b78cfb61b5b1546b45542f5cc",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/recognition/microsoft-mvp-nomination.webp.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/screenshot-book-contribution.jpg": {
+    "sha256": "3a09434c34bd9a7f5b25e7733616847cbba428236bfa20ab8b611523b4086308",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/screenshot-book-contribution.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/teaching/building-data-engineering-framework-certificate.jpg": {
+    "sha256": "7336313c6b2c6a1ea5b3e977bb23ff938f5dfdd187753399090f97376893011a",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/teaching/building-data-engineering-framework-certificate.jpg.webp",
+      "800": "/assets/img/thumbnails/800/img/teaching/building-data-engineering-framework-certificate.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/teaching/data-quality-seminar.jpg": {
+    "sha256": "f54b0198c2a96ac1d0bce4cac4e9f994cbe9af6221992473f4aa36879c01c039",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/teaching/data-quality-seminar.jpg.webp",
+      "800": "/assets/img/thumbnails/800/img/teaching/data-quality-seminar.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/teaching/enterprise-data-analytics-101.jpg": {
+    "sha256": "cd34704763fe535d5b23a47d7e9252cea2748a6a9fc94b34bae47997d2043248",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/teaching/enterprise-data-analytics-101.jpg.webp",
+      "800": "/assets/img/thumbnails/800/img/teaching/enterprise-data-analytics-101.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/teaching/power-bi-diad-dashboard.jpg": {
+    "sha256": "3950ead22605bea9b92b1c7d26f8ce15c0fbf4ec3d01e57c1f567887671aa30f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/teaching/power-bi-diad-dashboard.jpg.webp",
+      "800": "/assets/img/thumbnails/800/img/teaching/power-bi-diad-dashboard.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/teaching/tech-blog-screenshot.jpg": {
+    "sha256": "6b69c25d2cea35855fb487ac772b7bd9bb6ec03188abe54ef82fa11fa1496006",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/teaching/tech-blog-screenshot.jpg.webp",
+      "800": "/assets/img/thumbnails/800/img/teaching/tech-blog-screenshot.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/techblog-writers.jpg": {
+    "sha256": "3334831d9641ef680a1a255da32f88c80f720354a5dd6de4a1f04e4d501ab14f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/techblog-writers.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/thumb.png": {
+    "sha256": "1741ef662920ea44837b9beeb3edb241d1c1d635d033552745884176b1dcf685",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/thumb.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/220px-Inr_logo_fr_rouge.png": {
+    "sha256": "f6fab6382c8a1b474a826cb708cd92b2942efd17a39478df5eb9d699a522c64d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/220px-Inr_logo_fr_rouge.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/DevCBeirut.jpg": {
+    "sha256": "75fa1f64e71c4a614a007fc055b884c3294e95dabf7d6bbbb220def7c94ed018",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/DevCBeirut.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/FacebookDeveloperCirclesHero.jpg": {
+    "sha256": "faae3c29dd73bf3e8d457f9c0f971d3037244a7a6cd506a2ac0aac580a2969bd",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/FacebookDeveloperCirclesHero.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/Incubator craft.png": {
+    "sha256": "22bf52309cdc58233060529b12f9f9229827cda3400a9b4b63b7fd438ca79827",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/Incubator craft.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/LU-banner.jpg": {
+    "sha256": "1066212b8381ec87232737bcfe567030df8c8c17d76c78cba8053a321b311711",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/LU-banner.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/LearnQuest.png": {
+    "sha256": "b8f5986eded1123a9dcd599dcd62e16fae2d3ba11bd4d51c7423d4ac95bb1cda",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/LearnQuest.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/Microsoft-Learn.jpg": {
+    "sha256": "0cc72088c3ce8c72161a9189f3a1d7ae03fe3020844058c0057e922a886d77ac",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/Microsoft-Learn.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/beirutai.jpg": {
+    "sha256": "95300e01256e8b46a481dc0fd7212eebe9a4fff566ab410096004b1b640f5d9b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/beirutai.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/britishcouncil.png": {
+    "sha256": "c8f006e9e7a0d1694561966376f955338ae8fd1f2343b320a668dd7dac1ca48f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/britishcouncil.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/colorado.PNG": {
+    "sha256": "ec3601ed0fb749a3aad51aa92fbe2a4276685dbc9518af0957f509746549c2c6",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/colorado.PNG.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/datacamp.png": {
+    "sha256": "5e2fa4b58cb2eaaeb240e7e726ef5c91ac9c6a7c86b6685ade0c829a0f7c1ef3",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/datacamp.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/graphacademy.png": {
+    "sha256": "d6f68b3555bc8e21f6fb6b6ef282403116c221d1a1f61ccb565c4d02df71a446",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/graphacademy.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/mongodbuniversity.png": {
+    "sha256": "b9aaafbca6651bb096b7c83d4708250c7212eaa4008865adfc4e9bc96de79e0d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/mongodbuniversity.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/pluralsight-skill-iq.png": {
+    "sha256": "41e8a7bfa754f9689264c8bec085d7b362bd832cdba55aff01431810c3b8e7b8",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/pluralsight-skill-iq.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/pluralsight1.png": {
+    "sha256": "eb7c2de71bab691b65a70d422e7d4cee770d05e5f9f58b599ebe3d880a69bcc0",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/pluralsight1.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/redisuniveristy.png": {
+    "sha256": "b4396e4935cbcf47c6bd5344f6e8f7585b8ed6f42eba69c17a968df65714c18c",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/redisuniveristy.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/saite.jpg": {
+    "sha256": "4db8960130dab89b3a165536d96bb670a1613c8686661919374db8de9fa4647b",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/saite.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/stanfordonline_logo.png": {
+    "sha256": "2e3ddb8d959f55201a68d02ed56d31c08578adb5e34ab09f9ed959ae2d836b19",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/stanfordonline_logo.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/ucdavis.jpg": {
+    "sha256": "6f13149fbd93cda22acd9be4cb43fdc589d77ea062f5d7cba6da968eb61d720d",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/ucdavis.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/udemy.jpg": {
+    "sha256": "c00d4bd9340362243f2f6baaf92d8a2b822131e9aa96bddb962802b0b2f1d20f",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/udemy.jpg.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/usal.png": {
+    "sha256": "52c3ee21eace0e4e01870838c3b9709fe3bb7572f2f2196f0cc5990e693f30f2",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/usal.png.webp"
+    },
+    "version": 1
+  },
+  "/assets/img/websites/zaka.png": {
+    "sha256": "5ed9e0d52e97dcf4e97f6eb9ddecf31d17e5df72ab3df63aa871e8ce6f7ad153",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/img/websites/zaka.png.webp"
+    },
+    "version": 1
+  }
+}

@@ -1,7 +1,7 @@
 <div class="course-providers">
 {% for provider in site.data.online_courses %}
 <details class="course-provider">
-  <summary><span class="course-provider-name">{% if provider.logo %}<span class="course-logo"><img src="{{ provider.logo | relative_url }}" alt="" loading="lazy"></span>{% endif %}<strong>{{ provider.provider | escape }}</strong></span><span class="course-count">{{ provider.items.size }} {% if provider.provider == 'Cognitive Class' %}courses &amp; badges{% else %}entries{% endif %}</span><span class="course-chevron" aria-hidden="true">+</span></summary>
+  <summary><span class="course-provider-name">{% if provider.logo %}<span class="course-logo"><img decoding="async" src="{% include thumbnail-url.html image=provider.logo size=400 %}" data-original-image="{{ provider.logo | relative_url | escape }}" alt="" loading="lazy"></span>{% endif %}<strong>{{ provider.provider | escape }}</strong></span><span class="course-count">{{ provider.items.size }} {% if provider.provider == 'Cognitive Class' %}courses &amp; badges{% else %}entries{% endif %}</span><span class="course-chevron" aria-hidden="true">+</span></summary>
   <div class="course-provider-body">
   {% assign course_groups = provider.items | group_by: 'group' %}
   {% for group in course_groups %}

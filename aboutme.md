@@ -8,7 +8,7 @@ description: Hadi Fadlallah — Assistant Professor and Data Professional.
 {% assign linkedin = site.data.profile_links | where: 'name', 'LinkedIn' | first %}
 <section class="about-profile" aria-labelledby="about-name">
   <div class="about-photo">
-    <img src="{{ '/assets/img/aboutme/profile.jpg' | relative_url }}" alt="Portrait of Hadi Fadlallah" width="280">
+    <img decoding="async" src="{% include thumbnail-url.html image='/assets/img/aboutme/profile.jpg' size=800 %}" data-original-image="{{ '/assets/img/aboutme/profile.jpg' | relative_url | escape }}" alt="Portrait of Hadi Fadlallah" width="280">
   </div>
   <div class="about-copy">
     <span class="eyebrow">About me</span>

@@ -11,4 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will briefly explain the Avro and ORC Big Data file formats. Then, we will be talking about Hadoop data flow task components and how to use them to import and export data into the Hadoop cluster. Then we will compare those Hadoop components with the Hadoop File System Task. Finally, we will conclude our work.
+This article demonstrates transferring structured data between SSIS and Hadoop using the HDFS File Source and Destination components. It introduces Avro and ORC and explains how file format, column mapping and Hadoop connection settings influence data exchange.
+
+The examples show how data flows read and write supported HDFS formats, including text files. The article compares these components with the Hadoop File System Task, distinguishing record-level integration from copying files between storage locations.

@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will explain how to store these VB or C# scripts within external files and use them within Biml scripts. Also, we will mention how to create extension methods within these C# scripts.
+This article demonstrates organizing BimlScript logic in external C# or Visual Basic files rather than embedding every method directly in the markup. It shows how helper classes and methods can be included and invoked during package generation.
+
+The examples also explain converting helper methods into C# extension methods and using their results inside Biml expressions. Separating reusable logic from package definitions makes larger Biml projects easier to maintain and extend.

@@ -11,4 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will be talking about Manticore Search, which is an open-source search engine first released in 2017 as a fork of the Sphinx search engine. We will try to describe this search engine briefly, mention some of its differences from the Sphinx search engine, and we will provide a step-by-step guide on how to build full-text indexes from SQL Server databases. Finally, we will show how to connect to the Manticore engine from the SQL Server management studio using a linked server object. In our previously published articles in this series, we talked briefly about the Sphinx search engine and how to create full-text indexes from SQL Server databases.
+This article introduces Manticore Search, an open-source search engine derived from Sphinx. It discusses differences between the two projects and demonstrates configuring a SQL Server data source and building a full-text index with Manticore.
+
+The tutorial walks through indexing and querying the resulting data, then establishes a linked server from SQL Server to access the search engine. It extends the earlier Sphinx series by showing how a related search technology integrates with relational data.

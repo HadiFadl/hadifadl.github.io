@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will explain how to build databases using BIML. We will be covering handling databases objects such as schemas, tables, columns, indexes, and other objects.
+This article demonstrates using Biml to define relational database structures, including schemas, tables, columns and indexes. It explains how markup can represent database objects and how SQL statements can be generated to materialize them.
+
+The tutorial extends the earlier package-generation examples by using Biml and C# logic to automate database creation. It illustrates how the same metadata-driven development approach can coordinate both the target database schema and the integration packages that populate it.

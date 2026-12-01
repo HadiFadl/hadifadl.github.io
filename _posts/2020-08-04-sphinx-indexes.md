@@ -11,11 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will talk about building full-text indexes using Sphinx. We will be covering seven topics:
-- The Sphinx configuration file
-- Defining data sources
-- Defining full-text indexes
-- Indexer and Searchd services options
-- Database preparation
-- Indexing
-- Using Linked servers to access indexes
+This tutorial demonstrates building full-text indexes over SQL Server data using Sphinx. It explains the configuration file, relational data source definitions, index settings and options for the indexer and search daemon.
+
+After preparing the database, the example builds an index and queries it using Sphinx's SQL-like interface. A SQL Server linked server is then configured to access search results from relational queries, illustrating how an external search engine can complement database storage.

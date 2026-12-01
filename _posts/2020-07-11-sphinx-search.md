@@ -11,5 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will be talking about the Sphinx search engine and how to use it to install it on the Windows operating system.
-This is the first article in the “Sphinx Search Engine” series, where we will explain how to install and use this search engine to create full-text indexes over relational databases (SQL Server).
+This article introduces Sphinx, an external search engine that can build full-text indexes over data stored in relational databases. It explains the prerequisites and installation procedure on Windows, including the tools responsible for building indexes and serving search queries.
+
+The guide establishes the environment used in the subsequent tutorial on indexing SQL Server data. It also provides learning resources for understanding Sphinx configuration and developing database-backed search applications.

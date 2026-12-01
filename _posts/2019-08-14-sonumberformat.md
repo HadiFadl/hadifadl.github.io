@@ -12,4 +12,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-Using NumberFormat property while manipulating Microsoft Excel worksheets using SSIS.
+This Stack Overflow answer addresses changing Excel column formatting from Text to General through a C# script in SSIS. It discusses the Excel NumberFormat property and its role when automating worksheet operations. The solution is relevant to integration workflows that must prepare workbook data or adjust cell formatting before importing records.

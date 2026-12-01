@@ -12,4 +12,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-Explaining the contents hierarchy of the SSAS multidimensional cube data directory.
+This Stack Overflow answer examines how SSAS multidimensional database objects correspond to files and directories in the Analysis Services data folder. It describes traversing the Analysis Management Objects hierarchy from the database level and matching object identifiers with the associated XML files and directories. The approach supports programmatic inspection of the physical storage associated with analytical objects.

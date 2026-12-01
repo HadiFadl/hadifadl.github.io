@@ -12,4 +12,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-A step-by-step guide to extract hyperlinks from excel files and store them into SQL Server using SSIS
+This Stack Overflow answer demonstrates extracting actual hyperlink targets from Excel cells rather than importing only the text displayed in the worksheet. It describes using a script to retrieve hyperlink information, preparing the workbook for extraction and configuring an SSIS data flow to load the resulting values into SQL Server. Dynamic connection settings support processing multiple workbooks.

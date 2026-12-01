@@ -11,4 +11,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-A solution for validating flat files headers using SSIS script component.
+This Stack Overflow answer addresses validating the structure of incoming flat files before importing them through SSIS. It proposes using a Script Component to inspect file headers and compare the supplied columns with the expected structure. The approach helps detect files that do not conform to the package's predefined schema before they cause downstream loading errors.

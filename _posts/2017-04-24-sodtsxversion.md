@@ -11,4 +11,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-A solution for retrieving the SSIS packages metadata without installing SQL Server nor Integration Services.
+This Stack Overflow answer explains how to retrieve version information directly from SSIS .dtsx package files without installing SQL Server or Integration Services. It distinguishes the package format version from other package version properties and shows how the XML representation exposes the corresponding metadata. The approach supports automated inspection of package files outside the SSIS runtime.

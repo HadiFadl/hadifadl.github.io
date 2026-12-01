@@ -11,4 +11,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-A step-by-step guide to split a mixed record type fixed width file having two headers into two separate flat files.
+This Stack Overflow answer addresses a fixed-width file containing mixed record types and multiple headers. It outlines a step-by-step SSIS approach for distinguishing the record layouts and separating the source content into two output files. The solution addresses situations where incoming files do not follow a single uniform tabular schema.

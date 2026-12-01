@@ -13,4 +13,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-Explaining the validation types performed when using OLE DB destination component in SSIS
+This Stack Overflow answer examines the behavior of error redirection in an SSIS OLE DB Destination configured for fast loading. It distinguishes errors detected during SSIS validation and data conversion from errors raised by SQL Server when inserting a batch. This distinction helps explain why individual rows may be redirected in some cases while batch-level failures behave differently.

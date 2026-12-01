@@ -11,4 +11,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-Dividing reports into multiple groups using SQL Server reporting services.
+This Stack Overflow answer demonstrates an approach for limiting the number of report groups displayed on each page in SQL Server Reporting Services. It uses group numbering and an expression-based grouping with page breaks to organize the report into predictable page-sized sections. The technique is useful when report layout depends on logical groups rather than individual detail rows.

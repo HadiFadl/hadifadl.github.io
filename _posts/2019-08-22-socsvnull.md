@@ -12,4 +12,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-Handling NUL (\x00) value in flat files using SQL Server Integration Services.
+This Stack Overflow answer investigates how embedded NUL characters can interfere with SSIS flat file processing. It distinguishes the presence of a null byte in the source file from an ordinary missing database value. The discussion addresses the need to handle such characters during file preparation or parsing so that the remaining record content can be processed correctly.

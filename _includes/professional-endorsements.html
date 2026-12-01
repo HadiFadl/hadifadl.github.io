@@ -8,7 +8,7 @@
     <article class="endorsement-card">
       <header class="endorsement-header">
         <div class="endorsement-person">
-          <span class="endorsement-initials" aria-hidden="true"><span>{{ endorsement.initials | escape }}</span>{% if endorsement.portrait %}<img class="endorsement-portrait" src="{{ endorsement.portrait | relative_url | escape }}" alt="" width="48" height="48" loading="lazy" decoding="async" onerror="this.hidden=true">{% endif %}</span>
+          {% if endorsement.portrait %}<span class="endorsement-portrait-frame" aria-hidden="true"><img class="endorsement-portrait" src="{{ endorsement.portrait | relative_url | escape }}" alt="" width="48" height="48" loading="lazy" decoding="async" onerror="this.parentElement.hidden=true"></span>{% endif %}
           <div class="endorsement-identity">
             <div class="endorsement-name-row">
               <h3>{% if endorsement.profile_url %}<a class="endorsement-profile" href="{{ endorsement.profile_url | escape }}" target="_blank" rel="noopener noreferrer">{{ endorsement.name | escape }}</a>{% else %}{{ endorsement.name | escape }}{% endif %}</h3>

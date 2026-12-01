@@ -19,10 +19,10 @@ const assert = require('node:assert/strict');
  await go('/aboutme/');assert.equal(await count('.about-highlights .about-highlight'),5);assert.equal(await count('.about-bio a[href="https://medium.com/munchy-bytes"]'),1);
  assert.equal(await count('#recommendations .endorsement-card'),4);
  assert.equal(await count('#recommendations .endorsement-person'),4);
- assert.equal(await count('#recommendations .endorsement-initials'),4);
- assert.equal(await count('#recommendations .endorsement-portrait'),3);
+ assert.equal(await count('#recommendations .endorsement-portrait-frame'),4);
+ assert.equal(await count('#recommendations .endorsement-portrait'),4);
  for(const portrait of await page.locator('#recommendations .endorsement-portrait').all()){await portrait.scrollIntoViewIfNeeded();await portrait.evaluate(img=>img.decode());assert.equal(await portrait.evaluate(img=>img.naturalWidth>0),true);}
- assert.equal(await count('#recommendations .endorsement-initials:not(:has(img))'),1);
+ assert.equal(await count('#recommendations .endorsement-initials'),0);
  assert.equal(await count('#recommendations .endorsement-role'),4);
  assert.equal(await count('#recommendations .endorsement-highlight'),4);
  assert.equal(await count('#recommendations .endorsement-link'),5);

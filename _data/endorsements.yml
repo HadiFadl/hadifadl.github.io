@@ -5,7 +5,6 @@
   role_url: "https://www.dcac.com/2021/07/12/today-we-welcome-bill-fellows-to-dcac/"
   distinction: "No. 1 all-time SSIS answerer on Stack Overflow"
   distinction_url: "https://stackoverflow.com/tags/ssis/topusers"
-  initials: "BF"
   portrait: "/assets/img/endorsements/portraits/bill-fellows.webp"
   tag: "Community Recognition"
   quotes:
@@ -18,7 +17,6 @@
   publisher_url: "https://www.sqlshack.com/author/brian-lockwood/"
   publisher_name: "SQLShack"
   role: "Founder of SQLShack · Former CEO of ApexSQL"
-  initials: "BL"
   portrait: "/assets/img/endorsements/portraits/brian-lockwood.webp"
   tag: "Publisher Recognition"
   quotes:
@@ -33,7 +31,6 @@
   publisher_name: "MSSQLTips"
   role: "Senior Data Architect · Microsoft Data Platform MVP"
   profile_url: "https://mvp.microsoft.com/en-US/MVP/profile/d59307f9-3c9a-e411-93f2-9cb65495d3c4"
-  initials: "JM"
   portrait: "/assets/img/endorsements/portraits/john-miner.webp"
   tag: "Award Endorsement"
   quotes:
@@ -47,7 +44,7 @@
 - name: "Vesna Strahinić"
   linkedin_url: "https://www.linkedin.com/in/vesna-strahinic/"
   role: "Release Manager"
-  initials: "VS"
+  portrait: "/assets/img/endorsements/portraits/vesna-strahinic.webp"
   tag: "Senior Colleague at SQLShack"
   quotes:
     - "He is one of the most fruitful writers and an amazing professional I have ever worked with. His contribution to SQLShack is immense."

@@ -12,4 +12,6 @@ tags:
 subtitle: Towards Data Science
 type: article
 ---
-There are many definitions of data quality, in general, data quality is the assessment of how much the data is usable and fits its serving context.
+This article introduces data quality as the suitability of data for its intended use and explains dimensions such as accuracy, consistency, completeness, uniqueness and timeliness. It connects poor data quality with unreliable reporting and business decisions.
+
+The discussion presents two complementary approaches to improvement: staff training to prevent errors and software tools to detect and address existing problems. It describes tasks such as profiling, matching, cleansing and deduplication, and surveys commercial solutions available at the time, including IBM InfoSphere, Informatica, Microsoft Data Quality Services, Melissa, Talend and SAS.

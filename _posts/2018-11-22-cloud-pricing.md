@@ -12,4 +12,6 @@ tags:
 subtitle: Towards Data Science
 type: article
 ---
-Cloud Computing is a vital practice of the online provisioning of computing resources as services. Moreover, as defined in Oxford online dictionary, it is “The practice of using a network of remote servers hosted on the Internet to store, manage, and process data, rather than a local server or a personal computer”
+Drawing on three studies of cloud pricing, this review compares fixed and dynamic pricing approaches from the perspectives of customers and service providers. It examines usage-based charging, subscriptions, hybrid schemes and resource-based pricing, alongside dynamic approaches influenced by costs, competition, location and customer preferences.
+
+The discussion highlights the tension between predictable costs and prices that respond to changing market conditions. It proposes predictive analysis to help customers anticipate price changes and suggests pricing standards as a possible means of balancing provider objectives with customer interests.

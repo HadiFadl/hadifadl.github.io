@@ -13,4 +13,6 @@ tags:
 subtitle: Towards Data Science
 type: article
 ---
-Data integration is a set of processes used to retrieve and combine data from disparate sources into meaningful and valuable information. A complete data integration solution delivers trusted data from a variety of sources. Traditional data integration techniques was mainly based on ETL (extract, transform and Load) process to ingest and clean data then load it into a data warehouse.
+This review examines how the volume, variety, velocity and veracity of big data challenge traditional batch-oriented ETL processes. It discusses the emergence of distributed and real-time integration, including ELT, and explains three central techniques: schema mapping, record linkage and data fusion.
+
+Illustrative examples and prior research cover probabilistic schema alignment, scalable and incremental entity resolution, and conflict resolution using voting, source reliability and copy detection. The article also identifies limitations involving evolving sources, non-textual unstructured data and truth discovery when widely repeated information is inaccurate, and surveys available integration tools.

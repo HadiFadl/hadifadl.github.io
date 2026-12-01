@@ -12,4 +12,6 @@ tags:
 subtitle: Tech Blog
 type: article
 ---
-After working on several projects, I ended up with a consequence that it is not recommended to install Hadoop on windows operating system. In this article,  I briefly described the main reasons for this consequence.
+Based on experience deploying Hadoop, Hive and Pig on Ubuntu and Windows, this article discusses the limitations of running a big data ecosystem on Windows. It describes compatibility problems in the versions tested, including missing Windows scripts, reliance on Cygwin and command execution timeouts despite successful connections through WebHCat or ODBC.
+
+The discussion also considers licensing expenses and the relative scarcity of Windows-specific support resources. It recommends Linux virtual machines or cloud-based clusters as alternatives, and stresses checking compatibility among component versions when Windows deployment is unavoidable.

@@ -13,4 +13,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-This answer explains why the milliseconds part is removed when passing a DateTime value as a parameter in a OLE DB source SQL Command. Besides, it explains the different data types systems used in SSIS.
+This Stack Overflow answer investigates the loss of fractional seconds when a datetime value is passed from SSIS to an OLE DB Source query. It examines the data types used by SSIS variables and the SQL Server provider, and proposes preserving the timestamp as text before explicitly converting it inside the SQL statement.

@@ -13,4 +13,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-How to filter data in Oracle based on a SQL Server query result?
+This Stack Overflow answer addresses filtering an Oracle source query according to identifiers retrieved from SQL Server within an SSIS workflow. It considers the challenge of passing a set of keys between two different database systems and using those keys to restrict extraction. The scenario illustrates cross-database filtering when the source tables cannot be joined directly within a single database.

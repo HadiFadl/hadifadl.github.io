@@ -13,4 +13,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-This answer explains how to to loop over multiple flat files and insert them into seperate SQL Server tables.
+This Stack Overflow answer addresses importing multiple flat files into separate SQL Server tables, with destination names determined from the source filenames. It considers how to iterate over the files and dynamically configure the corresponding import operations, addressing a common integration scenario where different incoming files need separate database destinations.

@@ -12,4 +12,4 @@ tags:
 subtitle: Stack Overflow
 type: article
 ---
-How to split a comma seperated value passed as a parameter to an SQL Command used in the SSIS OLE DB Source when the database does not support STRING_SPLIT() system function?
+This Stack Overflow answer addresses splitting a comma-separated list passed to an SSIS OLE DB Source SQL command when the database compatibility level does not support STRING_SPLIT. The discussion focuses on obtaining a relational set of values from a delimited parameter using an alternative approach compatible with the database's limitations.

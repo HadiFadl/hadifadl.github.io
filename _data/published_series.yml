@@ -117,9 +117,9 @@
   description: "A series that helps system administrator or data engineers while installing Big Data technologies on Windows operating system"
   items:
   - title: "Installing Hadoop 3.2.1 Single node cluster on Windows 10"
-    url: "https://towardsdatascience.com/installing-hadoop-3-2-1-single-node-cluster-on-windows-10-ac258dd48aef"
+    url: "https://medium.com/data-science/installing-hadoop-3-2-1-single-node-cluster-on-windows-10-ac258dd48aef"
   - title: "Installing Apache Hive 3.1.2 on Windows 10"
-    url: "https://towardsdatascience.com/installing-apache-hive-3-1-2-on-windows-10-70669ce79c79"
+    url: "https://medium.com/data-science/installing-apache-hive-3-1-2-on-windows-10-70669ce79c79"
   - title: "Installing Apache Pig 0.17.0 on Windows 10"
     url: "https://medium.com/data-science/installing-apache-pig-0-17-0-on-windows-10-7b19ce61900d"
   - title: "Reasons to not install Hadoop on Windows"

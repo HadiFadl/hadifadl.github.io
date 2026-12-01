@@ -22,6 +22,7 @@ const assert = require('node:assert/strict');
  assert.equal(await count('.about-profile-icons a[aria-label="Google Scholar"]'),1);
  assert.equal(await count('.about-profile-icons a[aria-label="LinkedIn"]'),1);
  assert.ok(await page.locator('.about-profile-icons').evaluate(nav=>nav.getBoundingClientRect().top>=nav.parentElement.querySelector('.about-photo').getBoundingClientRect().bottom));
+ assert.ok(await page.locator('.about-profile-icons').evaluate(nav=>{const icons=[...nav.querySelectorAll('a')],box=nav.getBoundingClientRect(),photo=nav.parentElement.querySelector('.about-photo').getBoundingClientRect();return Math.abs(box.left+box.width/2-photo.left-photo.width/2)<2&&icons.every(a=>{const r=a.getBoundingClientRect(),s=a.querySelector('svg').getBoundingClientRect();return r.width===32&&r.height===32&&s.width===18&&s.height===18&&Math.abs(r.left+r.width/2-s.left-s.width/2)<1&&Math.abs(r.top+r.height/2-s.top-s.height/2)<1;});}),'Profile icons must be centered and uniformly sized');
  assert.equal(await count('.career-grid .career-column'),3);
  assert.equal(await count('.career-writing .career-entry'),3);
  assert.deepEqual(await page.locator('.career-writing .career-org').allTextContents(),['MSSQLTips.com','Tech Blog','SQLShack']);
@@ -29,6 +30,7 @@ const assert = require('node:assert/strict');
  assert.equal(await count('.career-writing img[src="/assets/img/organizations/tech-blog.webp"]'),1);
  for(const entry of await page.locator('.career-writing .career-entry').all()){const logo=entry.locator('.career-logo img');await logo.scrollIntoViewIfNeeded();await logo.evaluate(img=>img.decode());await entry.locator('summary').click();assert.ok(await entry.locator('.career-detail-links a:visible').count()>0);await entry.locator('summary').click();}
  assert.ok(await page.locator('.career-writing').evaluate(e=>getComputedStyle(e).gridColumnStart==='1'&&getComputedStyle(e).gridColumnEnd==='-1'));
+ assert.ok(await page.locator('.career-writing').evaluate(e=>{const card=e.getBoundingClientRect(),grid=e.parentElement.getBoundingClientRect();return Math.abs(card.left+card.width/2-grid.left-grid.width/2)<2&&card.width<=761;}),'Writing timeline should be centered');
 assert.equal(await count('.about-bio a[href="https://medium.com/munchy-bytes"]'),1);
  assert.equal(await count('#recommendations .endorsement-card'),4);
  assert.equal(await count('#recommendations .endorsement-person'),4);

@@ -2,8 +2,8 @@
 .career-section,.career-recommendations{max-width:1120px;margin:0 auto 24px}
 .career-heading{margin-bottom:18px}
 .career-heading p,.career-recommendations p{font-size:.9rem;color:var(--muted);margin-top:5px}
-.career-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
-.career-column{--career-color:#2863a7;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:19px;box-shadow:var(--shadow)}
+.career-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.career-column{--career-color:#2863a7;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
 .career-academic{--career-color:#16766d}
 html[data-theme=dark] .career-professional{--career-color:#9ac4ff}
 html[data-theme=dark] .career-academic{--career-color:#8cddd0}
@@ -34,7 +34,7 @@ html[data-theme=dark] .career-academic{--career-color:#8cddd0}
 .career-details .career-detail-title:first-child{margin-top:0}
 .career-recommendations{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
 .career-recommendations .button{gap:8px;flex-shrink:0}
-@media(max-width:760px){.career-grid{grid-template-columns:minmax(0,1fr);gap:16px}.career-column{padding:14px}.career-recommendations{flex-direction:column;align-items:flex-start;padding:18px}.career-recommendations .button{flex-shrink:1}}
+@media(max-width:760px){.career-grid{grid-template-columns:minmax(0,1fr);gap:16px}.career-column{padding:16px}.career-recommendations{flex-direction:column;align-items:flex-start;padding:18px}.career-recommendations .button{flex-shrink:1}}
 @media(max-width:380px){.career-entry summary{padding:9px;gap:7px}.career-logo{width:36px;height:36px}.career-logos:has(.career-logo:nth-child(2)){flex-direction:column}}
 
 /* About: selected professional endorsements */
@@ -64,7 +64,7 @@ html[data-theme=dark] .career-academic{--career-color:#8cddd0}
 .endorsement-link span{overflow-wrap:anywhere}
 .endorsement-actions{display:flex;justify-content:center;margin-top:18px}
 .endorsement-actions .button{gap:8px;text-align:center}
-@media(max-width:760px){.endorsement-grid{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;gap:12px}.endorsement-card{padding:16px;gap:12px}.endorsement-quote{padding:12px}}
+@media(max-width:760px){.endorsement-grid{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;gap:16px}.endorsement-card{padding:16px;gap:12px}.endorsement-quote{padding:12px}}
 
 /* Endorsement profile and source links */
 .endorsement-profile{color:var(--ink);text-decoration:none}
@@ -88,27 +88,31 @@ html[data-theme=dark] .endorsement-profile-icon.profile-stackoverflow{color:#ffb
 .endorsement-profile-icon:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 /* Full-width writing timeline, using the same expandable entries. */
-.career-writing{grid-column:1/-1;--career-color:#98651c}
+.career-writing{grid-column:1/-1;justify-self:center;width:100%;max-width:760px;--career-color:#98651c}
+.career-writing h3{justify-content:center;text-align:center}
+.career-writing .career-timeline{margin-right:0}
+.career-writing .career-entry summary{text-align:left}
 html[data-theme=dark] .career-writing{--career-color:#edc283}
 .career-detail-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-weight:650}
 .career-detail-links a{font-size:.8rem}
 /* Compact About hero: preserve all content and align with career panels. */
-.about-profile{grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:clamp(18px,2.7vw,30px);padding:clamp(18px,2.7vw,30px);margin:24px auto;align-items:center}
+.about-profile{grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:clamp(18px,2.7vw,30px);padding:20px;margin:24px auto;align-items:center;border-radius:var(--radius)}
 .about-profile .about-photo{padding:5px;border-radius:13px;margin-top:0}
 .about-profile .about-photo img{border-radius:9px}
 .about-profile .about-copy h1{font-size:clamp(1.7rem,2.7vw,2.35rem);margin:3px 0 5px}
 .about-profile .about-role{font-size:.99rem;margin-bottom:10px}
 .about-profile .about-bio{max-width:none;font-size:.9rem;line-height:1.6}
 .about-profile .about-bio p+p{margin-top:8px}
-@media(max-width:760px){.about-profile{grid-template-columns:minmax(0,1fr);gap:14px;padding:18px;margin:18px auto}.about-profile .about-photo{width:min(100%,136px);justify-self:center}.about-profile .about-copy h1{font-size:1.85rem}.about-profile .about-role{font-size:.92rem}}
+@media(max-width:760px){.about-profile{grid-template-columns:minmax(0,1fr);gap:16px;padding:16px;margin:18px auto}.about-profile .about-photo{width:min(100%,136px);justify-self:center}.about-profile .about-copy h1{font-size:1.85rem}.about-profile .about-role{font-size:.92rem}}
 
 /* Profile links beneath the portrait, without full-size buttons. */
-.about-portrait-column{display:grid;gap:8px;min-width:0;align-self:center}
+.about-portrait-column{display:grid;gap:8px;min-width:0;align-self:center;justify-items:center}
 .about-profile .about-portrait-column .about-photo{width:100%;margin:0}
-.about-profile-icons{display:flex;align-items:center;justify-content:center;gap:10px}
-.about-profile-icon{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:5px;color:var(--accent);text-decoration:none;transition:background .15s ease}
-.about-profile-icon.about-icon-linkedin{color:#0a66c2}
-html[data-theme=dark] .about-profile-icon.about-icon-linkedin{color:#8cc6ff}
-.about-profile-icon:hover{background:var(--accent2);text-decoration:none}
+.about-profile-icons{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:0;padding:0;line-height:1}
+.about-profile .about-profile-icon{display:inline-grid;place-items:center;flex:0 0 32px;width:32px;height:32px;padding:0;margin:0;border:1px solid var(--line);border-radius:7px;background:var(--surface2);color:var(--accent);text-decoration:none;line-height:1;transition:background .15s ease,border-color .15s ease}
+.about-profile-icon svg{display:block;width:18px;height:18px;flex-shrink:0;overflow:visible}
+.about-profile .about-profile-icon.about-icon-linkedin{color:#0a66c2}
+html[data-theme=dark] .about-profile .about-profile-icon.about-icon-linkedin{color:#8cc6ff}
+.about-profile .about-profile-icon:hover{background:var(--accent2);border-color:currentColor;text-decoration:none}
 .about-profile-icon:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(max-width:760px){.about-portrait-column{width:min(100%,136px);justify-self:center;gap:5px}}

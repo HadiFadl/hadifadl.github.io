@@ -8,12 +8,12 @@ description: Hadi Fadlallah — Assistant Professor and Data Professional.
 {% assign linkedin = site.data.profile_links | where: 'name', 'LinkedIn' | first %}
 <section class="about-profile" aria-labelledby="about-name">
   <div class="about-portrait-column">
-  <div class="about-photo">
-    <img decoding="async" src="{% include thumbnail-url.html image='/assets/img/aboutme/profile.jpg' size=800 %}" data-original-image="{{ '/assets/img/aboutme/profile.jpg' | relative_url | escape }}" alt="Portrait of Hadi Fadlallah" width="280">
-  </div>
+    <div class="about-photo">
+      <img decoding="async" src="{% include thumbnail-url.html image='/assets/img/aboutme/profile.jpg' size=800 %}" data-original-image="{{ '/assets/img/aboutme/profile.jpg' | relative_url | escape }}" alt="Portrait of Hadi Fadlallah" width="280">
+    </div>
     <nav class="about-profile-icons" aria-label="Academic and professional profiles">
-      <a class="about-profile-icon about-icon-scholar" aria-label="Google Scholar" title="Google Scholar" href="{{ scholar.url | escape }}"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5z"/><path d="M6 11v6c3 3 9 3 12 0v-6M22 9v7"/></svg></a>
-      <a class="about-profile-icon about-icon-linkedin" aria-label="LinkedIn" title="LinkedIn" href="{{ linkedin.url | escape }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.3 8.5H2V22h3.3V8.5zM3.7 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM22 14c0-3.7-1.9-5.7-4.6-5.7-2 0-3 1.1-3.5 1.9V8.5h-3.3V22H14v-7.5c0-2 1-3.1 2.5-3.1 1.5 0 2.3 1.1 2.3 3.1V22H22z"/></svg></a>
+      <a class="about-profile-icon about-icon-scholar" aria-label="Google Scholar" title="Google Scholar" href="{{ scholar.url | escape }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5z"/><path d="M6 11v6c3 3 9 3 12 0v-6M22 9v7"/></svg></a>
+      <a class="about-profile-icon about-icon-linkedin" aria-label="LinkedIn" title="LinkedIn" href="{{ linkedin.url | escape }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.67 2 3.5v17c0 .83.69 1.5 1.55 1.5h16.9c.86 0 1.55-.67 1.55-1.5v-17c0-.83-.69-1.5-1.55-1.5ZM7.93 19H4.97V9.5h2.96V19ZM6.45 8.2a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42ZM19 19h-2.96v-4.62c0-1.1-.02-2.53-1.54-2.53-1.54 0-1.77 1.2-1.77 2.45V19H9.77V9.5h2.84v1.3h.04a3.11 3.11 0 0 1 2.8-1.54c2.99 0 3.55 1.97 3.55 4.53V19Z"/></svg></a>
     </nav>
   </div>
   <div class="about-copy">
@@ -27,5 +27,5 @@ description: Hadi Fadlallah — Assistant Professor and Data Professional.
   </div>
 </section>
 
-<link rel="stylesheet" href="{{ '/assets/css/career.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/career.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% include career-timelines.html %}

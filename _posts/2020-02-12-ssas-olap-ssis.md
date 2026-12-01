@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will give an overview of the first two tasks provided by Integration Services (SSIS) that allows manipulating OLAP cubes and executing commands over SSAS. These two tasks are Analysis Services Processing Task and Analysis Services Execute DDL Task.
+This article demonstrates how SSIS can automate operations on multidimensional Analysis Services databases. It explains configuring an Analysis Services connection and using the Analysis Services Processing Task to process cube objects.
+
+The tutorial also examines the Analysis Services Execute DDL Task, which runs XMLA commands against an SSAS instance. These examples illustrate how cube processing and administrative operations can be integrated into larger ETL workflows.

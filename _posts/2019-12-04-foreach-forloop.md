@@ -11,4 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, first, we will briefly describe foreach loops and for loops. Then, we will give an overview of SSIS Foreach Loop Container and For Loop Container. Finally, we will compare these two containers.
+This article compares the Foreach Loop and For Loop containers in SSIS. It explains enumerators for iterating over files, objects and collections, as well as the initialization, evaluation and assignment expressions used to control a conventional loop.
+
+Examples illustrate how the choice depends on whether the workflow traverses a collection or repeats until a condition is no longer satisfied. Both containers help automate repetitive control flow operations.

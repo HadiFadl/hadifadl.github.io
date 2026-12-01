@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will explain BimlScript, which is an extension of this markup language with VB or C# scripts.
+This article introduces BimlScript, which extends Biml markup with C# or Visual Basic code evaluated during package generation. It explains language directives and code blocks used to embed logic or output calculated values into markup.
+
+The discussion demonstrates how programming constructs can generate repeated definitions dynamically instead of manually duplicating XML elements. Combining declarative package descriptions with scripting supports reusable, metadata-driven SSIS development.

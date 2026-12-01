@@ -12,5 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will try to give a brief overview of the SQL string functions used in SQL Server and we will provide some examples.
-A string function is a function that takes a string value as an input regardless of the data type of the returned value. In SQL Server, there are many built-in string functions that can be used by developers.
+This article introduces built-in SQL Server string functions through examples of examining and transforming text. It includes CHARINDEX for locating a substring and explains how the arguments passed to these functions influence the results.
+
+The examples distinguish operations returning text from those returning numerical information about strings. The overview provides a practical foundation for constructing T-SQL expressions used in text search, cleaning and transformation.

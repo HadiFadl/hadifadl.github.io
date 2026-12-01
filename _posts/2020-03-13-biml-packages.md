@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will explain how to generate SSIS packages using business intelligence markup language by providing a step-by-step guide where we will illustrate how to configure each object and how to use variables, expressions and parameters within the package.
+This tutorial demonstrates generating SSIS packages directly from Biml scripts. It describes markup for defining connections, control flow tasks, data flow transformations and package configuration rather than creating each object manually in the designer.
+
+The examples cover variables, expressions and parameters, illustrating how dynamic behavior can be represented declaratively. After validation, BimlExpress generates the corresponding package, supporting automation of repeatable integration workflows.

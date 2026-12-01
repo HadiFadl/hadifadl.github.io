@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will explain how a string to date conversion can be achieved implicitly, or explicitly in SQL Server using built-in functions such as CAST(), TRY_CAST(), CONVERT(), TRY_CONVERT() and TRY_PARSE().
+This article compares implicit and explicit conversion of text to date values in SQL Server. It demonstrates CAST, CONVERT, TRY_CAST, TRY_CONVERT and TRY_PARSE, examining how conversion behavior depends on input formats, language settings and available style or culture arguments.
+
+Examples distinguish functions that raise conversion errors from alternatives that return NULL for unsuccessful conversions. The discussion helps developers handle inconsistent date representations in textual data.

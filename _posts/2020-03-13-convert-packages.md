@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
- In this article, we will explain how to generate scripts from existing SSIS packages by showing all related options. Then, we will analyze the generated script and identify how each object is mentioned in the script.
+This tutorial demonstrates converting existing SSIS packages and projects into Biml using BimlExpress. It examines the conversion options and analyzes generated markup for a package containing a flat file source, derived columns, an OLE DB destination and SQL statements.
+
+The example shows how connections, file formats, expressions, variables and package parameters are represented. Comparing visual objects with their textual definitions provides a practical way to learn Biml.

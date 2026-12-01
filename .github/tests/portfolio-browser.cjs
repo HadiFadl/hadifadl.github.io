@@ -17,6 +17,8 @@ const assert = require('node:assert/strict');
  const invite=page.locator('[data-entry][data-title*="WCAISR 2027"]').filter({hasText:'Invited to serve'});assert.equal(await invite.count(),1);assert.ok((await invite.innerText()).includes('Invited: November 2026'));
  await go('/news/2026-11/invited-wcaisr-2027/');assert.ok((await page.locator('.post-heading .eyebrow').textContent()).includes('Invited: November 2026'));
  await go('/aboutme/');assert.equal(await count('.about-highlights .about-highlight'),5);
+ assert.equal(await count('.about-highlights .about-fact-heading'),5);assert.equal(await count('.about-highlights .about-fact-heading strong'),5);assert.equal(await count('.about-highlights .about-highlight > span:last-child'),5);
+ assert.ok(await page.locator('.about-highlight').evaluateAll(cards=>cards.every(card=>parseFloat(getComputedStyle(card).paddingTop)<=5)),'Fact cards should use compact padding');
  assert.equal(await count('.career-grid .career-column'),3);
  assert.equal(await count('.career-writing .career-entry'),3);
  assert.deepEqual(await page.locator('.career-writing .career-org').allTextContents(),['MSSQLTips.com','Tech Blog','SQLShack']);

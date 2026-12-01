@@ -98,10 +98,13 @@ html[data-theme=dark] .career-writing{--career-color:#edc283}
 .about-profile .about-photo img{border-radius:9px}
 .about-profile .about-copy h1{font-size:clamp(1.7rem,2.7vw,2.35rem);margin:3px 0 5px}
 .about-profile .about-role{font-size:.99rem;margin-bottom:10px}
-.about-profile .about-highlights{gap:7px;margin:12px 0 14px;grid-template-columns:repeat(6,minmax(0,1fr))}
-.about-profile .about-highlight{grid-column:span 2;padding:8px 10px;gap:2px;line-height:1.32}
+.about-profile .about-highlights{gap:5px;margin:8px 0 10px;grid-template-columns:repeat(6,minmax(0,1fr))}
+.about-profile .about-highlight{grid-column:span 2;padding:5px 8px;gap:2px;line-height:1.28;border-radius:7px}
+.about-profile .about-fact-heading{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:7px;row-gap:1px;min-width:0}
+.about-profile .about-fact-heading .highlight-kicker{font-size:.62rem;letter-spacing:.025em;line-height:1.3}
+.about-profile .about-fact-heading strong{min-width:0;font-size:.83rem;line-height:1.3}
+.about-profile .about-highlight>span:last-child{overflow-wrap:anywhere}
 .about-profile .about-highlight:nth-last-child(-n+2){grid-column:span 3}
-.about-profile .about-highlight strong{font-size:.87rem}
 .about-profile .about-highlight>span:last-child{font-size:.74rem}
 .about-profile .about-bio{max-width:none;font-size:.9rem;line-height:1.6}
 .about-profile .about-bio p+p{margin-top:8px}
@@ -109,4 +112,4 @@ html[data-theme=dark] .career-writing{--career-color:#edc283}
 .about-profile .about-links .button{min-height:38px}
 @media(max-width:900px){.about-profile .about-highlights{grid-template-columns:repeat(2,minmax(0,1fr))}.about-profile .about-highlight,.about-profile .about-highlight:nth-last-child(-n+2){grid-column:auto}.about-profile .about-highlight:last-child{grid-column:1/-1}}
 @media(max-width:760px){.about-profile{grid-template-columns:minmax(0,1fr);gap:14px;padding:18px;margin:18px auto}.about-profile .about-photo{width:min(100%,136px);justify-self:center}.about-profile .about-copy h1{font-size:1.85rem}.about-profile .about-role{font-size:.92rem}.about-profile .about-links{justify-content:center}}
-@media(max-width:400px){.about-profile .about-highlight{padding:7px}.about-profile .about-highlight strong{font-size:.8rem}.about-profile .about-highlight>span:last-child{font-size:.7rem}}
+@media(max-width:600px){.about-profile .about-fact-heading{flex-direction:column;align-items:flex-start;gap:1px}.about-profile .about-highlight{padding:5px 7px}.about-profile .about-highlight>span:last-child{font-size:.73rem}}

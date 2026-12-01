@@ -15,11 +15,11 @@ description: Hadi Fadlallah — Assistant Professor and Data Professional.
     <h1 id="about-name">Hadi Fadlallah<span>, Ph.D.</span></h1>
     <p class="about-role">Assistant Professor and Data Professional</p>
     <div class="about-highlights" aria-label="Professional and academic highlights">
-      <div class="about-highlight"><span class="highlight-kicker">Teaching</span><strong>University Lecturer</strong><span>Since September 2021</span></div>
-      <div class="about-highlight"><span class="highlight-kicker">Industry</span><strong>Data Engineer</strong><span>10+ years of experience</span></div>
-      <div class="about-highlight"><span class="highlight-kicker">Technical writing</span><strong>Writer &amp; Editor</strong><span>Since 2018</span></div>
-      <div class="about-highlight"><span class="highlight-kicker">Doctorate</span><strong>Joint Ph.D.</strong><span>Computer Science &amp; Data Science</span></div>
-      <div class="about-highlight"><span class="highlight-kicker">Graduate education</span><strong>Two master's degrees</strong><span>Computer Science &amp; Business Computing</span></div>
+      <div class="about-highlight"><div class="about-fact-heading"><span class="highlight-kicker">Teaching</span><strong>University Lecturer</strong></div><span>Since September 2021</span></div>
+      <div class="about-highlight"><div class="about-fact-heading"><span class="highlight-kicker">Industry</span><strong>Data Engineer</strong></div><span>10+ years of experience</span></div>
+      <div class="about-highlight"><div class="about-fact-heading"><span class="highlight-kicker">Technical writing</span><strong>Writer &amp; Editor</strong></div><span>Since 2018</span></div>
+      <div class="about-highlight"><div class="about-fact-heading"><span class="highlight-kicker">Doctorate</span><strong>Joint Ph.D.</strong></div><span>Computer Science &amp; Data Science</span></div>
+      <div class="about-highlight"><div class="about-fact-heading"><span class="highlight-kicker">Graduate education</span><strong>Two master's degrees</strong></div><span>Computer Science &amp; Business Computing</span></div>
     </div>
     <div class="about-bio">
       <p>I am an assistant professor and data engineer with more than a decade of experience in data integration and engineering. I teach data science and related topics, conduct research, and write technical articles. I am also the co-founder and main editor of <a href="https://medium.com/munchy-bytes">Tech Blog</a>.</p>

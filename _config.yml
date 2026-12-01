@@ -42,6 +42,7 @@ defaults:
       layout: page
 
 exclude:
+  - scripts/
   - vendor/
   - .bundle/
   - CHANGELOG.md

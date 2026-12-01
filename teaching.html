@@ -22,7 +22,7 @@ description: Teaching experience, interactive laboratories, educational games, h
     <article class="teaching-project">
       {% if project.image %}
       <a class="teaching-screenshot" href="{{ project.url | escape }}">
-        <img src="{{ project.image | relative_url | escape }}" alt="{{ project.image_alt | escape }}" loading="lazy" width="800" height="450">
+        <img decoding="async" src="{% include thumbnail-url.html image=project.image size=800 %}" data-original-image="{{ project.image | relative_url | escape }}" alt="{{ project.image_alt | escape }}" loading="lazy" width="800" height="450">
       </a>
       {% endif %}
       <div class="teaching-project-body">
@@ -49,7 +49,7 @@ description: Teaching experience, interactive laboratories, educational games, h
     <article class="teaching-project">
       {% if post.image %}
       <a class="teaching-screenshot" href="{{ post.url | relative_url }}">
-        <img src="{{ post.image | relative_url | escape }}" alt="{{ post.title | escape }} — {% if post.credential_image %}certificate{% else %}event poster{% endif %}" loading="lazy">
+        <img decoding="async" src="{% include thumbnail-url.html image=post.image size=800 %}" data-original-image="{{ post.image | relative_url | escape }}" alt="{{ post.title | escape }} — {% if post.credential_image %}certificate{% else %}event poster{% endif %}" loading="lazy">
       </a>
       {% endif %}
       <div class="teaching-project-body">

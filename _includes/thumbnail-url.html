@@ -1,0 +1,8 @@
+{%- assign original = include.image -%}
+{%- assign key = original -%}
+{%- assign prefix = key | slice: 0, 1 -%}
+{%- unless prefix == '/' -%}{%- assign key = key | prepend: '/' -%}{%- endunless -%}
+{%- assign variants = site.data.image_thumbnails[key].variants -%}
+{%- assign size_key = include.size | default: 400 | append: '' -%}
+{%- assign chosen = variants[size_key] | default: variants['400'] | default: original -%}
+{{- chosen | relative_url | escape -}}

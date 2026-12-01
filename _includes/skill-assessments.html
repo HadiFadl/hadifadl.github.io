@@ -7,7 +7,7 @@
 {% when 'Pluralsight Skill IQ' %}{% assign logo = '/assets/img/websites/pluralsight-skill-iq.png' %}
 {% endcase %}
 <details class="course-provider">
-  <summary><span class="course-provider-name">{% if logo %}<span class="course-logo"><img src="{{ logo | relative_url }}" alt="" loading="lazy"></span>{% endif %}<strong>{{ provider.name | escape }}</strong></span><span class="course-count">{{ provider.items.size }} assessments</span><span class="course-chevron" aria-hidden="true">+</span></summary>
+  <summary><span class="course-provider-name">{% if logo %}<span class="course-logo"><img decoding="async" src="{% include thumbnail-url.html image=logo size=400 %}" data-original-image="{{ logo | relative_url | escape }}" alt="" loading="lazy"></span>{% endif %}<strong>{{ provider.name | escape }}</strong></span><span class="course-count">{{ provider.items.size }} assessments</span><span class="course-chevron" aria-hidden="true">+</span></summary>
   <div class="course-provider-body">
     <ul class="course-list assessment-list">
     {% for cert in provider.items %}{% if cert.pinned %}{% include assessment-row.html cert=cert %}{% endif %}{% endfor %}

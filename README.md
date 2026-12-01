@@ -42,3 +42,16 @@ The GitHub Actions workflow also builds the site and runs Playwright browser che
 ## Attribution
 
 The original site was based on Beautiful Jekyll by Dean Attali. The portfolio now uses custom layouts, styles and scripts. The original MIT license and attribution are retained in [LICENSE](LICENSE).
+
+## Image optimization
+
+Keep original image paths in post and data metadata. Listing cards, navigation, series, credentials and teaching previews automatically use the generated WebP manifest; detail pages and certificate links keep originals. Missing variants fall back to the original. Generate previews locally before building or committing image changes:
+
+```sh
+python -m pip install -r scripts/requirements-thumbnails.txt
+python scripts/generate_thumbnails.py
+bundle exec jekyll build --strict_front_matter
+python scripts/check_thumbnails.py
+```
+
+The generator preserves aspect ratio and transparency, avoids upscaling, skips animated images, and only keeps previews smaller than the original. Development-branch push CI generates, validates and commits previews automatically. Merge those generated files together with source changes into master; GitHub Pages' branch-based publishing does not execute Python. For direct master edits, run the generator before committing, or use a development branch. SVGs, external images and original evidence remain unchanged.

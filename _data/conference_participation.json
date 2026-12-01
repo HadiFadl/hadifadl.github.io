@@ -1,0 +1,46 @@
+[
+  {
+    "title": "IEEE MENACOMM 2026",
+    "venue": "6th IEEE Middle East & North Africa Communications Conference",
+    "period": "May 12–14, 2026",
+    "location": "Hammamet, Tunisia (hybrid conference)",
+    "sort_date": "2026-05-12",
+    "role": "Research Author",
+    "publication_subtitle": "IEEE MENACOMM 2026",
+    "image": "/assets/img/avatar-research.jpg",
+    "website": "https://menacomm.org/"
+  },
+  {
+    "title": "IEEE IMCET 2023",
+    "venue": "4th IEEE International Multidisciplinary Conference on Engineering Technology",
+    "period": "December 12–14, 2023",
+    "location": "Beirut, Lebanon",
+    "sort_date": "2023-12-12",
+    "role": "Research Author",
+    "publication_subtitle": "IMCET'2023",
+    "image": "/assets/img/conferences/imcet-2023.webp",
+    "certificate": "/assets/certificate/conference-participation/imcet-2023.webp"
+  },
+  {
+    "title": "BDCSIntell 2019",
+    "venue": "2nd International Conference on Big Data and Cybersecurity Intelligence",
+    "period": "December 16–17, 2019",
+    "location": "Versailles, France",
+    "sort_date": "2019-12-16",
+    "role": "Research Author",
+    "publication_subtitle": "BDCSIntell'2019",
+    "image": "/assets/img/conferences/bdcsintell-2019.webp",
+    "certificate": "/assets/certificate/conference-participation/bdcsintell-2019.webp"
+  },
+  {
+    "title": "BDCSIntell 2018",
+    "venue": "1st International Conference on Big Data and Cybersecurity Intelligence",
+    "period": "December 13–15, 2018",
+    "location": "Beirut, Lebanon",
+    "sort_date": "2018-12-13",
+    "role": "Research Author",
+    "publication_subtitle": "BDCSIntell'2018",
+    "image": "/assets/img/conferences/bdcsintell-2018.webp",
+    "certificate": "/assets/certificate/conference-participation/bdcsintell-2018.webp"
+  }
+]

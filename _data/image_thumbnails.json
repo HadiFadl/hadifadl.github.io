@@ -307,6 +307,27 @@
     },
     "version": 1
   },
+  "/assets/certificate/conference-participation/bdcsintell-2018.webp": {
+    "sha256": "36143d982500c50241d0dba5534b01a647a6804ac5cc6271aada3e264c7cb131",
+    "version": 1,
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/conference-participation/bdcsintell-2018.webp.webp"
+    }
+  },
+  "/assets/certificate/conference-participation/bdcsintell-2019.webp": {
+    "sha256": "6659de96d1c9b9f1ad11b5f4a67794866bd2afe8ebb693b9ba70997f2bb653c6",
+    "version": 1,
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/conference-participation/bdcsintell-2019.webp.webp"
+    }
+  },
+  "/assets/certificate/conference-participation/imcet-2023.webp": {
+    "sha256": "571c251a242d9680575cb41ab30bcf5a59b56c76176f4bbc1a83b83ac78217e7",
+    "version": 1,
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/conference-participation/imcet-2023.webp.webp"
+    }
+  },
   "/assets/certificate/datacamp-data-analyst-python.jpg": {
     "sha256": "edbdfba6481fba80e3777a7ceff44279484d39d9420d3af17dd41f96eb7128e8",
     "variants": {

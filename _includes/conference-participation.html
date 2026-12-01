@@ -1,0 +1,31 @@
+<section id="conference-participation" class="separated" aria-labelledby="conference-participation-title">
+  <div class="section-head"><div><span class="eyebrow">Scientific conferences</span><h2 id="conference-participation-title">Conference Participation</h2></div></div>
+  <p class="service-profile-note">Participation in scientific conferences as a research author.</p>
+  <div class="stack">
+    {% assign conferences = site.data.conference_participation | sort: 'sort_date' | reverse %}
+    {% assign conference_publications = site.posts | where: 'type', 'publication' %}
+    {% for conference in conferences %}
+      {% assign related = conference_publications | where: 'subtitle', conference.publication_subtitle %}
+      <article class="entry conference-entry">
+        <span class="entry-photo" aria-hidden="true"><img decoding="async" loading="lazy" width="76" height="76" src="{% include thumbnail-url.html image=conference.image size=400 %}" data-original-image="{{ conference.image | relative_url | escape }}" alt="" style="object-fit:contain;background:#fff;padding:3px"></span>
+        <div class="entry-body">
+          <div class="entry-meta"><span class="kind">{{ conference.role | escape }}</span><span>{{ conference.period | escape }} · {{ conference.location | escape }}</span></div>
+          <h3>{{ conference.title | escape }}</h3>
+          <p class="source">{{ conference.venue | escape }}</p>
+          <div class="entry-actions">
+            {% if conference.certificate %}<a href="{{ conference.certificate | relative_url }}" data-certificate data-certificate-title="{{ conference.title | escape }} — Participation certificate">View certificate ↗</a>{% endif %}
+            {% if conference.website %}<a href="{{ conference.website | escape }}">Conference website ↗</a>{% endif %}
+          </div>
+          {% if related.size > 0 %}
+            <details style="margin-top:9px;font-size:.82rem">
+              <summary style="cursor:pointer;color:var(--accent);font-weight:650">{{ related.size }} related publication{% unless related.size == 1 %}s{% endunless %}</summary>
+              <ul style="padding-left:18px;margin:6px 0 0;overflow-wrap:anywhere">
+                {% for paper in related %}<li><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></li>{% endfor %}
+              </ul>
+            </details>
+          {% endif %}
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>

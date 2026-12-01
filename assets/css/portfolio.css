@@ -89,3 +89,6 @@ html[data-theme=dark] .kind.kind-contributor{background:#3e3055;color:#e0c7ff}
 
 /* Shared navigation dropdowns: keep longer submenu labels inside the viewport. */
 .nav-dropdown-menu{transform:translateX(var(--nav-offset,0px));max-width:calc(100vw - 24px)}.nav-dropdown-achievements .nav-dropdown-menu{min-width:240px;left:auto;right:0}.nav-dropdown-achievements .nav-dropdown-menu a{white-space:normal;line-height:1.4}.nav-dropdown-achievements summary{max-width:100%}@media(max-width:760px){.nav-dropdown-achievements .nav-dropdown-menu{min-width:220px;left:0;right:auto}}
+
+/* Identical achievements navigation on each of the three pages. */
+.achievements-nav a{background:var(--surface);border:1px solid var(--line);color:var(--muted)}.achievements-nav a.section-local{background:var(--accent2);border-color:var(--accent2);color:var(--accent)}.achievements-nav a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}

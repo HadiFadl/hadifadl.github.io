@@ -4,7 +4,7 @@ title: Certifications & Skill Assessments
 permalink: /certification/
 ---
 <div class="page-head"><span class="eyebrow">Professional credentials</span><h1>Certifications &amp; Skill Assessments</h1><p>Professional certifications, certificate programs and skill assessment results.</p></div>
-<nav class="section-nav" aria-label="Achievements sections"><a href="#certifications">Certifications</a><a href="#skill-assessments">Skill assessments</a><a id="awards" data-legacy-section href="{{ '/awards/' | relative_url }}#awards">Awards</a><a id="recognition" data-legacy-section href="{{ '/awards/' | relative_url }}#recognition">Other recognition</a><a id="workshops" data-legacy-section href="{{ '/workshops/' | relative_url }}#workshops">Workshops</a><a id="online-courses" data-legacy-section href="{{ '/workshops/' | relative_url }}#online-courses">Online courses</a></nav>
+{% include achievements-nav.html %}
 {% assign all_credentials = site.data.certifications | concat: site.data.coursera_professional %}
 {% assign certs = all_credentials | where: 'category', 'certification' | sort: 'sort_date' | reverse %}
 {% assign assessments = all_credentials | where: 'category', 'skill_assessment' | sort: 'sort_date' | reverse %}

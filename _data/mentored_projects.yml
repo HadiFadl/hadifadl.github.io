@@ -11,7 +11,7 @@
   topics: ["Agentic AI", "Data quality", "Context awareness", "Agno", "DuckDB"]
 - title: "Lebanese ID Recognition using Arabic OCR"
   kind: "Mentored internship project"
-  student: "Diraya internship (2025)"
+  student: "Diraya internship"
   description: "A Flask-based OCR pipeline for extracting structured information from Lebanese identification cards photographed under uncontrolled conditions. The project investigated preprocessing, YOLOv5-based field detection and several OCR engines, including Tesseract, EasyOCR, PaddleOCR and ArabicOCR. DotsOCR was selected following the student's experiments, with Arabic text post-processing and data cleaning to improve extraction."
   image: "/assets/img/teaching/lebanese-id-ocr.webp"
   image_alt: "Arabic Lebanese ID extraction interface with personal values and uploaded filename redacted"

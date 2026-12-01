@@ -6,6 +6,7 @@
   distinction: "No. 1 all-time SSIS answerer on Stack Overflow"
   distinction_url: "https://stackoverflow.com/tags/ssis/topusers"
   initials: "BF"
+  portrait: "/assets/img/endorsements/portraits/bill-fellows.webp"
   tag: "Community Recognition"
   quotes:
     - "Hadi is doing excellent work in the SSIS tag and I want to encourage their behavior"
@@ -18,6 +19,7 @@
   publisher_name: "SQLShack"
   role: "Founder of SQLShack · Former CEO of ApexSQL"
   initials: "BL"
+  portrait: "/assets/img/endorsements/portraits/brian-lockwood.webp"
   tag: "Publisher Recognition"
   quotes:
     - "Hadi - you are \"the man\" on Stack Overflow!"
@@ -33,6 +35,7 @@
   role: "Senior Data Architect · Microsoft Data Platform MVP"
   profile_url: "https://mvp.microsoft.com/en-US/MVP/profile/d59307f9-3c9a-e411-93f2-9cb65495d3c4"
   initials: "JM"
+  portrait: "/assets/img/endorsements/portraits/john-miner.webp"
   tag: "Award Endorsement"
   quotes:
     - "I am endorsing Hadi Fadlallah for Rookie of the year award. He wrote some great articles SSIS bad habits."

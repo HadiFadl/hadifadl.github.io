@@ -43,7 +43,9 @@ html[data-theme=dark] .career-academic{--career-color:#8cddd0}
 .endorsement-card{min-width:0;display:grid;grid-template-rows:auto 1fr auto;gap:16px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
 .endorsement-header{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
 .endorsement-person{display:flex;align-items:center;gap:12px;width:100%;min-width:0}
-.endorsement-initials{display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;border-radius:10px;background:var(--accent2);color:var(--accent);font-weight:750;font-size:.9rem}
+.endorsement-initials{position:relative;display:grid;place-items:center;width:48px;height:48px;flex:0 0 48px;overflow:hidden;border-radius:10px;background:var(--accent2);color:var(--accent);font-weight:750;font-size:.9rem;border:1px solid var(--line)}
+.endorsement-portrait{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--surface)}
+.endorsement-portrait[hidden]{display:none}
 .endorsement-identity{min-width:0}
 .endorsement-card h3{font-size:1rem;line-height:1.35;overflow-wrap:anywhere}
 .endorsement-role{color:var(--muted);font-size:.82rem;line-height:1.4;margin-top:3px}

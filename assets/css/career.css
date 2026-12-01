@@ -2,7 +2,7 @@
 .career-section,.career-recommendations{max-width:1120px;margin:0 auto 24px}
 .career-heading{margin-bottom:18px}
 .career-heading p,.career-recommendations p{font-size:.9rem;color:var(--muted);margin-top:5px}
-.career-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.career-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
 .career-column{--career-color:#2863a7;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
 .career-academic{--career-color:#16766d}
 html[data-theme=dark] .career-professional{--career-color:#9ac4ff}

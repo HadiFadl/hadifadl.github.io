@@ -1,6 +1,6 @@
 - title: "QualiData AI — Context-Aware Data Quality Assessment"
   kind: "Mentored research project"
-  student: "Fatima Mubarak · University of Sciences and Arts in Lebanon"
+  student: "University of Sciences and Arts in Lebanon"
   description: "An agentic AI prototype that transforms a natural-language data usage context into executable data quality rules. A multi-agent pipeline interprets the context, generates validation rules, executes them with pandas and DuckDB, and produces explainable assessment reports. The project led to the co-authored IEEE MENACOMM 2026 paper Agentic AI for Context-Aware and Autonomous Data Quality Assessment."
   image: "/assets/img/teaching/qualidata-ai.webp"
   image_alt: "QualiData AI prototype report showing the overall quality score, executive summary and dimension-level results"
@@ -11,7 +11,7 @@
   topics: ["Agentic AI", "Data quality", "Context awareness", "Agno", "DuckDB"]
 - title: "Lebanese ID Recognition using Arabic OCR"
   kind: "Mentored internship project"
-  student: "Sally Awwad · Diraya internship (2025)"
+  student: "Diraya internship (2025)"
   description: "A Flask-based OCR pipeline for extracting structured information from Lebanese identification cards photographed under uncontrolled conditions. The project investigated preprocessing, YOLOv5-based field detection and several OCR engines, including Tesseract, EasyOCR, PaddleOCR and ArabicOCR. DotsOCR was selected following the student's experiments, with Arabic text post-processing and data cleaning to improve extraction."
   image: "/assets/img/teaching/lebanese-id-ocr.webp"
   image_alt: "Arabic Lebanese ID extraction interface with personal values and uploaded filename redacted"

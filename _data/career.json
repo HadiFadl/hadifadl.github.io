@@ -47,6 +47,10 @@
     "sqlshack": {
       "initials": "SQL",
       "logo": "/assets/img/aboutme/sqlshack.png"
+    },
+    "tds": {
+      "initials": "TDS",
+      "logo": "/assets/img/thumbnails/400/img/aboutme/tds.png.webp"
     }
   },
   "groups": [
@@ -293,6 +297,32 @@
             {
               "label": "Published series",
               "url": "/series/"
+            }
+          ]
+        },
+        {
+          "organization": "Towards Data Science",
+          "logos": [
+            "tds"
+          ],
+          "role": "Technical Author",
+          "period": "Nov 2018 – May 2020",
+          "details": [
+            {
+              "text": "Published technical articles and tutorials on big data integration, data quality and the Apache Hadoop ecosystem, including Kafka, Flume, Spark, Hive and Pig."
+            },
+            {
+              "text": "Articles originally published in Towards Data Science on Medium are available in the TDS Archive."
+            }
+          ],
+          "links": [
+            {
+              "label": "Medium author profile",
+              "url": "https://hadi-fadlullah.medium.com/"
+            },
+            {
+              "label": "Big Data Integration",
+              "url": "https://medium.com/data-science/big-data-integration-9a2fb2d78529"
             }
           ]
         }

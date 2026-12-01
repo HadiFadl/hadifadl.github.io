@@ -78,3 +78,8 @@ html[data-theme=dark] .kind.kind-publication-journal{background:#213e32;color:#a
 /* Stack Overflow Q/A badges */
 .kind.kind-qa{background:#e1f3e8;color:#16613c}
 html[data-theme=dark] .kind.kind-qa{background:#213e32;color:#a5e2b9}
+
+/* Contribution role: distinct from the orange script content-type badge. */
+.kind.kind-contributor{display:inline-block;background:#ede5f9;color:#63358f;text-transform:none;letter-spacing:.025em;vertical-align:middle}
+.source .kind-contributor{margin-inline-start:5px}
+html[data-theme=dark] .kind.kind-contributor{background:#3e3055;color:#e0c7ff}

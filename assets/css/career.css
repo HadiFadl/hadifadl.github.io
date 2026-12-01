@@ -108,8 +108,17 @@ html[data-theme=dark] .career-writing{--career-color:#edc283}
 .about-profile .about-highlight>span:last-child{font-size:.74rem}
 .about-profile .about-bio{max-width:none;font-size:.9rem;line-height:1.6}
 .about-profile .about-bio p+p{margin-top:8px}
-.about-profile .about-links{margin-top:14px;padding-top:12px;gap:8px}
-.about-profile .about-links .button{min-height:38px}
 @media(max-width:900px){.about-profile .about-highlights{grid-template-columns:repeat(2,minmax(0,1fr))}.about-profile .about-highlight,.about-profile .about-highlight:nth-last-child(-n+2){grid-column:auto}.about-profile .about-highlight:last-child{grid-column:1/-1}}
-@media(max-width:760px){.about-profile{grid-template-columns:minmax(0,1fr);gap:14px;padding:18px;margin:18px auto}.about-profile .about-photo{width:min(100%,136px);justify-self:center}.about-profile .about-copy h1{font-size:1.85rem}.about-profile .about-role{font-size:.92rem}.about-profile .about-links{justify-content:center}}
+@media(max-width:760px){.about-profile{grid-template-columns:minmax(0,1fr);gap:14px;padding:18px;margin:18px auto}.about-profile .about-photo{width:min(100%,136px);justify-self:center}.about-profile .about-copy h1{font-size:1.85rem}.about-profile .about-role{font-size:.92rem}}
 @media(max-width:600px){.about-profile .about-fact-heading{flex-direction:column;align-items:flex-start;gap:1px}.about-profile .about-highlight{padding:5px 7px}.about-profile .about-highlight>span:last-child{font-size:.73rem}}
+
+/* Profile links beneath the portrait, without full-size buttons. */
+.about-portrait-column{display:grid;gap:8px;min-width:0;align-self:start}
+.about-profile .about-portrait-column .about-photo{width:100%;margin:0}
+.about-profile-icons{display:flex;align-items:center;justify-content:center;gap:10px}
+.about-profile-icon{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:5px;color:var(--accent);text-decoration:none;transition:background .15s ease}
+.about-profile-icon.about-icon-linkedin{color:#0a66c2}
+html[data-theme=dark] .about-profile-icon.about-icon-linkedin{color:#8cc6ff}
+.about-profile-icon:hover{background:var(--accent2);text-decoration:none}
+.about-profile-icon:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:760px){.about-portrait-column{width:min(100%,136px);justify-self:center;gap:5px}}

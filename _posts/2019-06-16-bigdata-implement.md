@@ -12,5 +12,6 @@ tags:
 subtitle: Towards Data Science
 type: article
 ---
-From many years, “Big Data” has become widespread and trendy. The Big Data technologies started to fill the gap between the traditional data technologies (RDBMS, File systems … ) and the high evolution of the data and business needs.
-While implementing these technologies is a must for many large-scale organization to ensure the business continuity, many organization are aiming to adopt these technologies without really knowing if they can improve their business.
+This article discusses how organizations can determine whether adopting big data technologies is justified by their actual business and data requirements. It uses practical examples to show that database size alone does not justify a distributed architecture and that conventional tools such as SSIS, a data warehouse and Power BI may be sufficient.
+
+The discussion outlines technology selection across ingestion, processing, storage, visualization and retrieval layers, taking into account data characteristics, available resources and implementation costs. It recommends considering optimization of existing systems before introducing unnecessary infrastructure.

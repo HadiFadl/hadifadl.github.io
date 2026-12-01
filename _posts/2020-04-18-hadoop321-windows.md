@@ -15,4 +15,6 @@ tags:
 subtitle: Towards Data Science
 type: article
 ---
-While working on a project, we were asked to install Apache Hive on a Windows 10 operating system. Many guides were found online but unfortunately, they didn’t work. For this reason, I decided to write a step-by-step guide to help others.
+This tutorial describes setting up a single-node Hadoop 3.2.1 cluster on Windows 10 using Java 8 and Windows-native Hadoop libraries. It covers installation directories, environment variables, HDFS storage paths, a replication factor of one, and configuration of MapReduce and YARN.
+
+The guide addresses two installation problems encountered in this environment: Java paths containing spaces and a Hadoop release defect affecting NameNode formatting on Windows. It explains the workarounds used at the time and demonstrates service startup and verification through process listings and Hadoop's web interfaces.

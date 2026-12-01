@@ -15,4 +15,6 @@ tags:
 subtitle: Towards Data Science
 type: article
 ---
-There are many links on the web about install Hadoop 3. Many of them are not working well or need improvements. This article is taken from the official documentation and other articles in addition of many answers from Stackoverflow.com
+This guide walks through deploying Hadoop 3.1.0 across three Ubuntu 16.04 machines, with one machine hosting both the NameNode and a DataNode. It covers Java installation, dedicated user accounts, passwordless SSH, hostname resolution and shared environment settings before configuring HDFS, YARN and MapReduce on the master and worker nodes.
+
+The tutorial demonstrates how to initialize the NameNode, configure three-way data replication, register workers and start the distributed services. Cluster operation is checked through Java process listings, the HDFS administrative report and the NameNode and ResourceManager web interfaces.

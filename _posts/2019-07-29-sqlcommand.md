@@ -11,4 +11,4 @@ tags:
 subtitle: Data Developers
 type: article
 ---
-How can I extract all objects mentioned in a SQL Command using C#?
+This technical note addresses the extraction of database object references from SQL statements using C#. It focuses on identifying the objects mentioned in a SQL command, a useful operation when analyzing query dependencies or developing tools that work with SQL code programmatically.

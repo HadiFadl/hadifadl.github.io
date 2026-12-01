@@ -11,4 +11,4 @@ tags:
 subtitle: Data Developers
 type: article
 ---
-Hanlding SSIS script task error: "Exception has been thrown by the target of an invocation"
+This technical note addresses an error encountered when running custom code in an SSIS Script Task: an exception has been thrown by the target of an invocation. It focuses on troubleshooting the error in the context of SQL Server Integration Services rather than treating the generic message as a complete explanation of the underlying failure.

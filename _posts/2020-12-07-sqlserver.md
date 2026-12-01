@@ -11,4 +11,6 @@ tags:
 subtitle: Tech Blog
 type: article
 ---
-This article will briefly mention nine features added starting SQL Server 2008 that make SQL Server more than a traditional database management system.
+This article reviews nine features introduced in SQL Server starting with the 2008 release that broadened its capabilities beyond those of a traditional relational database management system. It considers the evolution of SQL Server as a platform for handling increasingly diverse data and application requirements.
+
+The discussion is intended to provide an overview of the database engine's expanded capabilities and illustrate how its role has developed beyond conventional relational storage and querying.

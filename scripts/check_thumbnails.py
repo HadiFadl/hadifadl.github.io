@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 from html.parser import HTMLParser
+from urllib.parse import unquote
 from PIL import Image
 
 root = Path(__file__).resolve().parents[1]
@@ -33,18 +34,21 @@ for page in ("index.html", "articles/index.html", "research/index.html", "certif
     assert previews, page
     assert any("/thumbnails/" in i.get("src", "") for i in previews), page
     for image in previews:
-        original = image["data-original-image"]
-        actual = image["src"]
+        original = unquote(image["data-original-image"])
+        actual = unquote(image["src"])
         variants = manifest.get(original, {}).get("variants", {})
         if variants:
             assert actual in variants.values(), (page, original, actual)
         else:
             assert actual == original, (page, original, actual)
-    unique = {i["src"]: i["data-original-image"] for i in previews if i["src"].startswith("/thumbnails/")}
+    unique = {unquote(i["src"]): unquote(i["data-original-image"]) for i in previews if i["src"].startswith("/assets/img/thumbnails/")}
+    assert unique, (page, "No optimized local images")
     before = sum((root / p.lstrip("/")).stat().st_size for p in set(unique.values()))
     after = sum((root / p.lstrip("/")).stat().st_size for p in unique)
     print(page, "unique optimized image bytes:", before, "->", after)
 
-details = list(site.glob("*/index.html"))
-assert any('class="post-heading"><img src="/assets/img/' in p.read_text(encoding="utf-8") and 'class="post-heading"><img src="/assets/img/thumbnails/' not in p.read_text(encoding="utf-8") for p in details)
+details = [p.read_text(encoding="utf-8") for p in site.glob("*/index.html")]
+headings = [p for p in details if 'class="post-heading"><img src="' in p]
+assert headings, "No detail pages"
+assert all('class="post-heading"><img src="/assets/img/thumbnails/' not in p for p in headings), "Detail page uses a thumbnail"
 print("Image preview validation passed.")

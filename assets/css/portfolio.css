@@ -74,3 +74,7 @@ html[data-theme=dark] .kind.kind-publication-journal{background:#213e32;color:#a
 /* Match the square avatars in the homepage featured article and publication panels. */
 .series-providers .course-logo{width:44px;min-width:44px;height:44px;padding:0;border-radius:8px;background:transparent}
 .series-providers .course-logo img{width:44px;height:44px;max-width:none;max-height:none;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--surface2)}
+
+/* Stack Overflow Q/A badges */
+.kind.kind-qa{background:#e1f3e8;color:#16613c}
+html[data-theme=dark] .kind.kind-qa{background:#213e32;color:#a5e2b9}

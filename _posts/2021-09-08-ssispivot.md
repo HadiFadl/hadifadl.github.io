@@ -10,4 +10,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-This article explains the SSIS pivot transformation and how it differs from the unpivot transformation.
+This article compares the Pivot and Unpivot transformations in SSIS. It explains how pivoting converts distinct row values into columns to produce a wider result, while unpivoting transforms multiple columns into a normalized row-oriented structure.
+
+The examples demonstrate configuring the transformations and mapping input and output columns. The discussion connects these operations to common integration scenarios, including preparing cross-tabular reports and reshaping denormalized source data for relational storage.

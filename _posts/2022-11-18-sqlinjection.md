@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-This article explains what the SQL injection attack is, why it could be hazardous, and how to defend our SQL database from this attack using parameterized queries and some third-party tools.
+This article explains SQL injection risks arising when untrusted input is concatenated into database query strings. It illustrates how parameterized queries separate SQL statements from user-supplied values and discusses their role in preventing unintended interpretation of input as executable SQL.
+
+The discussion compares dynamic statement construction with parameter binding, including implications for query plan reuse. It also considers supporting tools and practices for identifying vulnerable code and improving the security of database applications.

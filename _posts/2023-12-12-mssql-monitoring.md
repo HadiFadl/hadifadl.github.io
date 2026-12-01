@@ -11,4 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-This article explains some of the popular SQL Server monitoring tools and techniques.
+This article surveys tools and techniques for monitoring SQL Server activity and performance. It discusses built-in facilities, including SQL Server Profiler and other diagnostic interfaces, alongside community-developed procedures such as sp_WhoIsActive.
+
+The overview also examines third-party monitoring products offering historical diagnostics, reporting and performance analysis. It distinguishes tools used for immediate troubleshooting from those supporting continuous observation of database environments, helping administrators select monitoring capabilities suited to their needs.

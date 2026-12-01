@@ -11,4 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-This article explains what database monitoring is and why it is essential. Then, it illustrates the different methods for monitoring MongoDB NoSQL databases.
+This article introduces database monitoring and examines methods for observing MongoDB availability, resource consumption and database activity. It describes built-in commands and monitoring utilities that expose information about server status and replica set members.
+
+The discussion also surveys MongoDB's monitoring services and third-party tools, including Foglight for MongoDB. It distinguishes the information available from individual database instances from broader monitoring requirements in on-premises and cloud deployments.

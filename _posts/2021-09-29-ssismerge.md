@@ -10,4 +10,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-SSIS Merge Join and Merge transformations are two similar components used to combine two input data sources into one output. This article explains both transformations and illustrates when and how to use each one of them.
+This article compares the SSIS Merge and Merge Join transformations, which combine two sorted inputs but perform different operations. Merge combines compatible rows into a single ordered stream, whereas Merge Join matches rows according to specified join keys.
+
+Examples explain the input ordering requirements and the available join types. The comparison relates these transformations to union-like and join operations in SQL, clarifying when the desired output is a combined row stream or a result containing attributes from related records.

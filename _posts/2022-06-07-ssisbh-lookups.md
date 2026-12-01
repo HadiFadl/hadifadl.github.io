@@ -11,4 +11,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-This tutorial explains how lookups may highly decrease SSIS package performance and when they should only be used in Business Intelligence projects.
+This article examines the circumstances in which SSIS Lookup transformations become performance bottlenecks. It explains full, partial and no-cache modes, then discusses memory consumption, large reference datasets and repeated loading of the same lookup table.
+
+Alternatives include joining records within the database engine, combining cached and database-backed lookups, sharing reference data through a Cache Connection Manager, and persisting reusable caches across packages. For suitable external reference datasets, the Cache Transform can avoid unnecessary staging tables. The article also cautions that prebuilt caches do not invariably outperform direct OLE DB access.

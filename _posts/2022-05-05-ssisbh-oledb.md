@@ -11,4 +11,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-This tutorial will explain some of the mistakes that SSIS developers usually make when configuring the OLE DB component while designing SSIS packages and how they should avoid them.
+This tutorial examines configuration mistakes involving the SSIS OLE DB Source, Destination and Command components. It explains why deselecting source columns does not prevent their retrieval from the database and recommends projecting required columns through queries or views. It also shows how using a SQL command as a destination can prevent efficient batch insertion.
+
+The discussion covers Fast Load settings, including constraints, locking, ordering and batch sizes, emphasizing the trade-offs between throughput and data quality. For large updates, it recommends staging records before executing a set-based SQL update instead of issuing individual commands for every row.

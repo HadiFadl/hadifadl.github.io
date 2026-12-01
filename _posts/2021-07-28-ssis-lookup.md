@@ -10,4 +10,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-This article will explain how to use the SSIS lookup transformation and how it differs from the fuzzy lookup. This is a continuation of the SSIS features face-to-face series that we published previously on this website.
+This article compares the Lookup and Fuzzy Lookup transformations in SSIS. It introduces conventional lookup operations that join pipeline rows to reference data through exact matching, then examines fuzzy matching for values that are similar but not identical.
+
+The discussion contrasts configuration, matching behavior and the use of similarity measures in fuzzy lookups. These differences are particularly relevant when integrating inconsistent textual data, where exact reference matches may not identify records representing the same entity.

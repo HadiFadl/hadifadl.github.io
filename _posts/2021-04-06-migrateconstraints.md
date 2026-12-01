@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-This article is an extension of the previsouly published article "Migrating SQL Server graph databases to Neo4j", where we will explain how to export the supported indexes and constraints from SQL Server to the Neo4j graph database.
+This article extends the SQL Server-to-Neo4j graph migration tutorial by examining indexes and constraints. It queries SQL Server system catalog views to retrieve metadata for supported indexes and constraints on node and edge tables.
+
+The example uses this information to generate corresponding Neo4j definitions, while accounting for differences between the two database engines and excluding unsupported or system-generated structures. The approach addresses schema migration as well as transferring graph records and relationships.

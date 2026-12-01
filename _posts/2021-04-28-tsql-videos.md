@@ -10,4 +10,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-This article mentions some of the top free T-SQL training videos available on the internet.
+This article collects freely available video resources for learning Transact-SQL. It introduces training material intended for learners who want to develop SQL Server query skills without purchasing a course, including an extended introductory tutorial from Intellipaat.
+
+The selection provides links to instructional videos covering SQL concepts and practical query development. It offers a starting point for independent learning and enables readers to select resources according to their prior experience and training needs.

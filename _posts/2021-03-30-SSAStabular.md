@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-This article will explain how to use the Business Intelligence Markup Language to create an SSAS tabular model.
+This tutorial demonstrates creating an SSAS Tabular model using Biml. It defines relational source metadata and tabular tables from AdventureWorksDW2017, including date, employee and sales quota information.
+
+The example assembles these tables into a model and declares relationships between the fact and dimension keys in Biml. The generated analytical model illustrates how declarative definitions can support repeatable model development alongside the multidimensional and database-generation approaches introduced earlier in the series.

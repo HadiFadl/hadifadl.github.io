@@ -12,4 +12,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-This article explains how to use the sp_executesql system stored procedure to run static and dynamic SQL queries and how to pass input and output parameters while using it.
+This article demonstrates executing SQL statements with the sp_executesql system stored procedure. It explains how to construct a statement, declare its parameter definitions and pass input or output values separately from the SQL text.
+
+Examples illustrate executing static and dynamically assembled queries and retrieving scalar results through output parameters. The discussion compares sp_executesql with EXEC and highlights the benefits of parameterized execution for reusable SQL statements, rather than concatenating every input into the query string.

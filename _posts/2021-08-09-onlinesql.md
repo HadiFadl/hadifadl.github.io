@@ -11,4 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-This article will mention some of the most popular free SQL online compilers that help developers debug and test their SQL code without installing an SQL instance locally or buying one on the cloud.
+This article surveys free browser-based SQL development environments that allow users to write, test and share database queries without installing a local database instance. It introduces tools including DB-Fiddle and discusses the available database engines and features.
+
+The selection is useful for experimenting with SQL syntax, reproducing query problems and sharing examples with other developers. It also helps learners identify an environment suitable for practicing SQL without managing their own database infrastructure.

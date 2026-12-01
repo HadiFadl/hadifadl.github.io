@@ -1,22 +1,27 @@
 - name: "Bill Fellows"
+  role: "SQL Server & SSIS community"
+  initials: "BF"
   tag: "Community Recognition"
   quotes:
     - "Hadi is doing excellent work in the SSIS tag and I want to encourage their behavior"
   highlight: "500-point Stack Overflow bounty"
-  source: "Originally shared on Twitter"
+  source: "Twitter · Archived post"
   screenshot: "/assets/img/endorsements/bill-fellows.webp"
 
 - name: "Brian Lockwood"
   role: "Founder of SQLShack"
+  initials: "BL"
   tag: "Publisher Recognition"
   quotes:
     - "Hadi - you are \"the man\" on Stack Overflow!"
     - "Your content is awesome!"
+  highlight: "SQLShack & Stack Overflow contributions"
   source: "LinkedIn comment"
   screenshot: "/assets/img/endorsements/brian-lockwood.webp"
 
 - name: "John Miner"
   role: "Data Architect"
+  initials: "JM"
   tag: "Award Endorsement"
   quotes:
     - "I am endorsing Hadi Fadlallah for Rookie of the year award. He wrote some great articles SSIS bad habits."
@@ -27,9 +32,11 @@
 
 - name: "Vesna Strahinić"
   role: "Release Manager"
+  initials: "VS"
   tag: "Former Manager"
   quotes:
     - "He is one of the most fruitful writers and an amazing professional I have ever worked with. His contribution to SQLShack is immense."
+  highlight: "Technical writing at SQLShack"
   source: "LinkedIn recommendation"
   date: "March 8, 2023"
   url: "https://www.linkedin.com/in/hadi-fadlallah/details/recommendations/"

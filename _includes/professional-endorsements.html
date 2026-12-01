@@ -1,14 +1,33 @@
 <section class="endorsements-section" id="recommendations" aria-labelledby="recommendations-title">
-  <header class="career-heading" id="professional-endorsements"><h2 id="recommendations-title">Selected Professional Endorsements</h2><p>Selected words of recognition and encouragement received throughout my professional journey.</p></header>
+  <header class="career-heading" id="professional-endorsements">
+    <h2 id="recommendations-title">Selected Professional Endorsements</h2>
+    <p>Selected words of recognition and encouragement received throughout my professional journey.</p>
+  </header>
   <div class="endorsement-grid">
     {% for endorsement in site.data.endorsements %}
     <article class="endorsement-card">
-      <header><h3>{{ endorsement.name | escape }}</h3>{% if endorsement.role %}<p class="endorsement-role">{{ endorsement.role | escape }}</p>{% endif %}<span class="kind endorsement-tag">{{ endorsement.tag | escape }}</span></header>
-      <blockquote class="endorsement-quote"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21c3 0 7-2 7-9V5H2v8h5c0 4-2 5-4 6zm12 0c3 0 7-2 7-9V5h-8v8h5c0 4-2 5-4 6z"/></svg><div>{% for quotation in endorsement.quotes %}<p>“{{ quotation | escape }}”</p>{% endfor %}</div></blockquote>
-      {% if endorsement.highlight %}<div class="endorsement-highlight"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="m8 13-2 9 6-4 6 4-2-9"/></svg>{{ endorsement.highlight | escape }}</div>{% endif %}
-      <footer class="endorsement-source"><p>{{ endorsement.source | escape }}{% if endorsement.date %} · {{ endorsement.date | escape }}{% endif %}</p>
-      {% if endorsement.screenshot %}<a href="{{ endorsement.screenshot | relative_url | escape }}" data-certificate data-certificate-title="{{ endorsement.name | escape }} — Archived recognition">View archived screenshot ↗</a>{% endif %}
-      {% if endorsement.url %}<a href="{{ endorsement.url | escape }}" target="_blank" rel="noopener noreferrer">{{ endorsement.link_label | escape }} ↗</a>{% endif %}</footer>
+      <header class="endorsement-header">
+        <div class="endorsement-person">
+          <span class="endorsement-initials" aria-hidden="true">{{ endorsement.initials | escape }}</span>
+          <div class="endorsement-identity">
+            <h3>{{ endorsement.name | escape }}</h3>
+            <p class="endorsement-role">{{ endorsement.role | escape }}</p>
+          </div>
+        </div>
+        <span class="kind endorsement-tag">{{ endorsement.tag | escape }}</span>
+      </header>
+      <blockquote class="endorsement-quote">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 5H3v8h4c0 3-1.4 5-4 6v2c4.5-1 7-4 7-10zm11 0h-7v8h4c0 3-1.4 5-4 6v2c4.5-1 7-4 7-10z"/></svg>
+        <div>{% for quotation in endorsement.quotes %}<p>“{{ quotation | escape }}”</p>{% endfor %}</div>
+      </blockquote>
+      <footer class="endorsement-source">
+        <p class="endorsement-highlight">{{ endorsement.highlight | escape }}</p>
+        <div class="endorsement-source-row">
+          <p class="endorsement-provenance">{{ endorsement.source | escape }}{% if endorsement.date %}<span> · {{ endorsement.date | escape }}</span>{% endif %}</p>
+          {% if endorsement.screenshot %}<a class="endorsement-link" href="{{ endorsement.screenshot | relative_url | escape }}" data-certificate data-certificate-title="{{ endorsement.name | escape }} — Archived recognition"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>View archived screenshot</span></a>{% endif %}
+          {% if endorsement.url %}<a class="endorsement-link" href="{{ endorsement.url | escape }}" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5h6v6m0-6-9 9m7-1v6H5V7h6"/></svg><span>{{ endorsement.link_label | escape }}</span></a>{% endif %}
+        </div>
+      </footer>
     </article>
     {% endfor %}
   </div>

@@ -18,6 +18,13 @@ const assert = require('node:assert/strict');
  await go('/news/2026-11/invited-wcaisr-2027/');assert.ok((await page.locator('.post-heading .eyebrow').textContent()).includes('Invited: November 2026'));
  await go('/aboutme/');assert.equal(await count('.about-highlights .about-highlight'),5);assert.equal(await count('.about-bio a[href="https://medium.com/munchy-bytes"]'),1);
  assert.equal(await count('#recommendations .endorsement-card'),4);
+ assert.equal(await count('#recommendations .endorsement-person'),4);
+ assert.equal(await count('#recommendations .endorsement-initials'),4);
+ assert.equal(await count('#recommendations .endorsement-role'),4);
+ assert.equal(await count('#recommendations .endorsement-highlight'),4);
+ assert.equal(await count('#recommendations .endorsement-link'),4);
+ const endorsementSizes=await page.locator('#recommendations .endorsement-card').evaluateAll(cards=>cards.map(card=>card.getBoundingClientRect().height));assert.ok(Math.max(...endorsementSizes)-Math.min(...endorsementSizes)<2,'Endorsement cards should have equal heights on desktop');
+
  assert.deepEqual(await page.locator('#recommendations .endorsement-card h3').allTextContents(),['Bill Fellows','Brian Lockwood','John Miner','Vesna Strahinić']);
  assert.equal(await count('#recommendations a[data-certificate]'),2);
  assert.equal(await count('#recommendations a[href="https://www.linkedin.com/pulse/author-year-2022-mssqltips-john-miner/"]'),1);
@@ -65,7 +72,7 @@ const assert = require('node:assert/strict');
  // Compatibility and core assets after repository cleanup.
  for(const path of ['/page2/','/page3/','/page4/','/page5/','/page6/','/page7/']){await page.goto(base+path);await page.waitForURL(base+'/news/');assert.equal(new URL(page.url()).pathname,'/news/');}
  for(const path of ['/onlinecourses/','/workshops/','/tags/','/feed.xml','/404.html','/assets/img/avatar-sphinx.png','/assets/img/avatar-sql.jpg','/assets/css/portfolio.css','/assets/js/portfolio.js','/assets/js/tag-index.js']){const response=await context.request.get(base+path);assert.ok(response.ok(),'Missing public resource: '+path);}
- await page.setViewportSize({width:390,height:844});await go('/research/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile overflow');
+ await page.setViewportSize({width:390,height:844});await go('/aboutme/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile About overflow');assert.equal(await page.locator('.endorsement-grid').evaluate(e=>getComputedStyle(e).gridTemplateColumns.split(' ').length),1);await go('/research/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile overflow');
  await page.locator('.nav-dropdown summary').click();assert.equal(await count('.nav-dropdown-menu a:visible'),2);await page.locator('.nav-dropdown-menu a[href="/academic-service/"]').click();await page.waitForURL(base+'/academic-service/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile academic service overflow');await go('/research/#academic-service');await page.waitForURL(base+'/academic-service/#academic-service');
  await go('/articles/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile article overflow');
  assert.deepEqual(errors,[]);console.log('Browser checks passed:',{metrics,pubs,filtered,service,articles});

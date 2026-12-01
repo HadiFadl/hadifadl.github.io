@@ -1,0 +1,213 @@
+{
+  "organizations": {
+    "diraya": {
+      "initials": "D",
+      "logo": "/assets/img/organizations/diraya.webp"
+    },
+    "cog": {
+      "initials": "COG",
+      "logo": "https://www.google.com/s2/favicons?domain=cogdevelopers.com&sz=128"
+    },
+    "brainkets": {
+      "initials": "BK",
+      "logo": "/assets/img/organizations/brainkets.webp"
+    },
+    "nooreed": {
+      "initials": "NC",
+      "logo": "https://www.google.com/s2/favicons?domain=nooreed.com&sz=128"
+    },
+    "cnrs": {
+      "initials": "CNRS",
+      "logo": "https://pbs.twimg.com/profile_images/1914297483871551488/QOWuSKqc.jpg"
+    },
+    "munchy": {
+      "initials": "MB",
+      "logo": "https://media.licdn.com/dms/image/v2/C560BAQHw9norSWGoRA/company-logo_200_200/company-logo_200_200/0/1631428033587/munchy_bytes_logo?e=2147483647&t=42v2L3ClWnu0"
+    },
+    "usal": {
+      "initials": "USAL",
+      "logo": "https://cdn.brandfetch.io/idP6xtf3d3/w/1764/h/1764/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1768264580756"
+    },
+    "lu": {
+      "initials": "LU",
+      "logo": "https://enmaeya-production.s3.eu-west-1.amazonaws.com/global/image/jMA3Y8Cc0SUjq8pUUejbj8bjr_1760080606305_FZuDT.jpg"
+    },
+    "usj": {
+      "initials": "USJ",
+      "logo": "/assets/img/organizations/usj.webp"
+    }
+  },
+  "groups": [
+    {
+      "title": "Professional Experience",
+      "id": "professional",
+      "entries": [
+        {
+          "organization": "Diraya",
+          "logos": [
+            "diraya"
+          ],
+          "role": "Data Consultant · Data Engineer",
+          "period": "Aug 2024 – Present",
+          "current": true,
+          "details": [
+            {
+              "title": "Data Consultant · Dec 2024 – Present",
+              "text": "Guiding data analytics and engineering projects."
+            },
+            {
+              "title": "Data Engineer · Aug 2024 – Dec 2024",
+              "text": "Working mainly with C#, Python, PowerShell, KNIME and SSIS."
+            }
+          ]
+        },
+        {
+          "organization": "Cog Developers",
+          "logos": [
+            "cog"
+          ],
+          "role": "Data Consultant",
+          "period": "Jul 2024 – Jul 2025",
+          "details": [
+            {
+              "text": "Guiding data analytics and engineering projects."
+            }
+          ]
+        },
+        {
+          "organization": "BrainKets",
+          "logos": [
+            "brainkets"
+          ],
+          "role": "Data Consultant",
+          "period": "Jul 2023 – Jun 2024",
+          "details": [
+            {
+              "text": "Guiding data modeling and engineering projects."
+            }
+          ]
+        },
+        {
+          "organization": "Nooreed Connect",
+          "logos": [
+            "nooreed"
+          ],
+          "role": "Online Instructor",
+          "period": "Jun 2020 – Oct 2021",
+          "details": [
+            {
+              "text": "On-demand private online tutoring and career-information sessions."
+            }
+          ]
+        },
+        {
+          "organization": "Lebanese Atomic Energy Commission (LAEC-CNRS)",
+          "logos": [
+            "cnrs"
+          ],
+          "role": "Freelance R&D Engineer",
+          "period": "Apr 2018 – Apr 2019",
+          "details": [
+            {
+              "text": "Building a scalable solution for monitoring radiation pollution."
+            }
+          ]
+        },
+        {
+          "organization": "Munchy Bytes Software Solutions",
+          "logos": [
+            "munchy"
+          ],
+          "role": "Data Engineer & BI Developer",
+          "period": "Oct 2014 – Aug 2024",
+          "details": [
+            {
+              "text": "Design and development of databases, data warehouses, ETL/ELT tasks, reporting and analysis solutions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Academic Experience",
+      "id": "academic",
+      "entries": [
+        {
+          "organization": "University of Sciences and Arts in Lebanon (USAL)",
+          "logos": [
+            "usal"
+          ],
+          "role": "Assistant Professor · Lecturer",
+          "period": "Sep 2021 – Present",
+          "current": true,
+          "details": [
+            {
+              "title": "Assistant Professor · Sep 2024 – Present",
+              "text": "Teaching undergraduate Computer Science and Management Information Systems courses. Research on AI for context-aware data quality assessment and cleaning."
+            },
+            {
+              "title": "Lecturer · Sep 2021 – Aug 2024",
+              "text": "Cloud Computing, Introduction to Database and Data Visualization."
+            }
+          ]
+        },
+        {
+          "organization": "Lebanese University",
+          "logos": [
+            "lu"
+          ],
+          "role": "Visiting Lecturer",
+          "period": "Sep 2025 – Present",
+          "current": true,
+          "details": [
+            {
+              "text": "Faculty of Sciences, Information Systems and Data Intelligence Research Master program. Course: Big Data and Modern Data Warehousing: From Acquisition to Visualization."
+            }
+          ]
+        },
+        {
+          "organization": "Saint Joseph University of Beirut",
+          "logos": [
+            "usj"
+          ],
+          "role": "Lecturer and Course Coordinator",
+          "period": "Aug 2023 – Apr 2026",
+          "details": [
+            {
+              "text": "Teaching and coordinating Data Visualization and Introduction to Big Data courses."
+            }
+          ]
+        },
+        {
+          "organization": "Lebanese University & Saint Joseph University of Beirut",
+          "logos": [
+            "lu",
+            "usj"
+          ],
+          "role": "PhD · Computer Science / Mathematics (Data Science)",
+          "period": "Oct 2019 – Nov 2023",
+          "degree": true,
+          "details": [
+            {
+              "text": "Cooperative double degree: PhD in Computer Science and PhD in Mathematics, option Data Science. Research focused on an integrated context-aware framework for big data quality. Thesis defended with a Highly Honorable distinction."
+            }
+          ]
+        },
+        {
+          "organization": "Lebanese University, Faculty of Sciences",
+          "logos": [
+            "lu"
+          ],
+          "role": "Research MS in Computer Science and Risk Management",
+          "period": "Sep 2017 – Sep 2018",
+          "degree": true,
+          "details": [
+            {
+              "text": "Rank: 1/17."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

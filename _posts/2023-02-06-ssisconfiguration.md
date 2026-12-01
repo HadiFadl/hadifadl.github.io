@@ -11,4 +11,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-This article illustrates how to use a Microsoft SQL Server Integration Services (SSIS) external configuration file to enable the properties of package objects to be dynamically updated at run time.
+This tutorial explains how an external XML configuration file can update SSIS package properties at runtime. It introduces the Package Configurations Organizer, describes available configuration types and demonstrates creating a .dtsconfig file containing data flow buffer settings.
+
+An experiment changes AutoAdjustBufferSize, DefaultBufferSize and DefaultBufferMaxRows in the XML file and verifies that package execution applies the revised values. The guide also shows how a Windows environment variable can supply the configuration file location indirectly and discusses package behavior when the file is unavailable.

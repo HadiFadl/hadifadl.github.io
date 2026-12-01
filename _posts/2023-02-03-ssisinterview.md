@@ -11,4 +11,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-This article provides more than 50 questions that can be used within an SSIS job interview.
+This collection of more than 50 interview questions covers four areas: general data integration knowledge, SSIS development, administration and online communities. It reviews ETL and ELT, data repositories, control and data flows, connection managers, expressions, variables, transformations and error recovery.
+
+The questions also address practical design choices such as staging, batch loading, pipeline buffers, logging and integration with Hadoop and Azure. Administrative topics include SSISDB, deployment models, Scale Out, development automation and DevOps tools. References to documentation and community resources support further preparation for developer and administrator interviews.

@@ -11,5 +11,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-In this article, we will reproduce the "Cannot convert between Unicode and non-Unicode string data types" exception and explain several solutions to this issue.
+This tutorial reproduces an SSIS validation error by mapping a Unicode text-file column to a VARCHAR destination in SQL Server. It demonstrates five ways to resolve the mismatch: Data Conversion, a Derived Column expression, changing source metadata, custom scripting, and explicit SQL casting at the source.
 
+The examples explain how to configure the DT_WSTR and DT_STR data types, select a code page and refresh column metadata. The article also considers cases where characters cannot be represented in the destination encoding, discussing script-based character removal and staging in Unicode columns before conversion.

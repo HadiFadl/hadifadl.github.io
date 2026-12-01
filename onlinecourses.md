@@ -1,7 +1,5 @@
 ---
-layout: portfolio
+layout: null
 permalink: /onlinecourses/
-title: Online Courses
 ---
-<div class="page-head"><span class="eyebrow">Professional development</span><h1>Online courses</h1><p>Completed courses, learning tracks and course-related badges.</p><a class="button" href="{{ '/certification/' | relative_url }}#online-courses">Certifications &amp; awards →</a></div>
-{% include online-courses.html %}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Online courses · {{ site.title | escape }}</title><link rel="canonical" href="{{ '/workshops/' | absolute_url }}#online-courses"><meta http-equiv="refresh" content="0; url={{ '/workshops/' | relative_url }}#online-courses"></head><body><p>Online courses have moved to <a href="{{ '/workshops/' | relative_url }}#online-courses">Workshops &amp; online courses</a>.</p></body></html>

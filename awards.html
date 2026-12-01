@@ -1,0 +1,9 @@
+---
+layout: portfolio
+title: Awards & Recognition
+permalink: /awards/
+---
+<div class="page-head"><span class="eyebrow">Achievements &amp; community contributions</span><h1>Awards &amp; Recognition</h1><p>Awards, professional recognition and community achievements.</p></div>
+<nav class="section-nav" aria-label="Achievements sections"><a href="#awards">Awards</a><a href="#recognition">Other recognition</a><a href="{{ '/certification/' | relative_url }}">Certifications &amp; skill assessments →</a><a href="{{ '/workshops/' | relative_url }}">Workshops &amp; online courses →</a></nav>
+<section id="awards" class="separated"><div class="section-head"><h2>Awards</h2></div><div class="stack">{% assign awards = site.posts | where: 'type', 'award' %}{% for post in awards %}{% include portfolio-card.html post=post %}{% endfor %}</div></section>
+<section id="recognition" class="separated"><div class="section-head"><h2>Other recognition</h2></div><div class="stack">{% assign recognition = site.posts | where: 'type', 'recognition' %}{% for post in recognition %}{% include portfolio-card.html post=post %}{% endfor %}{% for entry in site.data.undated_recognition %}{% include portfolio-card.html post=entry %}{% endfor %}</div></section>

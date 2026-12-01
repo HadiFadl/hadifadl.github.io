@@ -4,7 +4,7 @@ title: An Introduction to Data quality
 published: true
 date: '2018-12-09'
 image: /assets/img/avatar-dq.jpg
-external_url: 'https://towardsdatascience.com/an-introduction-to-data-quality-951cc6fe0274'
+external_url: 'https://medium.com/data-science/an-introduction-to-data-quality-951cc6fe0274'
 tags:
   - data quality
   - data engineering

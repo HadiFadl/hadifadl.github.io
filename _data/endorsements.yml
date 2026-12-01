@@ -1,6 +1,7 @@
 - name: "Bill Fellows"
+  linkedin_url: "https://www.linkedin.com/in/billinkc/"
+  stackoverflow_url: "https://stackoverflow.com/users/181965/billinkc"
   role: "Former Microsoft Data Platform MVP"
-  profile_url: "https://stackoverflow.com/users/181965/billinkc"
   role_url: "https://www.dcac.com/2021/07/12/today-we-welcome-bill-fellows-to-dcac/"
   distinction: "No. 1 all-time SSIS answerer on Stack Overflow"
   distinction_url: "https://stackoverflow.com/tags/ssis/topusers"
@@ -13,6 +14,8 @@
   screenshot: "/assets/img/endorsements/bill-fellows.webp"
 
 - name: "Brian Lockwood"
+  publisher_url: "https://www.sqlshack.com/author/brian-lockwood/"
+  publisher_name: "SQLShack"
   role: "Founder of SQLShack"
   initials: "BL"
   tag: "Publisher Recognition"
@@ -24,6 +27,9 @@
   screenshot: "/assets/img/endorsements/brian-lockwood.webp"
 
 - name: "John Miner"
+  linkedin_url: "https://www.linkedin.com/in/minerjohn/"
+  publisher_url: "https://www.mssqltips.com/author/john-miner/"
+  publisher_name: "MSSQLTips"
   role: "Senior Data Architect · Microsoft Data Platform MVP"
   profile_url: "https://mvp.microsoft.com/en-US/MVP/profile/d59307f9-3c9a-e411-93f2-9cb65495d3c4"
   initials: "JM"
@@ -37,6 +43,7 @@
   link_label: "Read original article"
 
 - name: "Vesna Strahinić"
+  linkedin_url: "https://www.linkedin.com/in/vesna-strahinic/"
   role: "Release Manager"
   initials: "VS"
   tag: "Senior Colleague at SQLShack"

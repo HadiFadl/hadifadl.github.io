@@ -72,3 +72,14 @@ html[data-theme=dark] .career-academic{--career-color:#8cddd0}
 .endorsement-source-row{display:grid;gap:6px}
 .endorsement-source-links{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
 @media(max-width:760px){.endorsement-person{min-height:0}}
+
+/* Compact, accessible professional profile icons */
+.endorsement-name-row{display:flex;align-items:center;flex-wrap:wrap;gap:4px 9px;min-width:0}
+.endorsement-profiles{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
+.endorsement-profile-icon{display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:6px;background:var(--surface2);color:var(--accent);text-decoration:none;flex-shrink:0}
+.endorsement-profile-icon.profile-linkedin{color:#0a66c2}
+.endorsement-profile-icon.profile-stackoverflow{color:#b9500b}
+html[data-theme=dark] .endorsement-profile-icon.profile-linkedin{color:#8cc6ff}
+html[data-theme=dark] .endorsement-profile-icon.profile-stackoverflow{color:#ffb575}
+.endorsement-profile-icon:hover{border-color:currentColor;background:var(--accent2);text-decoration:none}
+.endorsement-profile-icon:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

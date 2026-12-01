@@ -23,6 +23,12 @@ const assert = require('node:assert/strict');
  assert.equal(await count('#recommendations .endorsement-role'),4);
  assert.equal(await count('#recommendations .endorsement-highlight'),4);
  assert.equal(await count('#recommendations .endorsement-link'),5);
+ assert.equal(await count('#recommendations .endorsement-profile-icon'),6);
+ assert.equal(await count('#recommendations .profile-linkedin'),3);
+ assert.equal(await count('#recommendations .profile-stackoverflow'),1);
+ assert.equal(await count('#recommendations .profile-publisher'),2);
+ for(const url of ['https://www.linkedin.com/in/minerjohn/','https://www.linkedin.com/in/vesna-strahinic/','https://www.linkedin.com/in/billinkc/','https://stackoverflow.com/users/181965/billinkc','https://www.mssqltips.com/author/john-miner/','https://www.sqlshack.com/author/brian-lockwood/']){assert.equal(await count('#recommendations .endorsement-profile-icon[href="'+url+'"]'),1);}
+ assert.equal(await count('#recommendations .endorsement-profile-icon:not([aria-label])'),0);
  const endorsementSizes=await page.locator('#recommendations .endorsement-card').evaluateAll(cards=>cards.map(card=>card.getBoundingClientRect().height));assert.ok(Math.max(...endorsementSizes)-Math.min(...endorsementSizes)<2,'Endorsement cards should have equal heights on desktop');
 
  assert.deepEqual(await page.locator('#recommendations .endorsement-card h3').allTextContents(),['Bill Fellows','Brian Lockwood','John Miner','Vesna Strahinić']);

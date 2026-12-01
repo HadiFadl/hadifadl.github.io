@@ -15,8 +15,9 @@ topics:
   - sql
 subtitle: MSSQLTips.com
 type: article
-role: Script Developer
+role: Script Contributor
+article_subtype: script
 ---
 This library provides 21 independent T-SQL scripts for routine SQL Server health checks and troubleshooting. Each script can be executed individually in SQL Server Management Studio (SSMS), with configurable parameters available in selected scripts. The checks cover database availability, backups, SQL Server Agent jobs, disk capacity, transaction logs and file growth.
 
-The library also addresses blocking, deadlocks, long-running requests, open transactions, TempDB utilization, resource pressure, Availability Groups, privileged logins, Query Store regressions and index maintenance. Developed by Hadi Fadlallah, the collection was released under the MSSQLTips publisher account.
+The library also addresses blocking, deadlocks, long-running requests, open transactions, TempDB utilization, resource pressure, Availability Groups, privileged logins, Query Store regressions and index maintenance. Hadi Fadlallah contributed to the development of these scripts, which were published under the MSSQLTips account.

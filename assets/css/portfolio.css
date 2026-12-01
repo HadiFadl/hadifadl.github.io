@@ -67,3 +67,4 @@ html[data-theme=dark] .kind.kind-publication-journal{background:#213e32;color:#a
 .tag-result-group .entry .source{overflow-wrap:anywhere}
 .tag-result-group .entry-actions{row-gap:4px}
 @media(max-width:760px){.tag-directory-list{gap:6px}.tag-directory-item{font-size:.79rem;padding:6px 8px}.tag-index-search{gap:6px}.tag-result-heading h3{font-size:1.07rem}}
+.kind.kind-script{background:#ffedd5;color:#9a3412}html[data-theme=dark] .kind.kind-script{background:#512c15;color:#fdba74}

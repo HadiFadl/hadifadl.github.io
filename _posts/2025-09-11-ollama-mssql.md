@@ -14,5 +14,6 @@ subtitle: MSSQLTips.com
 type: article
 featured: true
 ---
-Data is usually the most important asset in organizations, but only SQL developers can frequently access that data. Technical teams often write queries for non-technical users. This restricts agility, slows decision-making, and creates a bottleneck in data accessibility. One possible remedy is natural language processing (NLP), which enables users to ask questions in simple English and receive answers without knowing any code. Still, the majority of NLP-to-SQL solutions are cloud-based, which raises issues with cost and privacy.
+This article presents a prototype for translating natural language questions into T-SQL queries using SQL Server and a locally hosted large language model through Ollama. A stored procedure constructs a prompt for the AdventureWorks2017 database and invokes the Ollama REST API through PowerShell and xp_cmdshell to retrieve the generated SQL.
 
+A DeepSeek Coder example illustrates how a question about customer purchases can be translated into a relational query without a cloud API. The discussion highlights the need for improved error handling, query validation and restricted execution permissions before adopting the approach in production.

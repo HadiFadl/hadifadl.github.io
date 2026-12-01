@@ -11,6 +11,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-When working with SQL Server, sooner or later you’ll need to deal with JSON. APIs, log files, and even some third-party integrations send data in JSON format. The challenge is that JSON doesn’t map directly to tables. Especially when the data includes nested objects or arrays.
+This article demonstrates how to convert semi-structured JSON into relational SQL Server records using the OPENJSON function introduced in SQL Server 2016. It develops reusable stored procedures for three structures: flat arrays of objects, nested objects, and hybrid documents combining parent attributes with child arrays.
 
-Because of this, querying or joining your current relational data becomes challenging. How can we convert this adaptable format into structured rows and columns that SQL Server can use?
+The examples use explicit column mappings and JSON paths, CROSS APPLY to flatten nested objects, and a cursor to process department-level arrays while retaining their associated employee records. The discussion also addresses input validation, missing properties, and performance considerations when loading larger JSON documents.

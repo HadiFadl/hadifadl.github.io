@@ -11,4 +11,6 @@ tags:
 subtitle: MSSQLTips.com
 type: article
 ---
-This article explains how implicit conversions affect SQL query performance and cause the query optimizer to perform an index scan instead of index seek while searching for a specific value.
+This article investigates how implicit data type conversions can affect SQL Server query execution plans. Experiments using the StackOverflow2010 database compare predicates on indexed VARCHAR and NVARCHAR columns with different literal types, illustrating how conversion of an indexed column may prevent an index seek and lead to an index scan.
+
+The examples examine execution plan warnings related to cardinality estimates and seek selection. They demonstrate how explicitly converting the comparison value to the column's data type can restore an index seek in the tested cases, highlighting the importance of type compatibility in query predicates.

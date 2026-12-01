@@ -20,15 +20,8 @@ description: Hadi Fadlallah — Assistant Professor and Data Professional.
     <span class="eyebrow">About me</span>
     <h1 id="about-name">Hadi Fadlallah<span>, Ph.D.</span></h1>
     <p class="about-role">Assistant Professor and Data Professional</p>
-    <div class="about-highlights" aria-label="Professional and academic highlights">
-      <div class="about-highlight"><div class="about-fact-heading"><span class="highlight-kicker">Teaching</span><strong>University Lecturer</strong></div><span>Since September 2021</span></div>
-      <div class="about-highlight"><div class="about-fact-heading"><span class="highlight-kicker">Industry</span><strong>Data Engineer</strong></div><span>10+ years of experience</span></div>
-      <div class="about-highlight"><div class="about-fact-heading"><span class="highlight-kicker">Technical writing</span><strong>Writer &amp; Editor</strong></div><span>Since 2018</span></div>
-      <div class="about-highlight"><div class="about-fact-heading"><span class="highlight-kicker">Doctorate</span><strong>Joint Ph.D.</strong></div><span>Computer Science &amp; Data Science</span></div>
-      <div class="about-highlight"><div class="about-fact-heading"><span class="highlight-kicker">Graduate education</span><strong>Two master's degrees</strong></div><span>Computer Science &amp; Business Computing</span></div>
-    </div>
     <div class="about-bio">
-      <p>I am an assistant professor and data engineer with more than a decade of experience in data integration and engineering. I teach data science and related topics, conduct research, and write technical articles. I am also the co-founder and main editor of <a href="https://medium.com/munchy-bytes">Tech Blog</a>.</p>
+      <p>I am an assistant professor and data engineer with more than a decade of experience in data integration and engineering. I have been teaching data science and related topics since September 2021 and writing technical articles since 2018. I hold a joint Ph.D. in Computer Science and Data Science, and two master's degrees in Computer Science and Business Computing. I am also the co-founder and main editor of <a href="https://medium.com/munchy-bytes">Tech Blog</a>.</p>
       <p>My research focuses on context-aware big data quality, intelligent data governance and artificial intelligence.</p>
     </div>
   </div>

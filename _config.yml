@@ -7,12 +7,12 @@ author: Hadi Fadlallah
 
 navbar-links:
   Home: /
-  Research: /research/
-  Articles: /articles/
-  Teaching: /teaching/
-  Certifications & Awards: /certification/
-  News: /news/
   About: /aboutme/
+  Research: /research/
+  Teaching: /teaching/
+  Technical Writing: /articles/
+  Achievements: /awards/
+  News: /news/
 
 # Branding and active integrations
 avatar: "/assets/img/profile.jpg"

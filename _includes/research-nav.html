@@ -1,0 +1,5 @@
+<nav class="section-nav research-nav" aria-label="Research sections">
+  <a {% if page.url == '/research/' %}class="section-local" href="#publications"{% else %}href="{{ '/research/' | relative_url }}#publications"{% endif %}>Publications</a>
+  <a {% if page.url == '/conference-participation/' %}class="section-local" href="#conference-participation"{% else %}{% if page.url == '/research/' %}id="conference-participation" data-legacy-section {% endif %}href="{{ '/conference-participation/' | relative_url }}#conference-participation"{% endif %}>Conference participation</a>
+  <a {% if page.url == '/academic-service/' %}class="section-local" href="#academic-service"{% else %}{% if page.url == '/research/' %}id="academic-service" data-legacy-section {% endif %}href="{{ '/academic-service/' | relative_url }}#academic-service"{% endif %}>Academic service</a>
+</nav>

@@ -7,7 +7,7 @@
     {% for conference in conferences %}
       {% assign related = conference_publications | where: 'subtitle', conference.publication_subtitle %}
       <article class="entry conference-entry">
-        <span class="entry-photo" aria-hidden="true"><img decoding="async" loading="lazy" width="76" height="76" {% if conference.external_logo %}src="{{ conference.external_logo | escape }}" data-fallback-logo="{% include thumbnail-url.html image=conference.image size=400 %}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.dataset.fallbackLogo"{% else %}src="{% include thumbnail-url.html image=conference.image size=400 %}" data-original-image="{{ conference.image | relative_url | escape }}"{% endif %} alt="" style="object-fit:contain;background:#fff;padding:3px"></span>
+        <span class="entry-photo" aria-hidden="true"><img decoding="async" loading="lazy" width="76" height="76" src="{% include thumbnail-url.html image=conference.image size=400 %}" data-original-image="{{ conference.image | relative_url | escape }}" alt="" style="object-fit:contain;background:#fff;padding:3px"></span>
         <div class="entry-body">
           <div class="entry-meta"><span class="kind">{{ conference.role | escape }}</span><span>{{ conference.period | escape }} · {{ conference.location | escape }}</span></div>
           <h3>{{ conference.title | escape }}</h3>

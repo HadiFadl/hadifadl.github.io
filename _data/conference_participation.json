@@ -8,7 +8,8 @@
     "role": "Research Author",
     "publication_subtitle": "IEEE MENACOMM 2026",
     "image": "/assets/img/avatar-research.jpg",
-    "website": "https://menacomm.org/"
+    "website": "https://menacomm.org/",
+    "external_logo": "https://menacomm.org/static/images/logoTUN.jpg"
   },
   {
     "title": "IEEE IMCET 2023",

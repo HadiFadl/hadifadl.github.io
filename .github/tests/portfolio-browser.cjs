@@ -26,7 +26,7 @@ const assert = require('node:assert/strict');
  assert.equal(await count('#conference-participation a[data-certificate]'),3);
  assert.equal(await count('#conference-participation .conference-entry details li a'),6);
  assert.deepEqual(await page.locator('#conference-participation .conference-entry h3').allTextContents(),['IEEE MENACOMM 2026','IEEE IMCET 2023','BDCSIntell 2019','BDCSIntell 2018']);
- for(const card of await page.locator('#conference-participation .conference-entry').all()){await card.locator('summary').click();const img=card.locator('img');await img.scrollIntoViewIfNeeded();await img.evaluate(i=>i.decode());}
+ for(const card of await page.locator('#conference-participation .conference-entry').all()){await card.locator('summary').click();const img=card.locator('img');if(await img.getAttribute('data-fallback-logo')){assert.ok((await img.getAttribute('data-fallback-logo')).includes('avatar-research'));}else{await img.scrollIntoViewIfNeeded();await img.evaluate(i=>i.decode());}}
  const participationCert=page.locator('#conference-participation a[data-certificate]').first();await participationCert.click();await page.locator('dialog[open] img').waitFor();await page.locator('dialog[open] img').evaluate(i=>i.decode());await page.locator('dialog[open] button').click();
 
  assert.deepEqual(recentTitles,await page.locator('#publications [data-entry]').evaluateAll(entries=>entries.slice(0,3).map(e=>e.dataset.title)));const pubs=await count('#publications [data-entry]');assert.ok(pubs>=13);

@@ -300,6 +300,13 @@
     },
     "version": 1
   },
+  "/assets/certificate/beirut-ai-agri-hackathon.webp": {
+    "sha256": "6872dc3ab48abe70d3372fed77dc6e87c7f1ec9374e03d9ee23e0d93fe328eb5",
+    "variants": {
+      "400": "/assets/img/thumbnails/400/certificate/beirut-ai-agri-hackathon.webp.webp"
+    },
+    "version": 1
+  },
   "/assets/certificate/beirut-ai-bootcamp.jpg": {
     "sha256": "2f76d58a4f9d7e020b9666b1e851f9bcc317db0f6c286cec258ab7597d46b597",
     "variants": {

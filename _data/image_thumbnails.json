@@ -41,6 +41,13 @@
     },
     "version": 1
   },
+  "/assets/badges/acm-certified-reviewer.webp": {
+    "sha256": "cabf2cae82ef00fccb88631c894e099862e1a5b1add0df10e5027ec59b1a61eb",
+    "version": 1,
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/acm-certified-reviewer.webp.webp"
+    }
+  },
   "/assets/badges/arangodb-certified.png": {
     "sha256": "9d6271483896ad96fd4fd47307d23932865cb4c5d0cbeffb2f95eb76a1574781",
     "variants": {
@@ -61,6 +68,13 @@
       "400": "/assets/img/thumbnails/400/badges/certified-etl-tester.png.webp"
     },
     "version": 1
+  },
+  "/assets/badges/querysurge-bi-tester.webp": {
+    "sha256": "08f819094c2dd13d47786d9e890d58dd3a858fe97911ab27f9e2683f7da126d5",
+    "version": 1,
+    "variants": {
+      "400": "/assets/img/thumbnails/400/badges/querysurge-bi-tester.webp.webp"
+    }
   },
   "/assets/badges/university-badges-dba-lockup.png": {
     "sha256": "d113709a518e5bd161e2d44222fc9549e8f8767a64ffba72539d69d9b420587c",

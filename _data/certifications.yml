@@ -17,6 +17,7 @@
   year: '2026'
   sort_date: '2026'
   image: /assets/certificate/acm-certified-reviewer.jpg
+  badge: /assets/badges/acm-certified-reviewer.webp
 - title: "Generative AI in Action: From Creation to Intelligent Agents"
   category: workshop
   issuer: "IEEE PU Student Branch"
@@ -31,12 +32,14 @@
   sort_date: '2024-08-19'
   issued: August 19, 2024
   image: /assets/certificate/querysurge-bi-tester.jpg
+  badge: /assets/badges/querysurge-bi-tester.webp
   url: "https://www.credly.com/badges/f2004566-2095-43b1-abf3-9db08facce37"
 - title: KNIME Basic Proficiency in KNIME Analytics Platform
   category: certification
   year: '2024'
   sort_date: '2024'
   image: /assets/certificate/knime-basic-proficiency.jpg
+  badge: /assets/badges/basic-proficiency-in-knime.png
   url: "https://www.credly.com/badges/9c49d983-5458-47e6-8a95-093f8008e8ee/public_url"
 - title: "HackerRank SQL (Basic) skill assessment"
   category: skill_assessment
@@ -58,6 +61,7 @@
   category: certification
   score: 90% (45/50)
   image: /assets/certificate/querysurge-devops-data-tester.jpg
+  badge: /assets/badges/certified-devops-for-data-tester.png
   year: '2022'
   sort_date: '2022-11-20'
   issued: "November 20, 2022"
@@ -76,6 +80,7 @@
   category: certification
   score: 84% (42/50)
   image: /assets/certificate/CertifiedETLTester_Badge.jpg
+  badge: /assets/badges/certified-etl-tester.png
   year: '2022'
   sort_date: '2022'
   url: "https://www.credly.com/badges/10b86294-457c-40ef-9bf6-85b3524fdcc5"
@@ -83,6 +88,7 @@
   category: certification
   score: 81.14% (568/700)
   image: /assets/certificate/Redis_CertifiedDeveloper_44725023.jpg
+  badge: /assets/badges/Redis-Certified-Developer.png
   year: '2022'
   sort_date: '2022'
   url: "https://www.credential.net/41f7f372-3729-40c3-8ba6-1daa6e572576#acc.BMNnQzlJ"
@@ -96,6 +102,7 @@
   category: certification
   score: 84.33% (506/600)
   image: /assets/certificate/MongoDB_137942193.jpg
+  badge: /assets/badges/university-badges-dev-lockup.png
   year: '2021'
   sort_date: '2021'
   url: "https://www.credly.com/badges/dfd3df23-216b-47d0-a158-d9be4b83183f"
@@ -103,6 +110,7 @@
   category: certification
   score: 82.8% (48/58)
   image: /assets/certificate/Neo4jGraphDataScience.jpg
+  badge: /assets/badges/Neo4j_GDS.png
   year: '2021'
   sort_date: '2021'
   url: "https://graphacademy.neo4j.com/c/3c8c457d-5fd2-4a0a-bb5a-062794664658"
@@ -110,18 +118,21 @@
   category: certification
   score: 82.7%  (43/52)
   image: /assets/certificate/Neo4j 4.png
+  badge: /assets/badges/Neo4j4.jpg
   year: '2021'
   sort_date: '2021'
 - title: ArangoDB Certified Professional
   category: certification
   score: 89.5% (51/57)
   image: /assets/certificate/ArangoDB CP.png
+  badge: /assets/badges/ArangoDB-Certificate.png
   year: '2021'
   sort_date: '2021'
 - title: Neo4j Certification
   category: certification
   score: 85.3%  (82/102)
   image: /assets/certificate/Neo4j CP.png
+  badge: /assets/badges/Neo4jCP.jpeg
   year: '2021'
   sort_date: '2021'
   url: "https://graphacademy.neo4j.com/c/352d58ad-b60a-46bb-9dbf-684ed5f858be"

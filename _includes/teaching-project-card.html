@@ -1,0 +1,19 @@
+{% assign project = include.project %}
+<article class="teaching-project">
+  {% if project.image %}
+  <a class="teaching-screenshot" href="{{ project.url | escape }}">
+    <img decoding="async" src="{% include thumbnail-url.html image=project.image size=800 %}" data-original-image="{{ project.image | relative_url | escape }}" alt="{{ project.image_alt | escape }}" loading="lazy" width="800" height="450">
+  </a>
+  {% endif %}
+  <div class="teaching-project-body">
+    <div class="teaching-card-meta"><span class="eyebrow">{{ project.kind | escape }}</span></div>
+    <h3>{{ project.title | escape }}</h3>
+    {% if project.student %}<p class="teaching-event-source">{{ project.student | escape }}</p>{% endif %}
+    <p>{{ project.description | escape }}</p>
+    <div class="tags">{% for topic in project.topics %}<span>{{ topic | escape }}</span>{% endfor %}</div>
+    <div class="teaching-project-links">
+      <a class="button primary" href="{{ project.url | escape }}">{{ project.action | escape }} ↗</a>
+      {% if project.source %}<a class="button" href="{{ project.source | escape }}">{{ project.source_label | default: 'Source & documentation' | escape }} ↗</a>{% endif %}
+    </div>
+  </div>
+</article>

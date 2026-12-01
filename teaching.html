@@ -2,7 +2,7 @@
 layout: portfolio
 title: Teaching
 permalink: /teaching/
-description: Teaching experience, interactive laboratories, educational games, hands-on workshops and student technical writing.
+description: Teaching experience, interactive laboratories, educational games, hands-on workshops, mentored student projects and technical writing.
 ---
 <div class="page-head">
   <span class="eyebrow">Education · Interactive learning</span>
@@ -11,6 +11,7 @@ description: Teaching experience, interactive laboratories, educational games, h
 </div>
 <nav class="section-nav" aria-label="Teaching sections">
   <a href="#educational-projects">Educational projects</a>
+  <a href="#mentored-projects">Mentored projects</a>
   <a href="#workshops-seminars">Workshops &amp; seminars</a>
 </nav>
 
@@ -19,23 +20,17 @@ description: Teaching experience, interactive laboratories, educational games, h
   <p class="course-intro">Resources and initiatives that help students explore theoretical concepts through practical experiments, guided challenges, hands-on workshops and technical writing.</p>
   <div class="teaching-projects">
     {% for project in site.data.teaching_projects %}
-    <article class="teaching-project">
-      {% if project.image %}
-      <a class="teaching-screenshot" href="{{ project.url | escape }}">
-        <img decoding="async" src="{% include thumbnail-url.html image=project.image size=800 %}" data-original-image="{{ project.image | relative_url | escape }}" alt="{{ project.image_alt | escape }}" loading="lazy" width="800" height="450">
-      </a>
-      {% endif %}
-      <div class="teaching-project-body">
-        <div class="teaching-card-meta"><span class="eyebrow">{{ project.kind | escape }}</span></div>
-        <h3>{{ project.title | escape }}</h3>
-        <p>{{ project.description | escape }}</p>
-        <div class="tags">{% for topic in project.topics %}<span>{{ topic | escape }}</span>{% endfor %}</div>
-        <div class="teaching-project-links">
-          <a class="button primary" href="{{ project.url | escape }}">{{ project.action | escape }} ↗</a>
-          {% if project.source %}<a class="button" href="{{ project.source | escape }}">Source &amp; documentation ↗</a>{% endif %}
-        </div>
-      </div>
-    </article>
+      {% include teaching-project-card.html project=project %}
+    {% endfor %}
+  </div>
+</section>
+
+<section id="mentored-projects" class="separated" aria-labelledby="mentored-projects-heading">
+  <div class="section-head"><h2 id="mentored-projects-heading">Mentored projects</h2></div>
+  <p class="course-intro">Selected student research and applied projects developed with academic guidance.</p>
+  <div class="teaching-projects">
+    {% for project in site.data.mentored_projects %}
+      {% include teaching-project-card.html project=project %}
     {% endfor %}
   </div>
 </section>

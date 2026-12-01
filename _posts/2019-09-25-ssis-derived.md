@@ -11,4 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, we will first give an overview on SSIS derived column transformation, then we will run an experiment to check if there is any difference between adding multiple expressions within one derived column transformation and adding a derived column transformation for each expression.
+This article examines whether multiple expressions should be grouped in one SSIS Derived Column transformation or distributed across several components. It introduces expression evaluation and the use of derived columns to calculate or replace pipeline values.
+
+An experiment compares the two package designs, while the discussion considers expression dependencies, validation overhead and error redirection. Grouping independent calculations can simplify a pipeline, whereas separating transformations may be necessary when a later expression depends on a newly calculated column or requires distinct error handling.

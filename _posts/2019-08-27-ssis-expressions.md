@@ -11,4 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, I will first give an introduction about SSIS expressions, then I will describe briefly the Expression Task and how to Evaluate a variable as expression. Then I will do a comparison between these two features to illustrate the similarities and differences between them.
+This article compares the SSIS Expression Task with variables configured to evaluate an expression. It introduces the SSIS expression language and explains how expressions can calculate values from variables, functions and operators during package execution.
+
+The comparison distinguishes assigning a value at a specific point in the control flow from defining a variable whose value is evaluated through an expression. It helps developers choose an approach based on execution order, dependencies and whether the calculated value needs to persist.

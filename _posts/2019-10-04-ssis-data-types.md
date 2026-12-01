@@ -11,4 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, I will first give an overview of SSIS data types and data types conversion methods and then I will illustrate the difference between changing the columns data types from the Source Advanced editor and using Data Conversion Transformation.
+This article compares changing column data types in the SSIS source Advanced Editor with adding a Data Conversion transformation. It introduces pipeline data types and explains the distinction between the metadata exposed by a source and the types required downstream.
+
+Changing source output metadata can force conversion during extraction, while the dedicated transformation produces explicitly converted output columns. The discussion examines compatibility, conversion errors and the implications of performing conversions at different points in a data flow.

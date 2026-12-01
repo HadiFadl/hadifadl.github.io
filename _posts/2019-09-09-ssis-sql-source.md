@@ -11,4 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-In this article, I will give an overview of Execute SQL Task in SSIS and I will try to illustrate some of the differences between writing an expression to evaluate SqlStatementSource property or writing this expression within a variable and change the Execute SQL Task Source Type to variable.
+This article examines two ways to generate dynamic SQL statements for an SSIS Execute SQL Task: assigning an expression to its SqlStatementSource property and supplying the statement through an SSIS variable. It introduces the task's statement source options and the configuration of property expressions.
+
+The comparison focuses on how SQL text is constructed and maintained, how expressions depend on package variables and how a variable-based statement can be inspected or reused. Both approaches support dynamic queries without hardcoding every possible statement.

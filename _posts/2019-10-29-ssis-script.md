@@ -11,5 +11,6 @@ tags:
 subtitle: SQL Shack
 type: article
 ---
-SSIS Script component is a prominent strength of SQL Server Integration Services since it allows developers to implement any complex logic and utilize libraries from the powerful .NET framework or third-parties.
-In this article, we will give an overview of SSIS Script component, and illustrate the benefits of using it. In addition, we will answer some of the most common questions asked concerning writing scripts in SSIS, such as the difference between a derived column transformation and a Script component.
+This article introduces the SSIS Script Component and its use as a source, transformation or destination in a data flow. It explains how developers can implement custom processing with .NET code, configure input and output columns and access package variables.
+
+The discussion compares scripting with built-in components such as Derived Column transformations. It highlights situations where custom logic or external libraries justify scripting and cases where standard transformations offer a simpler, more maintainable solution.

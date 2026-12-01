@@ -125,7 +125,7 @@
   category: certification
   score: 89.5% (51/57)
   image: /assets/certificate/ArangoDB CP.png
-  badge: /assets/badges/ArangoDB-Certificate.png
+  badge: /assets/badges/arangodb-certified.png
   year: '2021'
   sort_date: '2021'
 - title: Neo4j Certification

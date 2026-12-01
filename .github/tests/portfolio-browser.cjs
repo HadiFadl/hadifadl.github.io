@@ -16,7 +16,15 @@ const assert = require('node:assert/strict');
  await go('/news/');assert.equal(await count('[data-entry][data-type="announcement"][data-title^="Invited to serve as a "]'),15);
  const invite=page.locator('[data-entry][data-title*="WCAISR 2027"]').filter({hasText:'Invited to serve'});assert.equal(await invite.count(),1);assert.ok((await invite.innerText()).includes('Invited: November 2026'));
  await go('/news/2026-11/invited-wcaisr-2027/');assert.ok((await page.locator('.post-heading .eyebrow').textContent()).includes('Invited: November 2026'));
- await go('/aboutme/');assert.equal(await count('.about-highlights .about-highlight'),5);assert.equal(await count('.about-bio a[href="https://medium.com/munchy-bytes"]'),1);
+ await go('/aboutme/');assert.equal(await count('.about-highlights .about-highlight'),5);
+ assert.equal(await count('.career-grid .career-column'),3);
+ assert.equal(await count('.career-writing .career-entry'),3);
+ assert.deepEqual(await page.locator('.career-writing .career-org').allTextContents(),['MSSQLTips.com','Tech Blog','SQLShack']);
+ assert.equal(await count('.career-writing .career-entry[open]'),0);
+ assert.equal(await count('.career-writing img[src="/assets/img/organizations/tech-blog.webp"]'),1);
+ for(const entry of await page.locator('.career-writing .career-entry').all()){const logo=entry.locator('.career-logo img');await logo.scrollIntoViewIfNeeded();await logo.evaluate(img=>img.decode());await entry.locator('summary').click();assert.ok(await entry.locator('.career-detail-links a:visible').count()>0);await entry.locator('summary').click();}
+ assert.ok(await page.locator('.career-writing').evaluate(e=>getComputedStyle(e).gridColumnStart==='1'&&getComputedStyle(e).gridColumnEnd==='-1'));
+assert.equal(await count('.about-bio a[href="https://medium.com/munchy-bytes"]'),1);
  assert.equal(await count('#recommendations .endorsement-card'),4);
  assert.equal(await count('#recommendations .endorsement-person'),4);
  assert.equal(await count('#recommendations .endorsement-portrait-frame'),4);

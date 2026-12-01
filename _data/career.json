@@ -35,6 +35,18 @@
     "usj": {
       "initials": "USJ",
       "logo": "/assets/img/organizations/usj.webp"
+    },
+    "techblog": {
+      "initials": "TB",
+      "logo": "/assets/img/organizations/tech-blog.webp"
+    },
+    "mssqltips": {
+      "initials": "MSSQL",
+      "logo": "/assets/img/posts/mssqltips400x400.png"
+    },
+    "sqlshack": {
+      "initials": "SQL",
+      "logo": "/assets/img/aboutme/sqlshack.png"
     }
   },
   "groups": [
@@ -204,6 +216,83 @@
           "details": [
             {
               "text": "Rank: 1/17."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Technical Writing & Editorial Experience",
+      "id": "writing",
+      "entries": [
+        {
+          "organization": "MSSQLTips.com",
+          "logos": [
+            "mssqltips"
+          ],
+          "role": "Technical Author · Script Contributor",
+          "period": "Mar 2022 – Present",
+          "current": true,
+          "details": [
+            {
+              "text": "Writing and updating articles on SQL Server, SSIS and related data technologies; contributing to the SQL Server DBA scripts library."
+            },
+            {
+              "title": "Recognition",
+              "text": "MSSQLTips.com Rookie of the Year 2022 for the SSIS Bad Habits series."
+            }
+          ],
+          "links": [
+            {
+              "label": "Author profile",
+              "url": "https://www.mssqltips.com/sqlserverauthor/412/hadi-fadlallah/"
+            },
+            {
+              "label": "Published series",
+              "url": "/series/"
+            }
+          ]
+        },
+        {
+          "organization": "Tech Blog",
+          "logos": [
+            "techblog"
+          ],
+          "role": "Co-founder · Main Editor & Writer",
+          "period": "Jan 2020 – Present",
+          "current": true,
+          "details": [
+            {
+              "text": "Managing editorial review and submissions, and writing and reviewing articles on information technology, data engineering and big data."
+            }
+          ],
+          "links": [
+            {
+              "label": "Visit Tech Blog",
+              "url": "https://medium.com/munchy-bytes"
+            }
+          ]
+        },
+        {
+          "organization": "SQLShack",
+          "logos": [
+            "sqlshack"
+          ],
+          "role": "Technical Author",
+          "period": "Aug 2019 – Dec 2024",
+          "details": [
+            {
+              "text": "Contributed more than 70 technical articles on SQL Server, data integration, business intelligence and related technologies, including series on SSIS, BIML and SQL."
+            }
+          ],
+          "links": [
+            {
+              "label": "Author profile",
+              "url": "https://www.sqlshack.com/author/hadi/"
+            },
+            {
+              "label": "Published series",
+              "url": "/series/"
             }
           ]
         }

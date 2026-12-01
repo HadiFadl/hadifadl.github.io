@@ -36,3 +36,22 @@ html[data-theme=dark] .career-academic{--career-color:#8cddd0}
 .career-recommendations .button{gap:8px;flex-shrink:0}
 @media(max-width:760px){.career-grid{grid-template-columns:minmax(0,1fr);gap:16px}.career-column{padding:14px}.career-recommendations{flex-direction:column;align-items:flex-start;padding:18px}.career-recommendations .button{flex-shrink:1}}
 @media(max-width:380px){.career-entry summary{padding:9px;gap:7px}.career-logo{width:36px;height:36px}.career-logos:has(.career-logo:nth-child(2)){flex-direction:column}}
+
+/* About: selected professional endorsements */
+.endorsements-section{max-width:1120px;margin:0 auto 24px}
+.endorsement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.endorsement-card{min-width:0;display:flex;flex-direction:column;gap:13px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.endorsement-card h3{font-size:1.06rem;line-height:1.35}
+.endorsement-role{color:var(--muted);font-size:.83rem;line-height:1.4;margin-top:3px}
+.endorsement-tag{display:inline-block;margin-top:8px}
+.endorsement-quote{display:flex;gap:12px;margin:0;padding:13px 0 0;border-top:1px solid var(--line);color:var(--ink);font-size:.94rem;line-height:1.65;font-style:italic;overflow-wrap:anywhere}
+.endorsement-quote svg{flex:0 0 22px;color:var(--accent);opacity:.8}
+.endorsement-quote p+p{margin-top:7px}
+.endorsement-highlight{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:.83rem;font-weight:650}
+.endorsement-highlight svg{color:#b77814;flex-shrink:0}
+html[data-theme=dark] .endorsement-highlight svg{color:#f6cf81}
+.endorsement-source{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}
+.endorsement-source a{display:inline-block;font-weight:650;margin-top:3px}
+.endorsement-actions{display:flex;justify-content:center;margin-top:18px}
+.endorsement-actions .button{gap:8px;text-align:center}
+@media(max-width:760px){.endorsement-grid{grid-template-columns:minmax(0,1fr);gap:12px}.endorsement-card{padding:16px}}

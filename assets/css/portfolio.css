@@ -108,3 +108,17 @@ html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-b
 .tag-directory-item .tag-icon,.tag-result-heading .tag-icon{width:16px;height:16px;flex-basis:16px}
 .tag-result-heading h3{display:flex;align-items:center;gap:6px}
 .tag-alias-anchor{display:block;height:0;scroll-margin-top:90px}
+
+/* Compact, expandable shared filter toolbar. */
+.filter-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px;min-height:38px}
+.filter-toolbar .result-count{margin:0;min-width:0;overflow-wrap:anywhere}
+.filter-toolbar-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.filter-toolbar .button{min-height:34px;padding:6px 10px;font-size:.8rem;gap:6px}
+.filter-toggle[aria-expanded=true],.filter-toggle.is-active{border-color:var(--accent);background:var(--accent2);color:var(--accent)}
+.filter-chevron{transition:transform .15s ease}.filter-toggle[aria-expanded=true] .filter-chevron{transform:rotate(180deg)}
+.filter-quick-clear{background:transparent;border-color:transparent}
+.filter-active-list{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}
+.filter-active-list span{padding:2px 8px;border-radius:5px;background:var(--surface2);font-size:.75rem;color:var(--muted);overflow-wrap:anywhere;max-width:100%}
+.filters .filter-done{flex-shrink:0}
+@media(max-width:600px){.filter-toolbar{gap:6px}.filter-toolbar .button{padding:6px 8px}.filters label{min-width:0;flex-basis:calc(50% - 12px)}.filters .search-field{min-width:0;flex-basis:100%}.filters .button{flex:1}}
+@media(prefers-reduced-motion:reduce){.filter-chevron{transition:none}}

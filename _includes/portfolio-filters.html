@@ -1,1 +1,14 @@
-<div class="filters" id="{{ include.id | default: 'search' }}"><label class="search-field">Search<input type="search" data-search placeholder="Search titles, sources, topics…" autocomplete="off"></label><label>Year<select data-filter="year"><option value="">All years</option></select></label>{% if include.filter %}<label>{{ include.label }}<select data-filter="{{ include.filter }}"><option value="">All</option></select></label>{% endif %}{% if include.second %}<label>{{ include.second_label }}<select data-filter="{{ include.second }}"><option value="">All</option></select></label>{% endif %}<button type="button" class="button clear" data-clear>Clear</button></div><p class="result-count" data-count aria-live="polite"></p>
+{% assign filter_panel_id = include.id | default: 'search' %}
+<div class="filter-toolbar">
+  <p class="result-count" data-count aria-live="polite"></p>
+  <div class="filter-toolbar-actions">
+    <button type="button" class="button filter-quick-clear" data-filter-quick-clear hidden>Clear</button>
+    <button type="button" class="button filter-toggle" data-filter-toggle aria-expanded="true" aria-controls="{{ filter_panel_id | escape }}" hidden>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h5m4 0h7M4 12h10m4 0h2M4 18h2m4 0h10"/><circle cx="11" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg>
+      <span data-filter-label>Filters</span>
+      <svg class="filter-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+  </div>
+</div>
+<div class="filters" id="{{ filter_panel_id | escape }}" data-filter-panel><label class="search-field">Search<input type="search" data-search placeholder="Search titles, sources, topics…" autocomplete="off"></label><label>Year<select data-filter="year"><option value="">All years</option></select></label>{% if include.filter %}<label>{{ include.label }}<select data-filter="{{ include.filter }}"><option value="">All</option></select></label>{% endif %}{% if include.second %}<label>{{ include.second_label }}<select data-filter="{{ include.second }}"><option value="">All</option></select></label>{% endif %}<button type="button" class="button clear" data-clear>Clear</button><button type="button" class="button primary filter-done" data-filter-done hidden>Done</button></div>
+<div class="filter-active-list" data-filter-active hidden aria-label="Active filters"></div>

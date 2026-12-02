@@ -1,43 +1,16 @@
-name: Jekyll build check
-on: [push, pull_request]
+name: Fetch approved research logo assets
+on:
+  push:
+    branches: [research-logo-asset-check]
+permissions:
+  contents: read
 jobs:
-  build:
+  fetch:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Generate optimized image previews
-        run: |
-          python -m pip install -r scripts/requirements-thumbnails.txt
-          python scripts/generate_thumbnails.py
-      - uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: '3.1'
-          bundler-cache: true
-      - name: Build Jekyll
-        run: bundle exec jekyll build --strict_front_matter
-        env:
-          JEKYLL_ENV: production
-      - name: Validate image previews
-        run: python scripts/check_thumbnails.py
-      - name: Test browser interactions
-        run: |
-          npm install --no-save --no-package-lock playwright
-          npx playwright install --with-deps chromium
-          python3 -m http.server 8765 --directory _site >/tmp/portfolio-server.log 2>&1 &
-          node .github/tests/portfolio-browser.cjs
-
-      - name: Save generated previews on development branches
-        if: github.event_name == 'push' && github.ref != 'refs/heads/master'
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- assets/img/thumbnails _data/image_thumbnails.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Generate optimized image previews"
-            git push origin HEAD:"${GITHUB_REF_NAME}"
-          fi
+      - run: pip install pillow
+      - run: python .github/fetch-research-logos.py

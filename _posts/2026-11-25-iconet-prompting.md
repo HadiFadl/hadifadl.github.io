@@ -5,7 +5,8 @@ date: '2026-10-15'
 permalink: /2026-11-25-iconet-prompting/
 published: true
 type: publication
-image: /assets/img/avatar-research.jpg
+image: /assets/img/research-logos/iconet.webp
+logo_image: true
 external_url: https://doi.org/10.1109/ICONET71383.2026.11794683
 subtitle: IEEE ICONET 2026
 authors: Hadi Fadlallah; Fatima Mubarak

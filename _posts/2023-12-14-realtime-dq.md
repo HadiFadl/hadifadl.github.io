@@ -4,7 +4,8 @@ title: 'Addressing the Velocity Challenge of Big Data in Radiation Pollution Mon
   Implementation and Demonstration'
 published: true
 date: '2023-12-14'
-image: /assets/img/avatar-research.jpg
+image: /assets/img/conferences/imcet-2023.webp
+logo_image: true
 external_url: https://doi.org/10.1109/IMCET59736.2023.10368261
 tags:
 - real-time processinng

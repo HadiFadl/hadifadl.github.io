@@ -6,7 +6,8 @@ date: '2026-07-01'
 permalink: /2026-09-05-closed-loop-dq-governance/
 published: true
 type: publication
-image: /assets/img/avatar-research.jpg
+image: /assets/img/research-logos/ssrn.webp
+logo_image: true
 show_in_news: false
 tags:
 - research

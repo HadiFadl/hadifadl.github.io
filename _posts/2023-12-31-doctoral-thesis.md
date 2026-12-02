@@ -6,7 +6,8 @@ date: '2023-11-01'
 permalink: /2023-12-31-doctoral-thesis/
 published: true
 type: publication
-image: /assets/img/avatar-research.jpg
+image: /assets/img/organizations/usj.webp
+logo_image: true
 external_url: https://hal.science/tel-05622329
 subtitle: Saint Joseph University of Beirut
 authors: Hadi Fadlallah

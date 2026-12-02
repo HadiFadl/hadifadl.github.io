@@ -4,7 +4,8 @@ title: Springer Nature
 date: '2026-11-30'
 published: true
 type: academic_service
-image: /assets/img/avatar-reviewing.jpg
+image: /assets/img/research-logos/springer-nature.webp
+logo_image: true
 show_in_news: false
 tags:
 - academic service

@@ -5,7 +5,8 @@ date: '2026-05-27'
 permalink: /2026-11-29-menacomm-agentic-dq/
 published: true
 type: publication
-image: /assets/img/avatar-research.jpg
+image: /assets/img/conferences/menacomm-2026.webp
+logo_image: true
 external_url: https://doi.org/10.1109/MENACOMM69507.2026.11532938
 subtitle: IEEE MENACOMM 2026
 authors: Fatima Mubarak; Hadi Fadlallah

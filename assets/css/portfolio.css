@@ -122,3 +122,7 @@ html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-b
 .filters .filter-done{flex-shrink:0}
 @media(max-width:600px){.filter-toolbar{gap:6px}.filter-toolbar .button{padding:6px 8px}.filters label{min-width:0;flex-basis:calc(50% - 12px)}.filters .search-field{min-width:0;flex-basis:100%}.filters .button{flex:1}}
 @media(prefers-reduced-motion:reduce){.filter-chevron{transition:none}}
+
+/* Venue, publisher and repository logos retain their proportions in every view. */
+.entry-photo img.research-logo,.post-heading img.research-logo{object-fit:contain;background:#fff;padding:5px;box-sizing:border-box;border:1px solid var(--line)}
+.compact .entry-photo img.research-logo{padding:3px}

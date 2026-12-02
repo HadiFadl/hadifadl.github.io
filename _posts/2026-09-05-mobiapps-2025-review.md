@@ -4,7 +4,8 @@ title: 11th International Workshop on Mobile Applications (MobiApps 2025)
 date: '2026-09-05'
 published: true
 type: academic_service
-image: /assets/img/avatar-reviewing.jpg
+image: /assets/img/research-logos/ficloud.webp
+logo_image: true
 show_in_news: false
 tags:
 - academic service

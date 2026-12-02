@@ -4,7 +4,8 @@ title: 'Context-aware big data quality assessment: a scoping review'
 published: true
 date: '2023-08-01'
 permalink: /2023-06-13-contextaware/
-image: /assets/img/avatar-research.jpg
+image: /assets/img/research-logos/acm.webp
+logo_image: true
 external_url: https://doi.org/10.1145/3603707
 tags:
 - big data

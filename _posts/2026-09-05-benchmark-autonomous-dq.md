@@ -6,7 +6,8 @@ date: '2026-08-24'
 permalink: /2026-09-05-benchmark-autonomous-dq/
 published: true
 type: publication
-image: /assets/img/avatar-research.jpg
+image: /assets/img/research-logos/ssrn.webp
+logo_image: true
 show_in_news: false
 tags:
 - research

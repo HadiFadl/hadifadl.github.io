@@ -32,7 +32,9 @@ for page in ("index.html", "articles/index.html", "research/index.html", "certif
     parser.feed((site / page).read_text(encoding="utf-8"))
     previews = [i for i in parser.images if i.get("data-original-image")]
     assert previews, page
-    assert any("/thumbnails/" in i.get("src", "") for i in previews), page
+    # Research entries may use already optimized local venue logos directly.
+    if page != "research/index.html":
+        assert any("/thumbnails/" in i.get("src", "") for i in previews), page
     for image in previews:
         original = unquote(image["data-original-image"])
         actual = unquote(image["src"])
@@ -42,7 +44,15 @@ for page in ("index.html", "articles/index.html", "research/index.html", "certif
         else:
             assert actual == original, (page, original, actual)
     unique = {unquote(i["src"]): unquote(i["data-original-image"]) for i in previews if i["src"].startswith("/assets/img/thumbnails/")}
-    assert unique, (page, "No optimized local images")
+    if page != "research/index.html":
+        assert unique, (page, "No optimized local images")
+    else:
+        for image in previews:
+            if "research-logo" in image.get("class", "").split():
+                source = root / unquote(image["data-original-image"]).lstrip("/")
+                assert source.is_file(), source
+                with Image.open(source) as logo:
+                    assert logo.format == "WEBP", source
     before = sum((root / p.lstrip("/")).stat().st_size for p in set(unique.values()))
     after = sum((root / p.lstrip("/")).stat().st_size for p in unique)
     print(page, "unique optimized image bytes:", before, "->", after)

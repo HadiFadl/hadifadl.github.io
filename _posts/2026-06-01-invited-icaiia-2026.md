@@ -5,7 +5,8 @@ date: '2026-06-01'
 permalink: /news/2026-06/invited-icaiia-2026/
 type: announcement
 subtitle: Academic service invitation
-image: /assets/img/avatar-reviewing.jpg
+image: /assets/img/research-logos/icaiia.webp
+logo_image: true
 show_in_news: true
 academic_year: '2026'
 academic_date: "June 2026"

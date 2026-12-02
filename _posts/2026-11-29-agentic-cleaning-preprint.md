@@ -6,7 +6,8 @@ date: '2026-08-01'
 permalink: /2026-11-29-agentic-cleaning-preprint/
 published: true
 type: publication
-image: /assets/img/avatar-research.jpg
+image: /assets/img/research-logos/arxiv.webp
+logo_image: true
 external_url: https://arxiv.org/abs/2608.14765
 subtitle: arXiv (2026)
 authors: Hadi Fadlallah

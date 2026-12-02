@@ -5,7 +5,8 @@ date: '2026-09-01'
 permalink: /news/2026-09/invited-bigdata-2026-high-school/
 type: announcement
 subtitle: Academic service invitation
-image: /assets/img/avatar-tpc.jpg
+image: /assets/img/research-logos/bigdata.webp
+logo_image: true
 show_in_news: true
 academic_year: '2026'
 academic_date: "September 2026"

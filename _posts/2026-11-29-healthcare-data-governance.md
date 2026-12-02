@@ -6,7 +6,8 @@ date: '2026-01-01'
 permalink: /2026-11-29-healthcare-data-governance/
 published: true
 type: publication
-image: /assets/img/avatar-research.jpg
+image: /assets/img/research-logos/hcist.webp
+logo_image: true
 external_url: https://doi.org/10.1016/j.procs.2026.03.101
 subtitle: Procedia Computer Science, volume 278 (HCist 2025 proceedings)
 authors: Rima Kilany Chamoun; Aya Ayoubi; Rita Azzi; Hadi Fadlallah

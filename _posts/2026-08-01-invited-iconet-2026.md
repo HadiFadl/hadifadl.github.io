@@ -5,7 +5,8 @@ date: '2026-08-01'
 permalink: /news/2026-08/invited-iconet-2026/
 type: announcement
 subtitle: Academic service invitation
-image: /assets/img/avatar-reviewing.jpg
+image: /assets/img/research-logos/iconet.webp
+logo_image: true
 show_in_news: true
 academic_year: '2026'
 academic_date: "August 2026"

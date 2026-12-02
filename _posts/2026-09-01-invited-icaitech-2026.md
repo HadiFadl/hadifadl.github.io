@@ -5,7 +5,8 @@ date: '2026-09-01'
 permalink: /news/2026-09/invited-icaitech-2026/
 type: announcement
 subtitle: Academic service invitation
-image: /assets/img/avatar-reviewing.jpg
+image: /assets/img/research-logos/icaitech.webp
+logo_image: true
 show_in_news: true
 academic_year: '2026'
 academic_date: "September 2026"

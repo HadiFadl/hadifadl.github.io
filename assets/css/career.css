@@ -122,3 +122,7 @@ html[data-theme=dark] .about-profile .about-profile-icon.about-icon-linkedin{col
 .endorsement-mvp-badge svg{display:block;flex:0 0 12px;width:12px;height:12px}
 a.endorsement-mvp-badge:hover{border-color:var(--accent);text-decoration:none}
 a.endorsement-mvp-badge:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Academic recommendation: reuse endorsement card styling without loading the letter until opened. */
+.academic-recommendation-card{max-width:760px;margin:0 auto;grid-template-rows:auto auto auto}
+.academic-recommendation-note{font-size:.75rem;line-height:1.5;color:var(--muted)}

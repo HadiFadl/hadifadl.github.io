@@ -130,4 +130,5 @@ html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-b
 /* Keep fact card icons within the existing numeric row. */
 .portfolio-stats .stat-value{display:flex;align-items:center;justify-content:center;gap:7px;max-width:100%;color:var(--accent)}
 .portfolio-stats .stat-icon{display:block;width:20px;height:20px;flex:0 0 20px}
-.portfolio-stats .stat-brand-icon{object-fit:contain}
+.portfolio-stats .stat-flair{padding:8px;min-width:0}
+.portfolio-stats .stat-flair img{display:block;width:208px;max-width:100%;height:auto;object-fit:contain}

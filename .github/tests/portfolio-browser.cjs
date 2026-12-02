@@ -35,6 +35,7 @@ const assert = require('node:assert/strict');
 assert.equal(await count('.about-bio a[href="https://medium.com/munchy-bytes"]'),1);
  assert.equal(await count('#academic-recommendations .academic-recommendation-card'),1);
  assert.equal((await page.locator('#academic-recommendations h3').textContent()).trim(),'Dr. Rafiqul Haque');
+ assert.deepEqual(await page.locator('#academic-recommendations .endorsement-tag').allTextContents(),["Master's Thesis Co-supervisor","Research Mentor"]);
  assert.equal(await count('#academic-recommendations img'),0);
  const rafiqulLetter=page.locator('#academic-recommendations a[data-certificate][href="/assets/img/endorsements/rafiqul-haque-recommendation.webp"]');assert.equal(await rafiqulLetter.count(),1);await rafiqulLetter.click();await page.locator('dialog[open] img').waitFor();await page.locator('dialog[open] img').evaluate(async i=>{await i.decode();if(i.naturalWidth!==1536||i.naturalHeight!==1024)throw Error('Unexpected recommendation image dimensions');});await page.locator('dialog[open] button').click();assert.equal(await count('dialog[open]'),0);
  assert.equal(await count('#recommendations .endorsement-card'),4);

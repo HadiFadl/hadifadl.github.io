@@ -5,10 +5,21 @@ title: Tag Index
 description: Explore research, technical articles, Stack Overflow Q&A, academic service and other activities by topic.
 ---
 
-{%- capture site_tags -%}
-  {%- for tag in site.tags -%}{{- tag | first -}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}
+{%- capture canonical_tags_text -%}
+  {%- for raw in site.tags -%}
+    {%- assign raw_name = raw | first -%}
+    {%- include canonical-tag.html tag=raw_name -%}|
+  {%- endfor -%}
 {%- endcapture -%}
-{%- assign tags_list = site_tags | split: ',' | sort_natural -%}
+{%- assign tags_list = canonical_tags_text | split: '|' | uniq | sort_natural -%}
+{%- capture tag_aliases_json -%}
+{
+  {%- for raw in site.tags -%}
+    {%- assign raw_name = raw | first -%}
+    {{ raw_name | jsonify }}:{%- capture canonical_tag -%}{%- include canonical-tag.html tag=raw_name -%}{%- endcapture -%}{{ canonical_tag | jsonify }}{% unless forloop.last %},{% endunless %}
+  {%- endfor -%}
+}
+{%- endcapture -%}
 <div class="page-head">
   <span class="eyebrow">Explore by topic</span>
   <h1>Tag index</h1>
@@ -24,7 +35,16 @@ description: Explore research, technical articles, Stack Overflow Q&A, academic 
     </div>
     <nav class="tag-directory-list" aria-label="All tags">
       {% for tag in tags_list %}
-      <a class="tag-directory-item" data-tag-link data-tag-name="{{ tag | escape }}" href="#{{ tag | uri_escape }}"><span>{{ tag | escape }}</span><span class="tag-entry-count">{{ site.tags[tag].size }}</span></a>
+      {%- assign tag_posts = '' | split: ',' -%}
+{%- for raw in site.tags -%}
+  {%- assign raw_name = raw | first -%}
+  {%- capture raw_canonical -%}{%- include canonical-tag.html tag=raw_name -%}{%- endcapture -%}
+  {%- if raw_canonical == tag -%}
+    {%- assign tag_posts = tag_posts | concat: raw[1] -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign tag_posts = tag_posts | uniq | sort: 'date' | reverse -%}
+      <a class="tag-directory-item" data-tag-link data-tag-name="{{ tag | escape }}" href="#{{ tag | uri_escape }}">{% include tag-icon.html tag=tag %}<span>{{ tag | escape }}</span><span class="tag-entry-count">{{ tag_posts.size }}</span></a>
       {% endfor %}
     </nav>
     <p class="empty" data-tag-empty hidden>No matching tags. Try a different keyword.</p>
@@ -33,10 +53,20 @@ description: Explore research, technical articles, Stack Overflow Q&A, academic 
     <div class="section-head"><h2 id="tag-results-heading">Tagged entries</h2><a href="#tag-directory" data-tag-all>All tags ↑</a></div>
     <p class="course-intro" data-tag-summary aria-live="polite">Select a tag to jump to its associated entries.</p>
     {% for tag in tags_list %}
+      {%- assign tag_posts = '' | split: ',' -%}
+{%- for raw in site.tags -%}
+  {%- assign raw_name = raw | first -%}
+  {%- capture raw_canonical -%}{%- include canonical-tag.html tag=raw_name -%}{%- endcapture -%}
+  {%- if raw_canonical == tag -%}
+    {%- assign tag_posts = tag_posts | concat: raw[1] -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign tag_posts = tag_posts | uniq | sort: 'date' | reverse -%}
     <section class="tag-result-group" id="{{ tag | escape }}" data-tag-group data-tag-name="{{ tag | escape }}">
-      <div class="tag-result-heading"><h3>{{ tag | escape }}</h3><span class="tag-index-total">{{ site.tags[tag].size }} {% if site.tags[tag].size == 1 %}entry{% else %}entries{% endif %}</span></div>
+      {% for raw in site.tags %}{% assign raw_name = raw | first %}{% capture raw_canonical %}{% include canonical-tag.html tag=raw_name %}{% endcapture %}{% if raw_canonical == tag and raw_name != tag %}<span id="{{ raw_name | escape }}" class="tag-alias-anchor" aria-hidden="true"></span>{% endif %}{% endfor %}
+      <div class="tag-result-heading"><h3>{% include tag-icon.html tag=tag %}{{ tag | escape }}</h3><span class="tag-index-total">{{ tag_posts.size }} {% if tag_posts.size == 1 %}entry{% else %}entries{% endif %}</span></div>
       <div class="stack">
-        {% for post in site.tags[tag] %}
+        {% for post in tag_posts %}
           {% include portfolio-card.html post=post style='compact' %}
         {% endfor %}
       </div>
@@ -45,4 +75,5 @@ description: Explore research, technical articles, Stack Overflow Q&A, academic 
     <button type="button" class="button more" data-tag-more hidden>Load more tag groups</button>
   </section>
 </div>
+<script type="application/json" data-tag-aliases>{{ tag_aliases_json | replace: '<', '\u003c' }}</script>
 <script src="{{ '/assets/js/tag-index.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

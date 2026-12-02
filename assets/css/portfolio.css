@@ -101,3 +101,10 @@ html[data-theme=dark] .kind.kind-contributor{background:#3e3055;color:#e0c7ff}
 .writing-authorship p strong{color:var(--authorship-accent);font-weight:700}
 html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-border:#785a2c;--authorship-text:#f2d9ad;--authorship-accent:#ffd18a}
 @media(max-width:760px){.writing-authorship{padding:10px 12px;gap:8px;margin-bottom:16px}}
+
+/* Compact technology/publisher icons; all assets are local. */
+.tags a{display:inline-flex;align-items:center;gap:5px}
+.tag-icon{display:inline-block;width:14px;height:14px;object-fit:contain;flex:0 0 14px;vertical-align:middle;border-radius:0}
+.tag-directory-item .tag-icon,.tag-result-heading .tag-icon{width:16px;height:16px;flex-basis:16px}
+.tag-result-heading h3{display:flex;align-items:center;gap:6px}
+.tag-alias-anchor{display:block;height:0;scroll-margin-top:90px}

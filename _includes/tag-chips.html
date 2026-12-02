@@ -1,0 +1,11 @@
+{%- assign tag_seen = '|' -%}{%- assign tag_shown = 0 -%}
+{%- for raw_tag in include.tags -%}
+  {%- capture canonical_tag -%}{%- include canonical-tag.html tag=raw_tag -%}{%- endcapture -%}
+  {%- assign tag_token = canonical_tag | prepend: '|' | append: '|' -%}
+  {%- unless tag_seen contains tag_token -%}
+    {%- if include.limit and tag_shown >= include.limit -%}{%- break -%}{%- endif -%}
+    <a href="{{ '/tags/' | relative_url }}#{{ canonical_tag | uri_escape }}">{% include tag-icon.html tag=canonical_tag %}{{ canonical_tag | escape }}</a>
+    {%- assign tag_seen = tag_seen | append: canonical_tag | append: '|' -%}
+    {%- assign tag_shown = tag_shown | plus: 1 -%}
+  {%- endunless -%}
+{%- endfor -%}

@@ -1,0 +1,1 @@
+{%- assign tag_key = include.tag | strip | downcase -%}{%- assign tag_canonical = site.data.tag_icons.aliases[tag_key] | default: tag_key -%}{{- tag_canonical -}}

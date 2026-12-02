@@ -1,0 +1,1 @@
+{%- assign tag_icon_path = site.data.tag_icons.icons[include.tag] -%}{%- if tag_icon_path -%}<img class="tag-icon" src="{{ tag_icon_path | relative_url | escape }}" alt="" width="14" height="14" decoding="async" loading="lazy">{%- endif -%}

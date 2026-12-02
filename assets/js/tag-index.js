@@ -8,14 +8,18 @@ var search=root.querySelector('#tag-search'),clear=root.querySelector('[data-tag
 var count=root.querySelector('[data-tag-count]'),empty=root.querySelector('[data-tag-empty]');
 var summary=root.querySelector('[data-tag-summary]'),more=root.querySelector('[data-tag-more]');
 var controls=root.querySelector('[data-tag-controls]'),limit=6,selected='';
+var aliases={};
+try{aliases=JSON.parse(root.parentNode.querySelector('[data-tag-aliases]').textContent)}catch(e){}
+var aliasKeys=new Map(Object.entries(aliases).map(function(pair){return [pair[0].trim().toLowerCase(),pair[1]]}));
 function normalized(value){return (value||'').trim().toLowerCase()}
 function currentTag(){
   var hash=location.hash.slice(1);
   try{hash=decodeURIComponent(hash)}catch(e){}
-  var match=groups.find(function(group){return group.dataset.tagName===hash});
+  var canonical=Object.prototype.hasOwnProperty.call(aliases,hash)?aliases[hash]:(aliasKeys.get(normalized(hash))||hash);
+  var match=groups.find(function(group){return normalized(group.dataset.tagName)===normalized(canonical)});
   return match?match.dataset.tagName:'';
 }
-function matches(name){return normalized(search.value).split(/\s+/).filter(Boolean).every(function(word){return normalized(name).indexOf(word)!==-1})}
+function matches(name){return normalized(search.value).split(/\s+/).filter(Boolean).every(function(word){return normalized(name).indexOf(word)!==-1||Array.from(aliasKeys).some(function(pair){return pair[1]===name&&pair[0].indexOf(word)!==-1})})}
 function render(){
   var matching=groups.filter(function(group){return matches(group.dataset.tagName)});
   links.forEach(function(link){

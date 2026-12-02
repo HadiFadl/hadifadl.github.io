@@ -92,3 +92,11 @@ html[data-theme=dark] .kind.kind-contributor{background:#3e3055;color:#e0c7ff}
 
 /* Identical achievements navigation on each of the three pages. */
 .achievements-nav a,.research-nav a{background:var(--surface);border:1px solid var(--line);color:var(--muted)}.achievements-nav a.section-local,.research-nav a.section-local{background:var(--accent2);border-color:var(--accent2);color:var(--accent)}.achievements-nav a:hover,.research-nav a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+
+/* Shared authorship disclosure on technical writing pages. */
+.writing-authorship{display:flex;align-items:flex-start;gap:10px;margin:0 0 18px;padding:11px 14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);font-size:.82rem;line-height:1.5;color:var(--muted)}
+.writing-authorship>svg{display:block;flex:0 0 18px;width:18px;height:18px;margin-top:2px;color:var(--accent)}
+.writing-authorship>div{min-width:0}
+.writing-authorship>div>strong{display:block;color:var(--accent);font-size:.75rem;margin-bottom:2px}
+.writing-authorship p strong{color:var(--ink);font-weight:650}
+@media(max-width:760px){.writing-authorship{padding:10px 12px;gap:8px;margin-bottom:16px}}

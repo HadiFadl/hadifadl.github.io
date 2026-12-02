@@ -5,6 +5,7 @@ title: Published Article Series
 description: Published technical article series across different blogs.
 ---
 <div class="page-head"><span class="eyebrow">Technical writing</span><h1>Published article series</h1><p>Explore collections of related technical articles published across different blogs. Select a series to view its description and articles.</p><a class="button" href="{{ '/articles/' | relative_url }}">← Back to articles</a></div>
+{% include writing-authorship.html %}
 <section id="published-series" aria-label="Published article series">
 <div class="course-providers series-providers">
 {% for series in site.data.published_series %}

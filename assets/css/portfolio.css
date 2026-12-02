@@ -94,9 +94,10 @@ html[data-theme=dark] .kind.kind-contributor{background:#3e3055;color:#e0c7ff}
 .achievements-nav a,.research-nav a{background:var(--surface);border:1px solid var(--line);color:var(--muted)}.achievements-nav a.section-local,.research-nav a.section-local{background:var(--accent2);border-color:var(--accent2);color:var(--accent)}.achievements-nav a:hover,.research-nav a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
 
 /* Shared authorship disclosure on technical writing pages. */
-.writing-authorship{display:flex;align-items:flex-start;gap:10px;margin:0 0 18px;padding:11px 14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);font-size:.82rem;line-height:1.5;color:var(--muted)}
-.writing-authorship>svg{display:block;flex:0 0 18px;width:18px;height:18px;margin-top:2px;color:var(--accent)}
+.writing-authorship{--authorship-bg:#fff5df;--authorship-border:#e7c57f;--authorship-text:#70460d;--authorship-accent:#92520b;display:flex;align-items:flex-start;gap:10px;margin:0 0 18px;padding:11px 14px;border:1px solid var(--authorship-border);border-radius:var(--radius);background:var(--authorship-bg);font-size:.82rem;line-height:1.5;color:var(--authorship-text)}
+.writing-authorship>svg{display:block;flex:0 0 18px;width:18px;height:18px;margin-top:2px;color:var(--authorship-accent)}
 .writing-authorship>div{min-width:0}
-.writing-authorship>div>strong{display:block;color:var(--accent);font-size:.75rem;margin-bottom:2px}
-.writing-authorship p strong{color:var(--ink);font-weight:650}
+.writing-authorship>div>strong{display:block;color:var(--authorship-accent);font-size:.75rem;margin-bottom:2px}
+.writing-authorship p strong{color:var(--authorship-accent);font-weight:700}
+html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-border:#785a2c;--authorship-text:#f2d9ad;--authorship-accent:#ffd18a}
 @media(max-width:760px){.writing-authorship{padding:10px 12px;gap:8px;margin-bottom:16px}}

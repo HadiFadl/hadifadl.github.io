@@ -126,3 +126,8 @@ html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-b
 /* Venue, publisher and repository logos retain their proportions in every view. */
 .entry-photo img.research-logo,.post-heading img.research-logo{object-fit:contain;background:#fff;padding:5px;box-sizing:border-box;border:1px solid var(--line)}
 .compact .entry-photo img.research-logo{padding:3px}
+
+/* Keep fact card icons within the existing numeric row. */
+.portfolio-stats .stat-value{display:flex;align-items:center;justify-content:center;gap:7px;max-width:100%;color:var(--accent)}
+.portfolio-stats .stat-icon{display:block;width:20px;height:20px;flex:0 0 20px}
+.portfolio-stats .stat-brand-icon{object-fit:contain}

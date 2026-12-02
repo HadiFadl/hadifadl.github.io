@@ -39,7 +39,13 @@ assert.equal(await count('.about-bio a[href="https://medium.com/munchy-bytes"]')
  assert.equal(await count('#recommendations .endorsement-portrait'),4);
  for(const portrait of await page.locator('#recommendations .endorsement-portrait').all()){await portrait.scrollIntoViewIfNeeded();await portrait.evaluate(img=>img.decode());assert.equal(await portrait.evaluate(img=>img.naturalWidth>0),true);}
  assert.equal(await count('#recommendations .endorsement-initials'),0);
- assert.equal(await count('#recommendations .endorsement-role'),4);
+ assert.equal(await count('#recommendations .endorsement-role'),3);
+ assert.equal(await count('#recommendations .endorsement-mvp-badge'),2);
+ assert.deepEqual(await page.locator('#recommendations .endorsement-mvp-badge span').allTextContents(),['Former MVP','MVP']);
+ assert.equal(await count('#recommendations .endorsement-mvp-badge[title="Former Microsoft Data Platform MVP"]'),1);
+ assert.equal(await count('#recommendations .endorsement-mvp-badge[title="Microsoft Data Platform MVP"]'),1);
+ const johnCard=page.locator('#recommendations .endorsement-card').filter({has:page.getByRole('heading',{name:'John Miner',exact:true})});assert.equal((await johnCard.locator('.endorsement-role').textContent()).trim(),'Senior Data Architect · MSSQLTips.com Author');
+ assert.equal(await count('#recommendations .endorsement-mvp-badge:not([href])'),0);
  const vesnaCard=page.locator('#recommendations .endorsement-card').filter({has:page.getByRole('heading',{name:'Vesna Strahinić',exact:true})});assert.equal((await vesnaCard.locator('.endorsement-role').textContent()).trim(),'Former Content Marketing Specialist at ApexSQL');assert.equal((await vesnaCard.locator('.endorsement-tag').textContent()).trim(),'Publisher Recognition');
  assert.equal(await count('#recommendations .endorsement-highlight'),4);
  assert.equal(await count('#recommendations .endorsement-link'),6);

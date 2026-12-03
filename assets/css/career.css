@@ -143,3 +143,15 @@ html[data-theme=dark] .profile-ieee{color:#8fc7ed}
 .endorsement-toggle[hidden]{display:none}
 .endorsement-toggle{gap:8px;cursor:pointer;font:inherit;font-size:.86rem}
 .endorsement-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+
+/* Academic recommendation profiles share the professional endorsement visual language. */
+.academic-recommendation-person{min-height:0}
+.academic-recommendation-person .endorsement-identity{flex:1;min-width:0}
+.academic-portrait-frame{display:grid;place-items:center;background:var(--accent2);color:var(--accent)}
+.academic-portrait-initials{font-size:.9rem;font-weight:750;letter-spacing:.02em}
+.academic-portrait-frame .endorsement-portrait[hidden]{display:none}
+.endorsement-profile-icon.profile-scholar{color:var(--subject-blue)}
+.endorsement-profile-icon.profile-researchgate{color:#087e6c}
+html[data-theme=dark] .endorsement-profile-icon.profile-researchgate{color:#7bd8c7}
+.researchgate-mark{font-family:Georgia,serif;font-size:17px;font-weight:700;line-height:1;letter-spacing:-.06em}
+.researchgate-mark sup{font-size:9px;vertical-align:super}

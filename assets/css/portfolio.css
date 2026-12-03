@@ -148,3 +148,8 @@ html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-b
 /* Conference participation role badge */
 .kind.kind-research-author{background:#e1f3e8;color:#16613c}
 html[data-theme=dark] .kind.kind-research-author{background:#213e32;color:#a5e2b9}
+
+/* Compact subject icons beside learning path titles. */
+.learning-paths button > strong{display:flex;align-items:center;gap:7px;min-width:0}
+.learning-paths .learning-path-icon{display:block;width:18px;height:18px;flex:0 0 18px;color:var(--accent)}
+.learning-paths .learning-path-label{min-width:0;color:inherit;font:inherit}

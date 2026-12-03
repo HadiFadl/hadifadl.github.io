@@ -3,7 +3,7 @@ layout: post
 title: MSSQLTips 2022 Rookie of the Year
 published: true
 date: '2023-02-10'
-image: /assets/img/avatar-rookie-of-the-year.webp
+image: /assets/img/avatar-rookie-of-the-year-v2.webp
 tags:
 - awards
 subtitle: MSSQLTips.com

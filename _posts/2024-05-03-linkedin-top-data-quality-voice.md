@@ -4,7 +4,7 @@ title: "LinkedIn Top Data Quality Voice"
 published: true
 date: '2024-05-03'
 permalink: /recognition/linkedin-top-data-quality-voice/
-image: /assets/img/avatar-guru.jpg
+image: /assets/img/avatar-linkedin-top-voice.webp
 subtitle: LinkedIn
 type: recognition
 show_in_news: true

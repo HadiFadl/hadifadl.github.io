@@ -4,12 +4,14 @@ permalink: /aboutme/
 title: About me
 description: Hadi Fadlallah — Assistant Professor and Data Professional.
 ---
+{% assign updated_portrait = site.static_files | where: 'path', '/assets/img/aboutme/profile-v2.webp' | first %}
+{% assign profile_image = updated_portrait.path | default: '/assets/img/aboutme/profile.jpg' %}
 {% assign scholar = site.data.profile_links | where: 'name', 'Google Scholar' | first %}
 {% assign linkedin = site.data.profile_links | where: 'name', 'LinkedIn' | first %}
 <section class="about-profile" aria-labelledby="about-name">
   <div class="about-portrait-column">
     <div class="about-photo">
-      <img decoding="async" src="{% include thumbnail-url.html image='/assets/img/aboutme/profile.jpg' size=800 %}" data-original-image="{{ '/assets/img/aboutme/profile.jpg' | relative_url | escape }}" alt="Portrait of Hadi Fadlallah" width="280">
+      <img decoding="async" src="{% include thumbnail-url.html image=profile_image size=800 %}" data-original-image="{{ profile_image | relative_url | escape }}" alt="Portrait of Hadi Fadlallah" width="280">
     </div>
     <nav class="about-profile-icons" aria-label="Academic and professional profiles">
       <a class="about-profile-icon about-icon-scholar" aria-label="Google Scholar" title="Google Scholar" href="{{ scholar.url | escape }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5z"/><path d="M6 11v6c3 3 9 3 12 0v-6M22 9v7"/></svg></a>

@@ -26,7 +26,7 @@ def generate():
             key = "/" + rel
             raw = source.read_bytes()
             digest = hashlib.sha256(raw).hexdigest()
-            sizes = (400, 800) if rel.startswith("assets/img/teaching/") or rel == "assets/img/aboutme/profile.jpg" else (400,)
+            sizes = (400, 800) if rel.startswith("assets/img/teaching/") or rel in ("assets/img/aboutme/profile.jpg", "assets/img/aboutme/profile-v2.webp") else (400,)
             cached = previous.get(key, {})
             variants = {}
             with Image.open(io.BytesIO(raw)) as image:

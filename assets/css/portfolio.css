@@ -186,3 +186,13 @@ html[data-theme=dark]{--subject-blue:#9dbfe9;--subject-green:#a5e2b9;--subject-a
 @media(max-width:300px){.stack-flair-custom{grid-template-columns:28px minmax(0,1fr) 15px;gap:3px;padding:5px}.stack-flair .stack-flair-avatar{width:28px;height:28px}.stack-flair-badges{gap:3px}}
 
 .wos-profile-icon{width:18px;height:18px;object-fit:contain;vertical-align:middle;margin-right:7px;border-radius:3px;flex-shrink:0}
+
+/* Homepage profile links: compact brand icons with accessible link names. */
+.hero-profile-icons{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-top:18px}
+.hero-profile-icon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:0 0 44px;box-sizing:border-box;border:1px solid var(--line);border-radius:9px;background:var(--surface);transition:border-color .15s ease,background .15s ease}
+.hero-profile-icon img{display:block;width:23px;height:23px;object-fit:contain}
+.hero-profile-icon:hover{border-color:var(--accent);background:var(--surface2);text-decoration:none}
+.hero-profile-icon:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+html[data-theme=dark] .hero-profile-icon.profile-icon-github img{filter:invert(1)}
+html[data-theme=dark] .hero-profile-icon.profile-icon-dblp img{filter:brightness(1.65)}
+@media(prefers-reduced-motion:reduce){.hero-profile-icon{transition:none}}

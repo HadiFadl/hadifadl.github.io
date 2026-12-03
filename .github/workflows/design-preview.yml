@@ -1,0 +1,29 @@
+name: Build design preview (no deployment)
+on:
+  push:
+    branches: [design-preview]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.ref == 'refs/heads/design-preview'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.2'
+          bundler-cache: true
+      - name: Check JavaScript
+        run: node --check assets/js/design-preview.js
+      - name: Build Jekyll website
+        run: bundle exec jekyll build --destination _site
+      - name: Validate generated search index
+        run: node -e "const data=JSON.parse(require('fs').readFileSync('_site/search-index.json','utf8')); if(!Array.isArray(data)||!data.length) process.exit(1); console.log(data.length+' records')"
+      - name: Upload static preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: website-design-preview
+          path: _site/
+          retention-days: 7

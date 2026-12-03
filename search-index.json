@@ -1,0 +1,16 @@
+---
+layout: null
+permalink: /search-index.json
+---
+[
+{% assign first_record = true %}
+{% for post in site.posts %}
+{% unless first_record %},{% endunless %}{% assign first_record = false %}
+{"title":{{ post.title | jsonify }},"url":{{ post.url | relative_url | jsonify }},"type":{{ post.type | default: 'news' | jsonify }},"source":{{ post.subtitle | default: post.venue | default: post.issuer | jsonify }},"tags":{{ post.tags | join: ' ' | jsonify }},"text":{{ post.excerpt | strip_html | strip_newlines | truncate: 500 | jsonify }}}
+{% endfor %}
+{% assign search_pages = 'Home|About me|Publications|Conference Participation|Academic Service|Teaching|Technical Articles|Published Series|Awards & Recognition|Certifications & Skill Assessments|Workshops & Online Courses|News' | split: '|' %}
+{% assign search_urls = '/|/aboutme/|/research/|/conference-participation/|/academic-service/|/teaching/|/articles/|/series/|/awards/|/certification/|/workshops/|/news/' | split: '|' %}
+{% for label in search_pages %}{% unless first_record %},{% endunless %}{% assign first_record = false %}{"title":{{ label | jsonify }},"url":{{ search_urls[forloop.index0] | relative_url | jsonify }},"type":"page","source":"","tags":"","text":""}{% endfor %}
+{% for project in site.data.teaching_projects %},{"title":{{ project.title | default: project.name | jsonify }},"url":{{ '/teaching/#educational-projects' | relative_url | jsonify }},"type":"teaching","source":"Educational projects","tags":"","text":{{ project.description | default: '' | strip_html | jsonify }}}{% endfor %}
+{% for project in site.data.mentored_projects %},{"title":{{ project.title | default: project.name | jsonify }},"url":{{ '/teaching/#mentored-projects' | relative_url | jsonify }},"type":"teaching","source":"Mentored projects","tags":"","text":{{ project.description | default: '' | strip_html | jsonify }}}{% endfor %}
+]

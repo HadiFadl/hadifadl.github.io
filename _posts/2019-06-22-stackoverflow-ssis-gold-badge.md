@@ -3,7 +3,7 @@ layout: post
 title: "Stack Overflow SSIS Gold Badge — 2nd recipient"
 published: true
 date: '2019-06-22'
-image: /assets/img/avatar-stackoverflow.jpg
+image: /assets/img/avatar-stackoverflow-gold.webp
 subtitle: Stack Overflow
 type: recognition
 show_in_news: true

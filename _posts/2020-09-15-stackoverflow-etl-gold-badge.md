@@ -3,7 +3,7 @@ layout: post
 title: "Stack Overflow ETL Gold Badge — 1st recipient"
 published: true
 date: '2020-09-15'
-image: /assets/img/avatar-stackoverflow.jpg
+image: /assets/img/avatar-stackoverflow-gold.webp
 subtitle: Stack Overflow
 type: recognition
 show_in_news: true

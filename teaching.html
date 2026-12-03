@@ -62,7 +62,7 @@ description: Teaching experience, interactive laboratories, educational games, h
           {% if post.credential_image %}
           <a class="button" href="{{ post.credential_image | relative_url }}" data-certificate data-certificate-title="{{ post.title | escape }}">View certificate ↗</a>
           {% elsif post.image %}
-          <a class="button" href="{{ post.image | relative_url }}">View poster ↗</a>
+          <a class="button" href="{{ post.image | relative_url }}" data-certificate data-preview-type="Poster" data-certificate-title="{{ post.title | escape }}">View poster ↗</a>
           {% endif %}
         </div>
       </div>

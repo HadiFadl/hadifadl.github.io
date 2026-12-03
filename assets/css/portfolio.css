@@ -207,3 +207,9 @@ html[data-theme=dark] .hero-profile-icon.profile-icon-dblp img{filter:brightness
 html[data-theme=dark] .hero-profile-icon.profile-icon-medium img{filter:invert(1)}
 .credly-profile-button{gap:8px;white-space:nowrap}
 .credly-profile-button img{width:30px;height:19px;object-fit:contain;flex-shrink:0}
+
+/* Academic profile buttons match the Credly and Web of Science controls. */
+.research-profile-links{gap:8px 10px;align-items:center}
+.research-profile-links .research-profile-button{gap:8px;font-size:.87rem;font-weight:650;white-space:nowrap}
+.research-profile-button img{width:18px;height:18px;object-fit:contain;flex-shrink:0}
+html[data-theme=dark] .research-profile-button.profile-icon-dblp img{filter:brightness(1.65)}

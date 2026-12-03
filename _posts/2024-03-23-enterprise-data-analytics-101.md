@@ -4,7 +4,7 @@ title: "Enterprise Data Analytics 101"
 published: true
 date: '2024-03-23'
 image: /assets/img/teaching/enterprise-data-analytics-101.jpg
-subtitle: "Binary Brains · USAL Library"
+subtitle: "Binary Brains · University of Sciences and Arts in Lebanon (USAL)"
 type: workshops
 teaching_event: true
 presentation_pdf: /assets/presentations/enterprise-data-analytics-101.pdf

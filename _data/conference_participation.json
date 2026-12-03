@@ -33,6 +33,16 @@
     "certificate": "/assets/certificate/conference-participation/bdcsintell-2019.webp"
   },
   {
+    "title": "Women in Data Science (WiDS) 2019",
+    "venue": "Third Annual Women in Data Science Conference at the American University of Beirut (AUB)",
+    "period": "March 1, 2019",
+    "location": "Beirut, Lebanon",
+    "sort_date": "2019-03-01",
+    "role": "Attendee",
+    "image": "/assets/img/conferences/wids-2019.webp",
+    "website": "https://www.aub.edu.lb/osb/wids/wids19/Pages/Agenda.aspx"
+  },
+  {
     "title": "BDCSIntell 2018",
     "venue": "1st International Conference on Big Data and Cybersecurity Intelligence",
     "period": "December 13–15, 2018",

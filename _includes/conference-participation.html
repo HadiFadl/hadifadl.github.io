@@ -1,11 +1,11 @@
 <section id="conference-participation" class="separated" aria-labelledby="conference-participation-title">
   <div class="section-head"><div><span class="eyebrow">Scientific conferences</span><h2 id="conference-participation-title">Conference Participation</h2></div></div>
-  <p class="service-profile-note">Participation in scientific conferences as a research author.</p>
+  <p class="service-profile-note">Participation in scientific conferences.</p>
   <div class="stack">
     {% assign conferences = site.data.conference_participation | sort: 'sort_date' | reverse %}
     {% assign conference_publications = site.posts | where: 'type', 'publication' %}
     {% for conference in conferences %}
-      {% assign related = conference_publications | where: 'subtitle', conference.publication_subtitle %}
+      {% if conference.publication_subtitle %}{% assign related = conference_publications | where: 'subtitle', conference.publication_subtitle %}{% else %}{% assign related = '' | split: ',' %}{% endif %}
       <article class="entry conference-entry">
         <span class="entry-photo" aria-hidden="true"><img decoding="async" loading="lazy" width="76" height="76" src="{% include thumbnail-url.html image=conference.image size=400 %}" data-original-image="{{ conference.image | relative_url | escape }}" alt="" style="object-fit:contain;background:#fff;padding:3px"></span>
         <div class="entry-body">

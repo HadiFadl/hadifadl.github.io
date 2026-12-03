@@ -37,5 +37,37 @@
   "https://papers.ssrn.com/abstract=7360141": {
     "text": "**Purpose** This review examines how the representation and management of context in recent AI-enabled systems can inform context-aware data-quality assessment, including its information-management and governance requirements.\n\n**Design/methodology/approach** A scoping review covered publications dated August 2023 to 17 July 2026. Searches of Scopus, IEEE Xplore and Google Scholar yielded 685 occurrences; 66 reports were retained after screening and full-text assessment. Forty-eight Core studies supported comparative analysis, and 18 Supporting reports informed qualitative synthesis.\n\n**Findings** Workflow and execution context appeared in 37 Core studies (77.1%), while model context and task and intended-use context each appeared in 36 (75.0%). The synthesis describes five coexisting stages, from predefined context through retrieved evidence, persistent memory and tool/workflow state to governed context lifecycles. A total of 347 evidence-linked design actions were consolidated into eight architectural and representational requirements concerning typed scope, lifecycle management, canonical and delivered views, provenance, uncertainty, temporal validity, governance and operational capabilities.\n\n**Originality** The review connects direct data-quality research with transferable evidence from retrieval-augmented and agentic systems. It treats context as a managed information asset and distinguishes requirements for future data-quality architectures from claims of demonstrated assessment effectiveness.",
     "note": "Abstract from the available manuscript version."
+  },
+  "https://hal.science/tel-05622329": {
+    "preview": "Ensuring big data quality is crucial for organizations operating today's data-driven world.",
+    "source": "https://www.researchgate.net/publication/410829638_An_Integrated_Context-aware_Framework_for_Data_Quality_in_the_Domain_of_Big_Data"
+  },
+  "https://papers.ssrn.com/abstract=7159578": {
+    "preview": "This paper proposes the Intelligent and Automated Data Quality Assessment Control Framework (IDQACF), a conceptual reference architecture for closed-loop intelligent data quality governance.",
+    "source": "https://www.researchgate.net/publication/411226190_A_Conceptual_Reference_Architecture_for_Closed-Loop_Intelligent_Data_Quality_Governance"
+  },
+  "https://papers.ssrn.com/abstract=7159518": {
+    "preview": "The analysis reveals an evolution from traditional rule-based and statistical validation toward machine-learning-assisted quality monitoring and automated ML pipeline validation",
+    "source": "https://www.researchgate.net/publication/411357519_From_Machine_Learning_to_Agentic_AI_A_Systematic_Survey_of_Intelligent_Data_Quality_Assessment"
+  },
+  "https://arxiv.org/abs/2606.13692": {
+    "preview": "In this paper, we propose a unified agentic-retrieval framework for autonomous context-aware data quality assessment.",
+    "source": "https://www.researchgate.net/publication/407061832_An_Agentic_Retrieval_Framework_for_Autonomous_Context-Aware_Data_Quality_Assessment"
+  },
+  "https://arxiv.org/abs/2608.14765": {
+    "preview": "Data cleaning without a trusted clean reference is challenging because unusual values may represent either genuine errors or valid observations.",
+    "source": "https://www.researchgate.net/publication/412349019_Agentic_Data_Cleaning_Without_a_Clean_Reference_An_Experimental_Study_of_Capabilities_and_Trade-offs"
+  },
+  "https://doi.org/10.1109/MENACOMM69507.2026.11532924": {
+    "preview": "This paper presents a retrieval-augmented execution framework that bridges this gap by automatically translating validated context-aware assessment plans into executable code.",
+    "source": "https://www.researchgate.net/publication/404805058_A_Retrieval-Augmented_Framework_for_Executable_Context-Aware_Data_Quality_Assessment"
+  },
+  "https://doi.org/10.1016/j.procs.2026.03.101": {
+    "preview": "Modern healthcare systems generate large volumes of heterogeneous data, including real-time sensor readings, structured electronic health records (EHRs), unstructured clinical notes, and diagnostic imaging.",
+    "source": "https://www.researchgate.net/publication/403092906_Next-Generation_Multimodal_Data_Governance_in_Healthcare_Integrating_Blockchain_Quality_Assurance_and_Semantic_Intelligence"
+  },
+  "https://papers.ssrn.com/abstract=7318259": {
+    "preview": "This study evaluates whether LLM-based and agentic systems can autonomously interpret dataset context and generate context-aware data quality validation rules.",
+    "source": "https://www.researchgate.net/publication/413563141_A_Benchmark_and_Evaluation_Framework_for_Autonomous_Context-Aware_Data_Quality_Assessment"
   }
 }

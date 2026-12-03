@@ -2,9 +2,12 @@
 {%- assign record = site.data.publication_abstracts[paper.external_url] -%}
 {%- if record -%}
 <details class="publication-abstract">
-  <summary><span>Abstract</span><span class="publication-abstract-chevron" aria-hidden="true"></span></summary>
+  <summary><span>{% if record.preview %}Abstract preview{% else %}Abstract{% endif %}</span><span class="publication-abstract-chevron" aria-hidden="true"></span></summary>
   <div class="publication-abstract-body">
-    {%- if record.from_body -%}
+    {%- if record.preview -%}
+      <p>“{{ record.preview | escape }}”{% unless record.preview contains '.' %}…{% endunless %}</p>
+      <p class="publication-abstract-note">Excerpt only. <a href="{{ record.source | escape }}" target="_blank" rel="noopener noreferrer">Read full abstract on ResearchGate ↗</a>{% if paper.external_url %} · <a href="{{ paper.external_url | escape }}" target="_blank" rel="noopener noreferrer">Publication source ↗</a>{% endif %}</p>
+    {%- elsif record.from_body -%}
       {%- assign abstract_text = paper.content | strip_html -%}
       {%- if record.stop -%}{%- assign abstract_text = abstract_text | split: record.stop | first -%}{%- endif -%}
       {%- assign abstract_text = abstract_text | strip -%}

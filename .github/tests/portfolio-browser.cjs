@@ -78,7 +78,9 @@ assert.equal(await count('.about-bio a[href="https://medium.com/munchy-bytes"]')
  assert.equal(await count('#recommendations a[href="https://stackoverflow.com/users/181965/billinkc"]'),1);
  assert.equal(await count('#recommendations a[href="https://stackoverflow.com/tags/ssis/topusers"]'),1);
  assert.equal(await count('#recommendations a[href="https://www.dcac.com/2021/07/12/today-we-welcome-bill-fellows-to-dcac/"]'),0);
- assert.equal(await count('#recommendations a[href="https://mvp.microsoft.com/en-US/MVP/profile/d59307f9-3c9a-e411-93f2-9cb65495d3c4"]'),1);
+ const johnMvpUrl='https://mvp.microsoft.com/en-US/MVP/profile/d59307f9-3c9a-e411-93f2-9cb65495d3c4';
+ assert.equal(await johnCard.locator('h3 a.endorsement-profile[href="'+johnMvpUrl+'"]').count(),1);
+ assert.equal(await johnCard.locator('a.endorsement-mvp-badge[href="'+johnMvpUrl+'"]').count(),1);
 
  assert.equal(await count('#recommendations a[href="https://www.linkedin.com/pulse/author-year-2022-mssqltips-john-miner/"]'),1);
  assert.equal(await count('#recommendations a[href="https://www.linkedin.com/in/hadi-fadlallah/details/recommendations/"]'),2);

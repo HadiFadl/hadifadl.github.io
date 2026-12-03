@@ -46,3 +46,17 @@ html[data-theme=dark]{--category-research:#8cddd0;--category-teaching:#c6a9f4;--
 #academic-service .kind-tpc-member{--service-tone:var(--category-teaching)}
 #academic-service .kind-conference-review{--service-tone:var(--category-writing)}
 #academic-service :is(.kind-journal-review,.kind-tpc-member,.kind-conference-review){color:var(--service-tone);background:color-mix(in srgb,var(--service-tone) 13%,var(--surface));}
+
+/* Publication category cards reuse the service-card layout and publication badge colors. */
+.publication-overview{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.publication-tone-journal{color:#16613c}
+.publication-tone-conference{color:#244f99}
+.publication-tone-preprint{color:#85470a}
+.publication-tone-doctoral-thesis{color:#63358f}
+.publication-tone-poster{color:var(--category-research)}
+html[data-theme=dark] .publication-tone-journal{color:#a5e2b9}
+html[data-theme=dark] .publication-tone-conference{color:#b6d2ff}
+html[data-theme=dark] .publication-tone-preprint{color:#ffd19a}
+html[data-theme=dark] .publication-tone-doctoral-thesis{color:#e0c7ff}
+.kind.kind-publication-poster{color:var(--category-research);background:color-mix(in srgb,var(--category-research) 13%,var(--surface))}
+@media(max-width:760px){.publication-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}

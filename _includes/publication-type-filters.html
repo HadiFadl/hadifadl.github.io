@@ -1,0 +1,29 @@
+{% assign publication_filters = 'All publications|Journal articles|Conference papers|Preprints|Doctoral thesis|Posters' | split: '|' %}
+{% assign publication_types = 'All|Journal|Conference|Preprint|Doctoral thesis|Poster' | split: '|' %}
+<div class="service-overview publication-overview" role="group" aria-label="Publication type filters" hidden>
+  {% for label in publication_filters %}
+    {% assign subtype = publication_types[forloop.index0] %}
+    {% if forloop.first %}
+      {% assign subtype = '' %}
+      {% assign matching = include.publications %}
+      {% assign icon_key = 'all' %}
+    {% else %}
+      {% assign matching = include.publications | where: 'publication_type', subtype %}
+      {% assign icon_key = subtype | slugify %}
+    {% endif %}
+    {% if matching.size > 0 %}
+      <button type="button" data-publication-type="{{ subtype | escape }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="publication-results">
+        <div class="service-count-line publication-tone-{{ icon_key }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          {% case icon_key %}
+          {% when 'journal' %}<path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v15h-4a5 5 0 0 0-5 2 5 5 0 0 0-5-2H3z"/>
+          {% when 'conference' %}<rect x="3" y="3" width="18" height="13" rx="2"/><path d="M8 21h8M12 16v5M7 8h10M7 12h6"/>
+          {% when 'preprint' %}<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/>
+          {% when 'doctoral-thesis' %}<path d="m2 9 10-5 10 5-10 5zM6 11v6c3 3 9 3 12 0v-6M22 9v7"/>
+          {% when 'poster' %}<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h8M8 17v-4m4 4v-7m4 7v-5"/>
+          {% else %}<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+          {% endcase %}
+        </svg><strong>{{ matching.size }}</strong></div><span>{{ label }}</span>
+      </button>
+    {% endif %}
+  {% endfor %}
+</div>

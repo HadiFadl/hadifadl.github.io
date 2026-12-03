@@ -202,3 +202,8 @@ html[data-theme=dark] .hero-profile-icon.profile-icon-dblp img{filter:brightness
 .nav-links > a.nav-about:hover,.nav-links > a.nav-about[aria-current=page]{color:var(--surface);background:var(--accent);text-decoration:none}
 .nav-links > a.nav-about:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:760px){.nav-links > a.nav-about{padding-inline:9px;margin-inline-start:4px}}
+
+/* Additional profile icons and credential profile link. */
+html[data-theme=dark] .hero-profile-icon.profile-icon-medium img{filter:invert(1)}
+.credly-profile-button{gap:8px;white-space:nowrap}
+.credly-profile-button img{width:30px;height:19px;object-fit:contain;flex-shrink:0}

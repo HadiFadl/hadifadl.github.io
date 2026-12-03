@@ -40,3 +40,9 @@ html[data-theme=dark]{--category-research:#8cddd0;--category-teaching:#c6a9f4;--
 .awards-grid .entry-actions{margin-top:9px}
 @media(max-width:760px){.research-view.is-grid:not(.service-list),.research-view.is-grid .service-group{grid-template-columns:1fr}.awards-grid .entry-photo{height:145px;flex-basis:145px}.awards-grid .entry-photo img{height:120px}.awards-grid .entry-body{padding:13px}}
 @media(max-width:440px){.service-count-line{gap:5px}.service-count-line svg{width:16px;height:16px}}
+
+/* Service role badges use the same category palette as the filter icons. */
+#academic-service .kind-journal-review{--service-tone:var(--category-research)}
+#academic-service .kind-tpc-member{--service-tone:var(--category-teaching)}
+#academic-service .kind-conference-review{--service-tone:var(--category-writing)}
+#academic-service :is(.kind-journal-review,.kind-tpc-member,.kind-conference-review){color:var(--service-tone);background:color-mix(in srgb,var(--service-tone) 13%,var(--surface));}

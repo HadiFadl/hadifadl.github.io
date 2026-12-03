@@ -163,21 +163,11 @@ html[data-theme=dark]{--subject-blue:#9dbfe9;--subject-green:#a5e2b9;--subject-a
 .portfolio-stats .stat-icon.icon-tone-amber,.learning-paths [data-topic="bi"] .learning-path-icon{color:var(--subject-amber)}
 .learning-paths [data-topic="bigdata"] .learning-path-icon{color:var(--subject-teal)}
 
-/* Reusable Stack Exchange network flair (official image fallback). */
-.stack-flair{display:flex;align-items:center;justify-content:center;min-width:0;color:var(--ink);text-decoration:none}
-.stack-flair [hidden]{display:none!important}
-.stack-flair-custom{display:grid;gap:3px;justify-items:center;width:100%;max-width:245px;line-height:1.25}
-.stack-flair-heading{display:flex;align-items:center;justify-content:center;gap:6px;font-weight:700;font-size:.83rem;white-space:nowrap}
-.stack-flair-heading svg{flex:none;color:var(--subject-blue)}
-.stack-flair-arrow{font-size:.75rem;color:var(--muted)}
-.stack-flair-reputation{font-size:1.55rem;font-weight:750;line-height:1.15;color:var(--accent);font-variant-numeric:tabular-nums}
-.stack-flair-caption{font-size:.72rem;color:var(--muted)}
-.stack-flair-badges{display:flex;align-items:center;justify-content:center;gap:10px;font-size:.77rem;font-weight:650;color:var(--ink);font-variant-numeric:tabular-nums;flex-wrap:wrap}
-.stack-badge{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
-.stack-badge:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--badge-color)}
-.stack-badge.gold{--badge-color:#d4a626}.stack-badge.silver{--badge-color:#929ca9}.stack-badge.bronze{--badge-color:#bd8053}
-.stack-flair-fallback{display:block;width:208px;height:auto;max-width:100%;object-fit:contain}
-.about-stack-flair{margin:12px auto 0;padding:12px 8px;width:min(100%,245px);border:1px solid var(--line);border-radius:var(--radius);background:var(--surface2)}
-.stack-flair:hover{text-decoration:none;border-color:var(--accent)}
+/* Official dynamic Stack Exchange flair, sized and rounded like the other cards. */
+.stack-flair{display:flex;align-items:center;justify-content:center;min-width:0;text-decoration:none}
+.stack-flair-image{display:block;width:208px;height:auto;max-width:100%;aspect-ratio:208/58;object-fit:contain;border-radius:var(--radius);box-shadow:0 0 0 1px var(--line)}
+.about-stack-flair{margin:12px auto 0;width:208px;max-width:100%;border-radius:var(--radius)}
+.stack-flair:hover{text-decoration:none}
+.stack-flair:hover .stack-flair-image{box-shadow:0 0 0 1px var(--accent)}
 .stack-flair:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-@media(max-width:440px){.stack-flair-heading{font-size:.78rem}.stack-flair-badges{gap:7px}}
+@media(min-width:761px){.portfolio-stats{grid-template-columns:repeat(4,minmax(0,1fr)) minmax(226px,1fr)}}

@@ -54,20 +54,14 @@ if(location.hash==='#search'){var s=document.querySelector('[data-search]');if(s
     button.addEventListener('click',function(){render(button.getAttribute('aria-expanded')!=='true')});
   });
 })();
-/* Read the daily snapshot directly from the public repository, avoiding a Pages rebuild. */
+/* Use Stack Exchange's own live flair themes, synchronized with the site toggle. */
 (function(){
-  var flairs=document.querySelectorAll('[data-stack-flair]');
-  if(!flairs.length)return;
-  var fields=['reputation','gold','silver','bronze'],key='portfolio-stack-flair-v1';
-  function valid(data){return data&&fields.every(function(k){return Number.isSafeInteger(data[k])&&data[k]>=0})&&data.reputation>0}
-  function show(data){
-    if(!valid(data))return false;
-    flairs.forEach(function(flair){
-      fields.forEach(function(k){var node=flair.querySelector('[data-stack-'+k+']');node.textContent=data[k].toLocaleString('en-US');if(k!=='reputation')node.setAttribute('aria-label',data[k]+' '+k+' badges')});
-      flair.querySelector('.stack-flair-custom').hidden=false;
-      flair.querySelector('.stack-flair-fallback').hidden=true;
-    });return true;
+  var root=document.documentElement,images=document.querySelectorAll('[data-stack-flair-image]');
+  if(!images.length)return;
+  function syncFlairTheme(){
+    var url='https://stackexchange.com/users/flair/9455902.png?theme='+(root.dataset.theme==='dark'?'dark':'clean');
+    images.forEach(function(image){if(image.getAttribute('src')!==url)image.setAttribute('src',url)});
   }
-  try{var cached=JSON.parse(localStorage.getItem(key));if(cached&&show(cached.data)&&Date.now()-cached.time<86400000)return}catch(e){}
-  fetch('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/stackexchange-flair.json',{credentials:'omit'}).then(function(response){if(!response.ok)throw Error('Snapshot unavailable');return response.json()}).then(function(data){if(show(data)){try{localStorage.setItem(key,JSON.stringify({time:Date.now(),data:data}))}catch(e){}}}).catch(function(){/* Keep the last valid snapshot or official fallback. */});
+  syncFlairTheme();
+  new MutationObserver(syncFlairTheme).observe(root,{attributes:true,attributeFilter:['data-theme']});
 })();

@@ -135,9 +135,8 @@ html[data-theme=dark] .profile-ieee{color:#8fc7ed}
 .academic-recommendation-translation{font-size:.8rem;color:var(--muted);font-style:normal}
 .academic-recommendation-translation span{font-weight:650}
 
-/* Keep the first card centered until the visitor expands its section. */
-.endorsement-grid[data-expanded="false"]{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;max-width:760px;margin-inline:auto}
-.endorsement-grid[data-expanded="false"]>.endorsement-card:nth-child(n+2){display:none}
+/* Show the first row of two cards until the visitor expands its section. */
+.endorsement-grid[data-expanded="false"]>.endorsement-card:nth-child(n+3){display:none}
 .endorsement-toggle-row{display:flex;justify-content:center;margin-top:16px}
 .endorsement-toggle-row:has(button[hidden]){display:none}
 .endorsement-toggle[hidden]{display:none}

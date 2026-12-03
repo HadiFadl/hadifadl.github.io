@@ -43,7 +43,7 @@ if(location.hash==='#search'){var s=document.querySelector('[data-search]');if(s
   document.querySelectorAll('[data-endorsement-toggle]').forEach(function(button){
     var grid=document.getElementById(button.getAttribute('aria-controls'));
     if(!grid)return;
-    var extra=grid.children.length-1;
+    var extra=grid.children.length-2;
     if(extra<1)return;
     function render(expanded){
       grid.dataset.expanded=String(expanded);

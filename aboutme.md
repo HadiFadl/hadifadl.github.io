@@ -4,8 +4,7 @@ permalink: /aboutme/
 title: About me
 description: Hadi Fadlallah — Assistant Professor and Data Professional.
 ---
-{% assign updated_portrait = site.static_files | where: 'path', '/assets/img/aboutme/profile-v2.webp' | first %}
-{% assign profile_image = updated_portrait.path | default: '/assets/img/aboutme/profile.jpg' %}
+{% assign profile_image = '/assets/img/aboutme/profile-v2.webp' %}
 {% assign scholar = site.data.profile_links | where: 'name', 'Google Scholar' | first %}
 {% assign linkedin = site.data.profile_links | where: 'name', 'LinkedIn' | first %}
 <section class="about-profile" aria-labelledby="about-name">

@@ -23,7 +23,7 @@
               <span class="career-label">
                 <span class="career-org">{{ item.organization | escape }}</span>
                 <span class="career-role">{{ item.role | escape }}</span>
-                <span class="career-meta"><span>{{ item.period | escape }}</span>{% if item.current %}<span class="career-status">Current</span>{% elsif item.degree %}<span class="career-degree">Research degree</span>{% endif %}</span>
+                <span class="career-meta"><span>{{ item.period | escape }}</span>{% if item.current %}<span class="career-status">Current</span>{% elsif item.degree %}<span class="career-degree">{{ item.degree_label | default: "Research degree" | escape }}</span>{% endif %}</span>
               </span>
               <span class="career-chevron" aria-hidden="true"></span>
             </summary>

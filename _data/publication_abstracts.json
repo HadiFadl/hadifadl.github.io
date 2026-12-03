@@ -1,0 +1,41 @@
+{
+  "http://ceur-ws.org/Vol-2343/paper17.pdf": {
+    "from_body": true
+  },
+  "http://ceur-ws.org/Vol-2622/paper8.pdf": {
+    "from_body": true
+  },
+  "https://doi.org/10.1145/3603706": {
+    "from_body": true
+  },
+  "https://doi.org/10.1145/3603707": {
+    "from_body": true
+  },
+  "https://doi.org/10.1109/IMCET59736.2023.10368231": {
+    "from_body": true
+  },
+  "https://doi.org/10.1109/IMCET59736.2023.10368261": {
+    "from_body": true
+  },
+  "https://doi.org/10.1109/MENACOMM62946.2025.10910992": {
+    "from_body": true,
+    "stop": "Conference dates:"
+  },
+  "https://dx.doi.org/10.1504/IJDMMM.2025.150987": {
+    "from_body": true,
+    "stop": "Preprint version on arXiv"
+  },
+  "https://doi.org/10.1109/ICONET71383.2026.11794683": {
+    "text": "This paper benchmarks five prompting strategies for single-agent, prompt-driven context-aware data quality assessment under one fixed LLM/provider configuration: zero-shot, few-shot, chain-of-thought, Simulated ReAct, and schema-constrained prompting. Simulated ReAct applies an internal Reason–Act–Observe instruction within one model invocation; it is not a tool-using ReAct loop. For each run, the model receives a fixed operational context together with dataset columns, data types, missing-value counts, and a 20-row preview, then returns structured context interpretation, validation rules, and operational observations. Across three datasets and 45 executions, the benchmark evaluates contextual interpretation quality, rule-generation reliability, validation execution success, structural output validity, end-to-end API latency, and token use. With three repetitions per dataset–strategy condition, the comparison is descriptive rather than inferential. Few-shot had the highest observed cross-dataset mean rule reliability, chain-of-thought the highest contextual interpretation score, Simulated ReAct the highest execution success, and schema-constrained prompting the lowest mean latency and total token use. Structural output validity was 100% throughout and is therefore treated as a format guardrail rather than a comparative metric. Within the tested configuration, the results suggest that prompt selection should reflect whether semantic alignment, executability, or efficiency is the primary objective."
+  },
+  "https://doi.org/10.1109/ICONET71383.2026.11794620": {
+    "text": "AI-assisted data cleaning can interpret metadata and statistical evidence, yet unusual sensor values remain difficult to classify when no trusted clean reference exists. This paper examines whether temporal evidence helps distinguish isolated corruption from plausible sustained behavior. A deterministic threshold method and two large language model (LLM) decision policies are compared under limited and temporal evidence using 24 controlled cases derived from radiation monitoring data. Across 720 decisions, adding temporal evidence to the LLM policies raises interpretation accuracy from 23.3–44.2% to 85.0–86.7%, eliminates false corruption labels on sustained patterns, and increases exact repeated-decision agreement. The conservative policy achieves the strongest accuracy and F1, while both temporal LLMs explicitly preserve all sustained patterns. No configuration selected the repair action, so the contribution is safer interpretation and action selection rather than autonomous correction. These gains require approximately 3.3–3.6 times more tokens, exposing an accuracy–cost trade-off."
+  },
+  "https://doi.org/10.1109/MENACOMM69507.2026.11532938": {
+    "text": "Data quality depends strongly on how data are used and in which context. However, most data quality checks are still not fully automated and requires human intervention which may be unacceptable in scenarios that demand low latency, such as wireless sensor networks, streaming systems, or online transaction processing. This paper presents an agentic AI approach for context-aware and autonomous data quality assessment. The proposed framework uses multiple cooperating agents to identify the usage context, select relevant data quality checks, and execute them automatically. The approach separates high-level assessment logic from technical implementation, which makes it easier to adapt to different datasets and domains. A prototype system demonstrates how the framework can reduce manual effort while providing consistent and context-appropriate data quality evaluation."
+  },
+  "https://papers.ssrn.com/abstract=7360141": {
+    "text": "**Purpose** This review examines how the representation and management of context in recent AI-enabled systems can inform context-aware data-quality assessment, including its information-management and governance requirements.\n\n**Design/methodology/approach** A scoping review covered publications dated August 2023 to 17 July 2026. Searches of Scopus, IEEE Xplore and Google Scholar yielded 685 occurrences; 66 reports were retained after screening and full-text assessment. Forty-eight Core studies supported comparative analysis, and 18 Supporting reports informed qualitative synthesis.\n\n**Findings** Workflow and execution context appeared in 37 Core studies (77.1%), while model context and task and intended-use context each appeared in 36 (75.0%). The synthesis describes five coexisting stages, from predefined context through retrieved evidence, persistent memory and tool/workflow state to governed context lifecycles. A total of 347 evidence-linked design actions were consolidated into eight architectural and representational requirements concerning typed scope, lifecycle management, canonical and delivered views, provenance, uncertainty, temporal validity, governance and operational capabilities.\n\n**Originality** The review connects direct data-quality research with transferable evidence from retrieval-augmented and agentic systems. It treats context as a managed information asset and distinguishes requirements for future data-quality architectures from claims of demonstrated assessment effectiveness.",
+    "note": "Abstract from the available manuscript version."
+  }
+}

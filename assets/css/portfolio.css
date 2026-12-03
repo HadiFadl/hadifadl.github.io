@@ -132,3 +132,15 @@ html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-b
 .portfolio-stats .stat-icon{display:block;width:20px;height:20px;flex:0 0 20px}
 .portfolio-stats .stat-flair{padding:8px;min-width:0}
 .portfolio-stats .stat-flair img{display:block;width:208px;max-width:100%;height:auto;object-fit:contain}
+
+/* Collapsible abstracts on the publications page only. */
+.publication-abstract{margin:10px 0 6px;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--surface2)}
+.publication-abstract summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;color:var(--accent);font-size:.82rem;font-weight:650;cursor:pointer;list-style:none}
+.publication-abstract summary::-webkit-details-marker{display:none}
+.publication-abstract summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.publication-abstract-chevron{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:3px;margin-bottom:3px;flex-shrink:0}
+.publication-abstract[open] .publication-abstract-chevron{transform:rotate(225deg);margin-bottom:-3px}
+.publication-abstract-body{padding:12px;border-top:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.87rem;line-height:1.65;overflow-wrap:anywhere}
+.publication-abstract-body p+p{margin-top:9px}
+.publication-abstract-note,.publication-abstract-missing{font-size:.76rem;color:var(--muted);margin-top:7px}
+.publication-abstract-missing a{font-weight:600}

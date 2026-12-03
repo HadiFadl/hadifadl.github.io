@@ -1,0 +1,20 @@
+{%- assign paper = include.paper -%}
+{%- assign record = site.data.publication_abstracts[paper.external_url] -%}
+{%- if record -%}
+<details class="publication-abstract">
+  <summary><span>Abstract</span><span class="publication-abstract-chevron" aria-hidden="true"></span></summary>
+  <div class="publication-abstract-body">
+    {%- if record.from_body -%}
+      {%- assign abstract_text = paper.content | strip_html -%}
+      {%- if record.stop -%}{%- assign abstract_text = abstract_text | split: record.stop | first -%}{%- endif -%}
+      {%- assign abstract_text = abstract_text | strip -%}
+      {{ abstract_text | markdownify }}
+    {%- else -%}
+      {{ record.text | markdownify }}
+    {%- endif -%}
+    {% if record.note %}<p class="publication-abstract-note">{{ record.note | escape }}</p>{% endif %}
+  </div>
+</details>
+{%- elsif paper.external_url -%}
+<p class="publication-abstract-missing"><a href="{{ paper.external_url | escape }}" target="_blank" rel="noopener noreferrer">Read abstract at source ↗</a></p>
+{%- endif -%}

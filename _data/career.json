@@ -51,6 +51,10 @@
     "tds": {
       "initials": "TDS",
       "logo": "/assets/img/organizations/tds-timeline.webp"
+    },
+    "cognitus": {
+      "initials": "COGN",
+      "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQGDfr7CKtPBmg/company-logo_200_200/company-logo_200_200/0/1630555437229/cognitus_the_builder_of_next_generation_experts_logo?e=2147483647&t=vqzbp7BL4JjeSf43nCSrH8ivF70kjEkhLcuDTioPyNY&v=beta"
     }
   },
   "groups": [
@@ -212,7 +216,9 @@
         {
           "organization": "Lebanese University, Faculty of Sciences",
           "logos": [
-            "lu"
+            "lu",
+            "cognitus",
+            "cnrs"
           ],
           "role": "Research MS in Computer Science and Risk Management",
           "period": "Sep 2017 – Sep 2018",
@@ -220,6 +226,10 @@
           "details": [
             {
               "text": "Rank: 1/17."
+            },
+            {
+              "title": "Thesis collaboration",
+              "text": "Master's thesis conducted in cooperation with Cognitus (Dr. Rafiqul Haque) and the Lebanese Atomic Energy Commission (LAEC-CNRS)."
             }
           ]
         },

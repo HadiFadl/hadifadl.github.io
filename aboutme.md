@@ -31,4 +31,5 @@ description: Hadi Fadlallah — Assistant Professor and Data Professional.
 </section>
 
 <link rel="stylesheet" href="{{ '/assets/css/career.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<nav class="section-nav about-section-nav" aria-label="About page sections"><a href="#career-experience">Career experience</a><a href="#professional-endorsements">Professional endorsements</a><a href="#academic-recommendations">Academic recommendations</a></nav>
 {% include career-timelines.html %}

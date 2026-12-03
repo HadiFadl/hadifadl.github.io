@@ -131,7 +131,7 @@ html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-b
 .portfolio-stats .stat-value{display:flex;align-items:center;justify-content:center;gap:7px;max-width:100%;color:var(--accent)}
 .portfolio-stats .stat-icon{display:block;width:20px;height:20px;flex:0 0 20px}
 .portfolio-stats .stat-flair{padding:8px;min-width:0}
-.portfolio-stats .stat-flair img{display:block;width:208px;max-width:100%;height:auto;object-fit:contain}
+.portfolio-stats .stat-flair > .stack-flair-image{display:block;width:208px;max-width:100%;height:auto;object-fit:contain}
 
 /* Collapsible abstracts on the publications page only. */
 .publication-abstract{margin:10px 0 6px;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--surface2)}
@@ -163,11 +163,25 @@ html[data-theme=dark]{--subject-blue:#9dbfe9;--subject-green:#a5e2b9;--subject-a
 .portfolio-stats .stat-icon.icon-tone-amber,.learning-paths [data-topic="bi"] .learning-path-icon{color:var(--subject-amber)}
 .learning-paths [data-topic="bigdata"] .learning-path-icon{color:var(--subject-teal)}
 
-/* Official dynamic Stack Exchange flair, sized and rounded like the other cards. */
+/* Compact custom flair: the official footprint, with theme-aware typography. */
 .stack-flair{display:flex;align-items:center;justify-content:center;min-width:0;text-decoration:none}
+.stack-flair [hidden]{display:none!important}
+.stack-flair-custom{box-sizing:border-box;display:grid;grid-template-columns:40px minmax(0,1fr) 16px;align-items:center;gap:7px;width:208px;max-width:100%;height:58px;padding:6px 8px;background:var(--surface2);border:1px solid var(--line);border-radius:var(--radius);color:var(--ink);text-align:left;line-height:1.1}
+.stack-flair .stack-flair-avatar{display:block;width:40px;height:40px;max-width:100%;object-fit:cover;border-radius:8px}
+.stack-flair-info{display:grid;gap:2px;min-width:0}
+.stack-flair-name{font-size:.72rem;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.stack-flair-reputation{font-size:1rem;font-weight:750;color:var(--accent);font-variant-numeric:tabular-nums}
+.stack-flair-badges{display:flex;align-items:center;gap:5px;white-space:nowrap;font-size:.65rem;font-weight:650;font-variant-numeric:tabular-nums;color:var(--muted)}
+.stack-badge{display:inline-flex;align-items:center;gap:2px}
+.stack-badge:before{content:'';width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:var(--badge-color)}
+.stack-badge.gold{--badge-color:#d4a626}.stack-badge.silver{--badge-color:#929ca9}.stack-badge.bronze{--badge-color:#bd8053}
+.stack-flair-sites{display:grid;gap:4px;justify-items:center}
+.stack-flair .stack-flair-sites img{display:block;width:15px;height:15px;object-fit:contain}
 .stack-flair-image{display:block;width:208px;height:auto;max-width:100%;aspect-ratio:208/58;object-fit:contain;border-radius:var(--radius);box-shadow:0 0 0 1px var(--line)}
 .about-stack-flair{margin:12px auto 0;width:208px;max-width:100%;border-radius:var(--radius)}
 .stack-flair:hover{text-decoration:none}
+.stack-flair:hover .stack-flair-custom{border-color:var(--accent)}
 .stack-flair:hover .stack-flair-image{box-shadow:0 0 0 1px var(--accent)}
 .stack-flair:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(min-width:761px){.portfolio-stats{grid-template-columns:repeat(4,minmax(0,1fr)) minmax(226px,1fr)}}
+@media(max-width:300px){.stack-flair-custom{grid-template-columns:28px minmax(0,1fr) 15px;gap:3px;padding:5px}.stack-flair .stack-flair-avatar{width:28px;height:28px}.stack-flair-badges{gap:3px}}

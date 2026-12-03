@@ -1,3 +1,15 @@
-<a class="stack-flair {{ include.class }}" href="https://stackexchange.com/users/9455902" aria-label="Stack Exchange network profile">
+<a class="stack-flair {{ include.class }}" data-stack-flair href="https://stackexchange.com/users/9455902" aria-label="Stack Exchange network profile">
+  <span class="stack-flair-custom" hidden>
+    <img class="stack-flair-avatar" data-stack-avatar src="{% include thumbnail-url.html image='/assets/img/aboutme/profile-v2.webp' size=400 %}" width="40" height="40" alt="">
+    <span class="stack-flair-info">
+      <span class="stack-flair-name" data-stack-name>Hadi</span>
+      <span class="stack-flair-reputation" data-stack-reputation></span>
+      <span class="stack-flair-badges"><span class="stack-badge gold" data-stack-gold></span><span class="stack-badge silver" data-stack-silver></span><span class="stack-badge bronze" data-stack-bronze></span></span>
+    </span>
+    <span class="stack-flair-sites">
+      <img src="https://stackoverflow.com/favicon.ico" width="15" height="15" alt="Stack Overflow" title="Stack Overflow">
+      <img src="https://dba.stackexchange.com/favicon.ico" width="15" height="15" alt="Database Administrators Stack Exchange" title="Database Administrators Stack Exchange">
+    </span>
+  </span>
   <img class="stack-flair-image" data-stack-flair-image src="https://stackexchange.com/users/flair/9455902.png?theme=clean" width="208" height="58" alt="Stack Exchange reputation and badges">
 </a>

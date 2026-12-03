@@ -65,3 +65,26 @@ if(location.hash==='#search'){var s=document.querySelector('[data-search]');if(s
   syncFlairTheme();
   new MutationObserver(syncFlairTheme).observe(root,{attributes:true,attributeFilter:['data-theme']});
 })();
+/* Load the last verified network snapshot; fall back to the official flair. */
+(function(){
+  var flairs=document.querySelectorAll('[data-stack-flair]');
+  if(!flairs.length)return;
+  var fields=['reputation','gold','silver','bronze'],key='portfolio-stack-flair-v2';
+  function valid(data){return data&&fields.every(function(k){return Number.isSafeInteger(data[k])&&data[k]>=0})&&data.reputation>0}
+  function show(data){
+    if(!valid(data))return false;
+    flairs.forEach(function(flair){
+      fields.forEach(function(k){var node=flair.querySelector('[data-stack-'+k+']');node.textContent=data[k].toLocaleString('en-US');if(k!=='reputation')node.setAttribute('aria-label',data[k]+' '+k+' badges')});
+      if(typeof data.display_name==='string'&&data.display_name.trim())flair.querySelector('[data-stack-name]').textContent=data.display_name;
+      if(typeof data.profile_image==='string'&&/^https:\/\//i.test(data.profile_image)){
+        var avatar=flair.querySelector('[data-stack-avatar]'),fallback=avatar.getAttribute('src');
+        if(fallback!==data.profile_image){avatar.addEventListener('error',function(){avatar.src=fallback},{once:true});avatar.src=data.profile_image}
+      }
+      flair.setAttribute('aria-label','Stack Exchange network profile: '+data.reputation+' reputation, '+data.gold+' gold, '+data.silver+' silver, '+data.bronze+' bronze badges');
+      flair.querySelector('.stack-flair-custom').hidden=false;
+      flair.querySelector('.stack-flair-image').hidden=true;
+    });return true;
+  }
+  try{var cached=JSON.parse(localStorage.getItem(key));if(cached&&show(cached.data)&&Date.now()-cached.time<86400000)return}catch(e){}
+  fetch('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/stackexchange-flair.json',{credentials:'omit'}).then(function(response){if(!response.ok)throw Error('Snapshot unavailable');return response.json()}).then(function(data){if(show(data)){try{localStorage.setItem(key,JSON.stringify({time:Date.now(),data:data}))}catch(e){}}}).catch(function(){/* Keep last valid snapshot or official image. */});
+})();

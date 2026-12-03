@@ -144,3 +144,7 @@ html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-b
 .publication-abstract-body p+p{margin-top:9px}
 .publication-abstract-note,.publication-abstract-missing{font-size:.76rem;color:var(--muted);margin-top:7px}
 .publication-abstract-missing a{font-weight:600}
+
+/* Conference participation role badge */
+.kind.kind-research-author{background:#e1f3e8;color:#16613c}
+html[data-theme=dark] .kind.kind-research-author{background:#213e32;color:#a5e2b9}

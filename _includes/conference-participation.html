@@ -9,7 +9,7 @@
       <article class="entry conference-entry">
         <span class="entry-photo" aria-hidden="true"><img decoding="async" loading="lazy" width="76" height="76" src="{% include thumbnail-url.html image=conference.image size=400 %}" data-original-image="{{ conference.image | relative_url | escape }}" alt="" style="object-fit:contain;background:#fff;padding:3px"></span>
         <div class="entry-body">
-          <div class="entry-meta"><span class="kind">{{ conference.role | escape }}</span><span>{{ conference.period | escape }} · {{ conference.location | escape }}</span></div>
+          <div class="entry-meta"><span class="kind{% if conference.role == 'Research Author' %} kind-research-author{% endif %}">{{ conference.role | escape }}</span><span>{{ conference.period | escape }} · {{ conference.location | escape }}</span></div>
           <h3>{{ conference.title | escape }}</h3>
           <p class="source">{{ conference.venue | escape }}</p>
           <div class="entry-actions">

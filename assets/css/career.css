@@ -154,3 +154,36 @@ html[data-theme=dark] .profile-ieee{color:#8fc7ed}
 html[data-theme=dark] .endorsement-profile-icon.profile-researchgate{color:#7bd8c7}
 .researchgate-mark{font-family:Georgia,serif;font-size:17px;font-weight:700;line-height:1;letter-spacing:-.06em}
 .researchgate-mark sup{font-size:9px;vertical-align:super}
+
+/* Career carousel: equal-width slides, native controls and progressive enhancement. */
+.career-slider-arrow[hidden],.career-slider-nav[hidden]{display:none}
+.career-slider.is-ready{width:100%;max-width:900px;margin-inline:auto}
+.career-slider.is-ready .career-slider-frame{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px;align-items:center}
+.career-slider.is-ready .career-slider-viewport{min-width:0;overflow:hidden;touch-action:pan-y pinch-zoom;border-radius:var(--radius)}
+.career-slider.is-ready .career-grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:100%;gap:0;align-items:stretch;transform:translateX(var(--career-offset,0%));transition:transform .32s ease}
+.career-slider.is-ready .career-column{grid-column:auto;grid-row:1;justify-self:stretch;box-sizing:border-box;width:100%;max-width:none;min-width:0;margin:0;box-shadow:none}
+.career-slider.is-ready .career-column h3{justify-content:center;text-align:center;line-height:1.35}
+.career-slider.is-ready .career-column h3 svg{flex-shrink:0}
+.career-slider-arrow{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--accent);cursor:pointer;padding:0}
+.career-slider-arrow:hover{background:var(--surface2);border-color:var(--accent)}
+.career-slider-arrow:focus-visible,.career-slider-tab:focus-visible,.career-slider-viewport:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.career-slider-nav{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
+.career-slider-tab{display:grid;justify-items:center;gap:5px;min-height:40px;background:transparent;border:0;color:var(--muted);font:inherit;font-size:.78rem;cursor:pointer;padding:5px 4px}
+.career-slider-tab:before{content:"";display:block;width:8px;height:8px;border-radius:999px;background:var(--line);transition:width .2s ease}
+.career-slider-tab[aria-current=true]{color:var(--slider-color,var(--accent));font-weight:700}
+.career-slider-tab[aria-current=true]:before{width:24px;background:currentColor}
+.career-slider-tab[data-career-id=professional]{--slider-color:#2863a7}
+.career-slider-tab[data-career-id=academic]{--slider-color:#16766d}
+.career-slider-tab[data-career-id=writing]{--slider-color:#98651c}
+html[data-theme=dark] .career-slider-tab[data-career-id=professional]{--slider-color:#9ac4ff}
+html[data-theme=dark] .career-slider-tab[data-career-id=academic]{--slider-color:#8cddd0}
+html[data-theme=dark] .career-slider-tab[data-career-id=writing]{--slider-color:#edc283}
+.career-slider .career-slider-announcement{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(max-width:600px){
+  .career-slider.is-ready .career-slider-frame{grid-template-columns:32px minmax(0,1fr) 32px;gap:5px}
+  .career-slider-arrow{width:32px;height:44px;border-radius:9px}
+  .career-slider.is-ready .career-column{padding:12px 8px}
+  .career-slider.is-ready .career-column h3{font-size:1rem;gap:6px}
+  .career-slider-nav{gap:4px 12px}
+}
+@media(prefers-reduced-motion:reduce){.career-slider.is-ready .career-grid,.career-slider-tab:before{transition:none}}

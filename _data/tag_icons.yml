@@ -106,7 +106,8 @@
     "llm": "LLM",
     "api": "API",
     "csv": "CSV",
-    "nosql": "NoSQL"
+    "nosql": "NoSQL",
+    "microsoft": "Microsoft"
   },
   "icons": {
     "SQL Server": "/assets/img/tag-icons/sqlserver.svg",
@@ -154,6 +155,7 @@
     "Medium": "/assets/img/tag-icons/medium.svg",
     "Google Search": "/assets/img/tag-icons/google.svg",
     "GitHub": "/assets/img/tag-icons/github.svg",
-    "ResearchGate": "/assets/img/tag-icons/researchgate.svg"
+    "ResearchGate": "/assets/img/tag-icons/researchgate.svg",
+    "Microsoft": "/assets/img/tag-icons/microsoft.svg"
   }
 }

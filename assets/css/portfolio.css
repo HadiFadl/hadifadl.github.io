@@ -196,3 +196,9 @@ html[data-theme=dark]{--subject-blue:#9dbfe9;--subject-green:#a5e2b9;--subject-a
 html[data-theme=dark] .hero-profile-icon.profile-icon-github img{filter:invert(1)}
 html[data-theme=dark] .hero-profile-icon.profile-icon-dblp img{filter:brightness(1.65)}
 @media(prefers-reduced-motion:reduce){.hero-profile-icon{transition:none}}
+
+/* Give the final About navigation item a restrained, theme-aware emphasis. */
+.nav-links > a.nav-about{color:var(--accent);background:var(--accent2);border:1px solid var(--accent);font-weight:750;margin-inline-start:5px;padding-inline:13px}
+.nav-links > a.nav-about:hover,.nav-links > a.nav-about[aria-current=page]{color:var(--surface);background:var(--accent);text-decoration:none}
+.nav-links > a.nav-about:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:760px){.nav-links > a.nav-about{padding-inline:9px;margin-inline-start:4px}}

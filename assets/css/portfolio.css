@@ -153,3 +153,12 @@ html[data-theme=dark] .kind.kind-research-author{background:#213e32;color:#a5e2b
 .learning-paths button > strong{display:flex;align-items:center;gap:7px;min-width:0}
 .learning-paths .learning-path-icon{display:block;width:18px;height:18px;flex:0 0 18px;color:var(--accent)}
 .learning-paths .learning-path-label{min-width:0;color:inherit;font:inherit}
+
+/* Shared theme-aware colors for homepage facts and article learning paths. */
+:root{--subject-teal:var(--accent);--subject-blue:#345f91;--subject-green:#16613c;--subject-amber:#916014}
+html[data-theme=dark]{--subject-blue:#9dbfe9;--subject-green:#a5e2b9;--subject-amber:#f6cf81}
+.portfolio-stats .stat-icon.icon-tone-teal,.learning-paths [data-topic="etl"] .learning-path-icon{color:var(--subject-teal)}
+.portfolio-stats .stat-icon.icon-tone-blue,.learning-paths [data-topic="sql"] .learning-path-icon,.learning-paths [data-topic="ai"] .learning-path-icon{color:var(--subject-blue)}
+.portfolio-stats .stat-icon.icon-tone-green,.learning-paths [data-topic="quality"] .learning-path-icon{color:var(--subject-green)}
+.portfolio-stats .stat-icon.icon-tone-amber,.learning-paths [data-topic="bi"] .learning-path-icon{color:var(--subject-amber)}
+.learning-paths [data-topic="bigdata"] .learning-path-icon{color:var(--subject-teal)}

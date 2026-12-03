@@ -21,8 +21,9 @@ description: Hadi Fadlallah — Assistant Professor and Data Professional.
     <h1 id="about-name">Hadi Fadlallah<span>, Ph.D.</span></h1>
     <p class="about-role">Assistant Professor and Data Professional</p>
     <div class="about-bio">
-      <p>I am an assistant professor and data engineer with more than a decade of experience in data integration and engineering. I have been teaching data science and related topics since September 2021 and writing technical articles since 2018. I hold a joint Ph.D. in Computer Science and Data Science, and two master's degrees in Computer Science and Business Computing. I am also the co-founder and main editor of <a href="https://medium.com/munchy-bytes">Tech Blog</a>.</p>
-      <p>My research focuses on context-aware big data quality, intelligent data governance and artificial intelligence.</p>
+      <p>I am an assistant professor and data engineer with over a decade of industry experience, mainly in data integration. Alongside my industry work, I teach data science and related courses at the university and conduct research on context-aware data quality and artificial intelligence.</p>
+      <p>I have been writing technical articles since 2018 and am the co-founder and main editor of <a href="https://medium.com/munchy-bytes">Tech Blog</a>. I also enjoy sharing my experience through workshops and mentoring student projects.</p>
+      <p>I hold a joint Ph.D. in Computer Science and Data Science, as well as two master’s degrees in Computer Science and Business Computing.</p>
     </div>
   </div>
 </section>

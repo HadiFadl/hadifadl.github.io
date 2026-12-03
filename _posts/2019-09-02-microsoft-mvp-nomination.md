@@ -4,7 +4,7 @@ title: "Microsoft Most Valuable Professional (MVP) Award Nomination"
 published: true
 date: '2019-09-02'
 permalink: /recognition/microsoft-mvp-nomination/
-image: /assets/img/avatar-award.jpg
+image: /assets/img/avatar-mvp-nominee.webp
 subtitle: Microsoft
 type: recognition
 show_in_news: true

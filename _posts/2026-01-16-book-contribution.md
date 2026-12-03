@@ -3,7 +3,7 @@ layout: post
 title: 'When Community Contributions Turn Into Published Books'
 published: true
 date: '2026-01-16'
-image: /assets/img/avatar-book.jpg
+image: /assets/img/avatar-stackoverflow-books.webp
 tags:
   - sql server
   - sql

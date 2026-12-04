@@ -2,11 +2,11 @@
 
 This branch contains the first three design phases. It does not deploy to GitHub Pages.
 
-- Homepage: animated network hero with pause/resume, existing portrait and social links, asymmetric Bento navigation, scroll-triggered count-up metrics, numbered sections, existing news and publication feeds.
+- Homepage: animated network hero with pause/resume, existing portrait and social links, balanced two-by-two portfolio navigation, scroll-triggered count-up metrics, unnumbered section headings, existing news and publication feeds.
 - Site-wide: floating desktop navigation, theme-aware headers, card effects, scroll reveal, expandable abstract transitions and footer styling.
 - Interactive: research topic network with related posts selected from real Jekyll metadata, animated timeline milestones (existing carousel retained), project-image preview links using the existing dialog.
 
-No dependencies added. The existing data, posts, navigation, image thumbnail pipeline and profile links remain intact. The graph topic relationships are editorial associations, not a bibliometric or citation graph. All graph panels remain readable without JS. Reduced-motion preferences disable nonessential motion.
+No dependencies added. The existing data, posts, navigation, image thumbnail pipeline and profile links remain intact. The graph topic relationships are editorial associations, not a bibliometric or citation graph. All graph panels remain readable without JS. Motion defaults to Off. The navigation control offers On or System; System respects reduced-motion preferences. The setting is stored locally. Desktop card thumbnails scale down at smaller widths.
 
 ## Preview locally
 

@@ -186,4 +186,4 @@ html[data-theme=dark] .career-slider-tab[data-career-id=writing]{--slider-color:
   .career-slider.is-ready .career-column h3{font-size:1rem;gap:6px}
   .career-slider-nav{gap:4px 12px}
 }
-@media(prefers-reduced-motion:reduce){.career-slider.is-ready .career-grid,.career-slider-tab:before{transition:none}}
+

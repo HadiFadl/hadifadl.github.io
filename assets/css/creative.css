@@ -48,8 +48,8 @@ html[data-theme=dark] .creative-hero .hero-profile-icon img{filter:none}
 .preview-pillars .pillar .pillar-cta{display:flex;align-items:center;gap:7px;font-size:.8rem;text-transform:none;letter-spacing:0;color:var(--pillar-tone);font-weight:700;margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
 .preview-pillars .pillar b{display:inline-block;position:static;font-size:1.05rem;line-height:1;transition:translate .2s}.preview-pillars .pillar:hover b{translate:3px -2px}
 /* One visual language for contribution cards and category filters. */
-.portfolio-stats>a,.service-overview button,.learning-paths button{border-radius:18px;background:linear-gradient(160deg,var(--surface),var(--surface2));transition:box-shadow .22s,border-color .22s,background .22s;min-height:100px}
-.portfolio-stats strong,.service-overview strong{font-size:clamp(1.65rem,3vw,2.3rem);letter-spacing:-.04em}.portfolio-stats>a:hover{box-shadow:0 10px 25px var(--creative-glow)}
+.portfolio-stats>a,.service-overview button,.learning-paths button,.experience-metric{border-radius:18px;background:linear-gradient(160deg,var(--surface),var(--surface2));transition:box-shadow .22s,border-color .22s,background .22s;min-height:100px}
+.portfolio-stats strong,.service-overview strong,.experience-metric strong{font-size:clamp(1.65rem,3vw,2.3rem);letter-spacing:-.04em}.portfolio-stats>a:hover{box-shadow:0 10px 25px var(--creative-glow)}
 .entry:not(.compact),.credential,.teaching-project,.endorsement-card,.academic-recommendation-card,.side-panel,.career-entry{transition:border-color .22s,box-shadow .22s}
 .entry:not(.compact):hover,.credential:hover,.teaching-project:hover,.endorsement-card:hover,.academic-recommendation-card:hover,.career-entry:hover{border-color:var(--accent);box-shadow:0 8px 26px var(--creative-glow)}
 .button,.hero-profile-icon,.icon-btn{transition:background .2s,border-color .2s,box-shadow .2s}.button:hover{box-shadow:0 5px 16px var(--creative-glow)}
@@ -160,3 +160,17 @@ html:not([data-motion-effective="on"]) .network-particles,html:not([data-motion-
 .footer-icon-links a:hover,.footer-icon-links a:focus-visible{color:var(--ink);background:var(--surface2);border-color:var(--muted);text-decoration:none}
 .footer-icon-links .footer-icon{display:block;width:19px;height:19px;flex-shrink:0}
 @media(max-width:760px){.footer-inner{align-items:flex-start;gap:15px}.footer-links.footer-icon-links{justify-content:flex-start;gap:6px}.footer-icon-links a{width:35px;height:35px;flex-basis:35px}.footer-icon-links .footer-icon{width:18px;height:18px}}
+
+/* About page: informational experience metrics, using the shared fact card surface. */
+.experience-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1120px;margin:-22px auto 30px}
+.experience-metric{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;text-align:center;border:1px solid var(--line);padding:18px 12px;min-width:0;min-height:124px}
+.experience-metric-value{display:flex;align-items:center;justify-content:center;gap:7px;color:var(--accent)}
+.experience-metric strong{line-height:1.15;font-variant-numeric:tabular-nums}
+.experience-metric-icon{flex:0 0 20px}
+.experience-tone-teal{color:var(--subject-teal)}
+.experience-tone-blue{color:var(--subject-blue)}
+.experience-tone-amber{color:var(--subject-amber)}
+.experience-metric-label{color:var(--ink);font-size:.86rem;font-weight:650;line-height:1.4}
+.experience-metric-since,.experience-metric-detail{color:var(--muted);font-size:.75rem;line-height:1.4}
+@media(max-width:760px){.experience-metrics{margin:0 auto 24px;gap:8px}.experience-metric{padding:12px 7px;min-height:112px}.experience-metric-label{font-size:.75rem}.experience-metric-since,.experience-metric-detail{font-size:.68rem}.experience-metric-icon{width:17px;height:17px;flex-basis:17px}}
+@media(max-width:480px){.experience-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.experience-metric:last-child{grid-column:1/-1;min-height:96px}}

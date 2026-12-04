@@ -46,11 +46,17 @@ if(canvas&&toggle&&canvas.getContext){
  document.addEventListener('visibilitychange',sync);document.addEventListener('portfolio-motion-change',function(){paused=false;pointer=null;sync();});resize();sync();
  }
 }
+// Refresh year-based metrics on each page load, even between Jekyll builds.
+document.querySelectorAll('[data-experience-years]').forEach(function(el){
+ var now=new Date(),years=now.getFullYear()-Number(el.dataset.startYear);
+ if(el.dataset.startMonth&&now.getMonth()+1<Number(el.dataset.startMonth))years--;
+ el.textContent=String(Math.max(0,years));
+});
 if('IntersectionObserver' in window){
- var revealTargets=Array.from(document.querySelectorAll('.hero-copy,.preview-pillars .pillar,.creative-section-heading,.page-head,.home-news-row,.side-panel,.teaching-project,.credential,.endorsement-card,.academic-recommendation-card,.career-point,.service-overview button,.learning-paths button'));
+ var revealTargets=Array.from(document.querySelectorAll('.hero-copy,.preview-pillars .pillar,.creative-section-heading,.page-head,.home-news-row,.side-panel,.teaching-project,.credential,.endorsement-card,.academic-recommendation-card,.career-point,.service-overview button,.learning-paths button,.experience-metric'));
  var timelineTargets=Array.from(document.querySelectorAll('.career-timeline'));
  // The earlier deferred portfolio script has already populated filter counts.
- var counterTargets=Array.from(document.querySelectorAll('.portfolio-stats strong,.service-overview button strong,[data-topic-count]')).map(function(el){
+ var counterTargets=Array.from(document.querySelectorAll('.portfolio-stats strong,.service-overview button strong,[data-topic-count],[data-experience-years]')).map(function(el){
   var original=el.textContent,parts=original.match(/^\s*(\d+)(\s.*)?$/);
   return{el:el,original:original,value:parts?Number(parts[1]):NaN,suffix:parts?(parts[2]||''):''};
  });

@@ -1,0 +1,17 @@
+- id: industry
+  label: Years in industry
+  start_year: 2010
+  since: Since 2010
+  tone: teal
+- id: teaching
+  label: Years of university teaching
+  start_year: 2021
+  start_month: 9
+  since: Since September 2021
+  tone: blue
+- id: writing
+  label: Years of technical writing
+  start_year: 2017
+  since: Since 2017
+  detail: External publishing since 2018
+  tone: amber

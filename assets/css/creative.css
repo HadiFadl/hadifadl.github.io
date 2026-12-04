@@ -47,8 +47,9 @@ html[data-theme=dark] .creative-hero .hero-profile-icon img{filter:none}
 .preview-pillars .pillar p{font-size:.87rem;color:var(--muted);line-height:1.5}
 .preview-pillars .pillar .pillar-cta{display:flex;align-items:center;gap:7px;font-size:.8rem;text-transform:none;letter-spacing:0;color:var(--pillar-tone);font-weight:700;margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
 .preview-pillars .pillar b{display:inline-block;position:static;font-size:1.05rem;line-height:1;transition:translate .2s}.preview-pillars .pillar:hover b{translate:3px -2px}
-.portfolio-stats>a{border-radius:18px;background:linear-gradient(160deg,var(--surface),var(--surface2));transition:box-shadow .22s,border-color .22s;min-height:100px}
-.portfolio-stats strong{font-size:clamp(1.65rem,3vw,2.3rem);letter-spacing:-.04em}.portfolio-stats>a:hover{box-shadow:0 10px 25px var(--creative-glow)}
+/* One visual language for contribution cards and category filters. */
+.portfolio-stats>a,.service-overview button,.learning-paths button{border-radius:18px;background:linear-gradient(160deg,var(--surface),var(--surface2));transition:box-shadow .22s,border-color .22s,background .22s;min-height:100px}
+.portfolio-stats strong,.service-overview strong{font-size:clamp(1.65rem,3vw,2.3rem);letter-spacing:-.04em}.portfolio-stats>a:hover{box-shadow:0 10px 25px var(--creative-glow)}
 .entry:not(.compact),.credential,.teaching-project,.endorsement-card,.academic-recommendation-card,.side-panel,.career-entry{transition:border-color .22s,box-shadow .22s}
 .entry:not(.compact):hover,.credential:hover,.teaching-project:hover,.endorsement-card:hover,.academic-recommendation-card:hover,.career-entry:hover{border-color:var(--accent);box-shadow:0 8px 26px var(--creative-glow)}
 .button,.hero-profile-icon,.icon-btn{transition:background .2s,border-color .2s,box-shadow .2s}.button:hover{box-shadow:0 5px 16px var(--creative-glow)}
@@ -115,7 +116,20 @@ html:not([data-motion-effective="on"]) .pillar:hover,html:not([data-motion-effec
 html:not([data-motion-effective="on"]) .preview-pillars .pillar:hover b{translate:none}
 html:not([data-motion-effective="on"]) .career-timeline:after{transform:scaleY(1)}
 
-/* Filter cards share the homepage's subtle reveal, count-up and hover treatment. */
-.service-overview button,.learning-paths button{transition:box-shadow .22s,border-color .22s,background .22s}
-.service-overview button:hover,.learning-paths button:hover{box-shadow:0 10px 25px var(--creative-glow)}
-.learning-paths [data-topic-count]{font-variant-numeric:tabular-nums}
+/* Filter cards retain the same layout and category colors, with a distinct selected state. */
+.service-overview,.learning-paths{gap:12px;grid-auto-rows:1fr}
+.service-overview button,.learning-paths button{position:relative;min-width:0;border:1px solid var(--line);padding:18px 12px;box-shadow:var(--shadow)}
+.service-overview button{gap:8px;min-height:116px;font-size:.83rem;font-weight:650;text-align:center}
+.service-count-line svg{width:20px;height:20px;flex:0 0 20px}
+.service-overview button>span{line-height:1.4;overflow-wrap:anywhere}
+.learning-paths button{align-items:flex-start;justify-content:flex-start;gap:8px;min-height:146px;padding:19px 20px;text-align:left}
+.learning-paths button>strong{font-size:1rem;line-height:1.35;gap:9px}
+.learning-paths .learning-path-icon{width:20px;height:20px;flex-basis:20px}
+.learning-paths button>span{font-size:.82rem;line-height:1.45}
+.learning-paths [data-topic-count]{font-variant-numeric:tabular-nums;font-size:1.12rem;line-height:1.3;font-weight:750;letter-spacing:-.025em;margin-top:auto;padding-top:9px;width:100%;border-top:1px solid var(--line)}
+.service-overview button:hover,.learning-paths button:hover{background:linear-gradient(160deg,var(--surface),var(--surface2));border-color:var(--accent);box-shadow:0 10px 25px var(--creative-glow)}
+.service-overview button[aria-pressed="true"],.learning-paths button[aria-pressed="true"]{background:linear-gradient(160deg,var(--surface),var(--accent2));border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.service-overview button:focus-visible,.learning-paths button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:760px){.service-overview,.learning-paths{gap:9px}.service-overview button{min-height:96px;padding:12px 8px;gap:5px;font-size:.76rem}.service-count-line svg{width:17px;height:17px;flex-basis:17px}.learning-paths button{min-height:128px;padding:13px 12px;gap:6px}.learning-paths button>strong{font-size:.86rem;gap:6px}.learning-paths .learning-path-icon{width:17px;height:17px;flex-basis:17px}.learning-paths button>span{font-size:.75rem}.learning-paths [data-topic-count]{font-size:.95rem;padding-top:6px}}
+@media(max-width:360px){.learning-paths{grid-template-columns:1fr}.learning-paths button{min-height:104px}}
+

@@ -132,7 +132,7 @@ document.querySelectorAll('[data-visitor-metrics]').forEach(function(section){
  }
  function accept(d){
   if(!valid(d)||(current&&Date.parse(current.updated_at)>=Date.parse(d.updated_at)))return;
-  finish();current=d;render(1);status.textContent='Google Analytics · Updated '+d.updated_at.slice(0,10)+' (UTC)';
+  finish();current=d;render(1);status.textContent='Google Analytics · Updated '+new Date(d.updated_at).toISOString().slice(0,16).replace('T',' ')+' (UTC)';
   try{localStorage.setItem(cacheKey,JSON.stringify(d));}catch(e){}
   animate();
  }

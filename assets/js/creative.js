@@ -116,6 +116,33 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
   if(!current)status.textContent='Statistics awaiting first successful refresh.';
  });
 });
+// Only public aggregated counts are fetched; analytics credentials remain in Actions.
+document.querySelectorAll('[data-visitor-metrics]').forEach(function(section){
+ var keys=['visitors','page_views','countries'],status=section.querySelector('[data-visitor-status]');
+ var values=keys.map(function(k){return section.querySelector('[data-visitor-value="'+k+'"]');});
+ var cacheKey='portfolio-visitor-metrics-v1',current=null,visible=false,animated=false,frame=0;
+ function valid(d){return d&&d.start_date==='2020-10-14'&&typeof d.updated_at==='string'&&Number.isFinite(Date.parse(d.updated_at))&&keys.every(function(k){return Number.isSafeInteger(d[k])&&d[k]>=0;});}
+ function render(f){if(current)keys.forEach(function(k,i){values[i].textContent=Math.round(current[k]*f).toLocaleString('en-US');});}
+ function finish(){if(frame)cancelAnimationFrame(frame);frame=0;render(1);}
+ function animate(){
+  if(!current||animated||!visible||!motionEnabled()||document.hidden)return;
+  animated=true;var start=performance.now();
+  function step(t){frame=0;if(!visible||!motionEnabled()||document.hidden){finish();return;}var p=Math.min(1,Math.max(0,(t-start)/950));render(.35+.65*(1-Math.pow(1-p,3)));if(p<1)frame=requestAnimationFrame(step);}
+  frame=requestAnimationFrame(step);
+ }
+ function accept(d){
+  if(!valid(d)||(current&&Date.parse(current.updated_at)>=Date.parse(d.updated_at)))return;
+  finish();current=d;render(1);status.textContent='Google Analytics · Updated '+d.updated_at.slice(0,10)+' (UTC)';
+  try{localStorage.setItem(cacheKey,JSON.stringify(d));}catch(e){}
+  animate();
+ }
+ try{accept(JSON.parse(localStorage.getItem(cacheKey)));}catch(e){}
+ if('IntersectionObserver' in window)new IntersectionObserver(function(entries){visible=entries[0].isIntersecting;if(visible)animate();else finish();},{threshold:.15}).observe(section);
+ document.addEventListener('portfolio-motion-change',function(){finish();if(motionEnabled()){animated=false;animate();}});
+ document.addEventListener('visibilitychange',function(){if(document.hidden)finish();else animate();});
+ function load(url){return fetch(url,{credentials:'omit',cache:'no-cache'}).then(function(r){if(!r.ok)throw Error('Snapshot unavailable');return r.json();}).then(accept).catch(function(){});}
+ Promise.all([load(section.dataset.snapshot),load('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/visitor-stats.json')]).then(function(){if(!current)status.textContent='Google Analytics · Statistics unavailable';});
+});
 document.querySelectorAll('[data-research-network]').forEach(function(root){
  var links=Array.from(root.querySelectorAll('[data-network-topic]')),panels=Array.from(root.querySelectorAll('[data-network-panel]'));
  var diagram=root.querySelector('.network-diagram'),svg=diagram&&diagram.querySelector('.network-edges');

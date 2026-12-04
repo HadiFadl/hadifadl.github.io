@@ -186,3 +186,13 @@ html:not([data-motion-effective="on"]) .network-particles,html:not([data-motion-
 .research-impact-note a{font-weight:650}
 .research-impact-scope{margin-top:4px;font-size:.76rem;color:var(--muted)}
 @media(max-width:760px){.research-impact-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.research-impact-card{min-height:90px;padding:12px 8px}}
+
+/* Website reach: compact monochrome footer metrics, using the active theme. */
+.footer-visitor-stats{flex:0 0 100%;min-width:0;border-top:1px solid var(--line);padding-top:16px;text-align:center;color:var(--muted)}
+.footer-visitor-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:620px;margin:0 auto 8px}
+.footer-visitor-stat{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:3px 7px;min-width:0;padding:6px 4px}
+.footer-visitor-stat svg{width:17px;height:17px;flex:0 0 17px;color:var(--muted)}
+.footer-visitor-stat strong{color:var(--ink);font-size:1.2rem;line-height:1.2;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.footer-visitor-stat span{flex:0 0 100%;font-size:.77rem;line-height:1.3}
+.footer-visitor-stats>small{font-size:.69rem}
+@media(max-width:480px){.footer-visitor-grid{gap:4px}.footer-visitor-stat{gap:3px 5px}.footer-visitor-stat strong{font-size:1.02rem}.footer-visitor-stat span{font-size:.69rem}.footer-visitor-stat svg{width:14px;height:14px;flex-basis:14px}}

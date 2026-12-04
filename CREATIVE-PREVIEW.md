@@ -1,0 +1,22 @@
+# Creative redesign preview
+
+This branch contains the first three design phases. It does not deploy to GitHub Pages.
+
+- Homepage: animated network hero with pause/resume, existing portrait and social links, asymmetric Bento navigation, scroll-triggered count-up metrics, numbered sections, existing news and publication feeds.
+- Site-wide: floating desktop navigation, theme-aware headers, card effects, scroll reveal, expandable abstract transitions and footer styling.
+- Interactive: research topic network with related posts selected from real Jekyll metadata, animated timeline milestones (existing carousel retained), project-image preview links using the existing dialog.
+
+No dependencies added. The existing data, posts, navigation, image thumbnail pipeline and profile links remain intact. The graph topic relationships are editorial associations, not a bibliometric or citation graph. All graph panels remain readable without JS. Reduced-motion preferences disable nonessential motion.
+
+## Preview locally
+
+From a clean clone:
+
+    git switch creative-redesign
+    bundle install
+    bundle exec jekyll serve
+
+Open http://localhost:4000/. Do not change the production Pages source.
+
+## Phase 4 (pending)
+Run the existing CI browser suite and check desktop/mobile layouts, both themes, graph navigation and deep links, motion controls, keyboard focus, reduced motion, page size and performance. Review creative design with owner before merging. The existing CI may run automatically; that is not a substitute for visual review.

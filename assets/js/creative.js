@@ -77,6 +77,45 @@ if('IntersectionObserver' in window){
  }
  document.addEventListener('portfolio-motion-change',initMotion);initMotion();
 }
+// OpenAlex snapshots are public counts only; the API key never enters the browser.
+document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
+ var keys=['citations','h_index','i10_index','coauthors'],status=section.querySelector('[data-openalex-status]');
+ var cacheKey='portfolio-openalex-A5022962261-v1',current=null,visible=false,frame=0,animated=false;
+ var values=keys.map(function(k){return section.querySelector('[data-openalex-value="'+k+'"]');});
+ function valid(data){return data&&data.author_id==='A5022962261'&&typeof data.updated_at==='string'&&Number.isFinite(Date.parse(data.updated_at))&&keys.every(function(k){return Number.isSafeInteger(data[k])&&data[k]>=0;});}
+ function render(fraction){
+  if(!current)return;
+  keys.forEach(function(k,i){values[i].textContent=Math.round(current[k]*fraction).toLocaleString('en-US');});
+ }
+ function finish(){if(frame)cancelAnimationFrame(frame);frame=0;render(1);}
+ function animate(){
+  if(!current||animated||!visible||!motionEnabled()||document.hidden)return;
+  animated=true;var start=performance.now();
+  function step(t){
+   frame=0;if(!motionEnabled()||!visible||document.hidden){finish();return;}
+   var p=Math.min(1,Math.max(0,(t-start)/950));render(.35+.65*(1-Math.pow(1-p,3)));
+   if(p<1)frame=requestAnimationFrame(step);else render(1);
+  }
+  frame=requestAnimationFrame(step);
+ }
+ function accept(data){
+  if(!valid(data)||(current&&Date.parse(current.updated_at)>=Date.parse(data.updated_at)))return false;
+  finish();current=data;render(1);
+  status.textContent='Updated '+data.updated_at.slice(0,10)+' (UTC)';
+  try{localStorage.setItem(cacheKey,JSON.stringify(data));}catch(e){}
+  animate();return true;
+ }
+ try{accept(JSON.parse(localStorage.getItem(cacheKey)));}catch(e){}
+ if('IntersectionObserver' in window){
+  new IntersectionObserver(function(entries){visible=entries[0].isIntersecting;if(visible)animate();else finish();},{threshold:.15}).observe(section);
+ }
+ document.addEventListener('portfolio-motion-change',function(){finish();if(motionEnabled()){animated=false;animate();}});
+ document.addEventListener('visibilitychange',function(){if(document.hidden)finish();else animate();});
+ function load(url){return fetch(url,{credentials:'omit',cache:'no-cache'}).then(function(r){if(!r.ok)throw Error('Snapshot unavailable');return r.json();}).then(accept).catch(function(){return false;});}
+ Promise.all([load(section.dataset.snapshot),load('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/openalex-metrics.json')]).then(function(){
+  if(!current)status.textContent='Statistics awaiting first successful refresh.';
+ });
+});
 document.querySelectorAll('[data-research-network]').forEach(function(root){
  var links=Array.from(root.querySelectorAll('[data-network-topic]')),panels=Array.from(root.querySelectorAll('[data-network-panel]'));
  var diagram=root.querySelector('.network-diagram'),svg=diagram&&diagram.querySelector('.network-edges');

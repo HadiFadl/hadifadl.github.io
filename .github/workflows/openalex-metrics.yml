@@ -1,0 +1,37 @@
+name: Refresh OpenAlex metrics
+on:
+  schedule:
+    - cron: '41 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/openalex-metrics.yml'
+      - '.github/scripts/refresh-openalex-metrics.py'
+permissions:
+  contents: write
+concurrency:
+  group: openalex-metrics-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - name: Refresh public snapshot
+        env:
+          OPENALEX_API: ${{ secrets.OPENALEX_API }}
+        run: python3 .github/scripts/refresh-openalex-metrics.py
+      - name: Save snapshot
+        run: |
+          git add assets/data/openalex-metrics.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh OpenAlex research metrics"
+          git pull --rebase origin master
+          git push origin HEAD:master

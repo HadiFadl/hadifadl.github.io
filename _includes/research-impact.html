@@ -1,0 +1,25 @@
+<section class="research-impact" data-openalex-metrics data-snapshot="{{ '/assets/data/openalex-metrics.json' | relative_url }}" aria-labelledby="research-impact-title">
+  <h2 id="research-impact-title">Research impact</h2>
+  <div class="research-impact-grid">
+    {% assign metric_keys = 'citations|h_index|i10_index|coauthors' | split: '|' %}
+    {% assign metric_labels = 'Citations|h-index|i10-index|Co-authors' | split: '|' %}
+    {% for key in metric_keys %}
+    <div class="research-impact-card">
+      <div class="experience-metric-value">
+        <svg class="experience-metric-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          {% case key %}
+          {% when 'citations' %}<path d="M3 5h7v7H6c0 3-1 5-3 6M14 5h7v7h-4c0 3-1 5-3 6"/>
+          {% when 'h_index' %}<path d="M3 3v18h18M7 17v-5m5 5V8m5 9V5"/>
+          {% when 'i10_index' %}<path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v15h-4a5 5 0 0 0-5 2 5 5 0 0 0-5-2H3z"/>
+          {% when 'coauthors' %}<circle cx="9" cy="7" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5v2"/>
+          {% endcase %}
+        </svg>
+        <strong data-openalex-value="{{ key }}">—</strong>
+      </div>
+      <span class="experience-metric-label">{{ metric_labels[forloop.index0] }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  <p class="research-impact-note"><a href="https://openalex.org/A5022962261">OpenAlex profile ↗</a><span data-openalex-status role="status">Statistics awaiting first successful refresh.</span></p>
+  <p class="research-impact-scope">Co-authors are distinct indexed author IDs, excluding this profile. Publication filters below reflect this website's own records.</p>
+</section>

@@ -1,0 +1,34 @@
+<section class="creative-network" id="research-network" aria-labelledby="research-network-title">
+  <div class="creative-section-heading"><div><span class="eyebrow">Connected knowledge</span><h2 id="research-network-title">Explore research &amp; expertise</h2></div></div>
+  <p class="network-intro">Select a topic to discover connections between my research and technical writing.</p>
+  {% assign topics = 'quality|context|ai|engineering|graph|bigdata|sql' | split: '|' %}
+  {% assign names = 'Data Quality|Context Awareness|Artificial Intelligence|Data Engineering|Knowledge Graphs|Big Data|SQL & ETL' | split: '|' %}
+  {% assign descriptions = 'Data quality assessment, cleaning and evaluation.|Context-aware assessment and context representation.|AI-assisted assessment, large language models and agentic AI.|Data integration, pipelines and practical data processing.|Graph databases, semantic relationships and knowledge representation.|Data management and quality in large-scale environments.|SQL Server, integration services and ETL development.' | split: '|' %}
+  {% assign keyword_sets = 'data quality~data cleaning|context-aware~context awareness~context aware|artificial intelligence~agentic~llm~large language model~machine learning|data engineering~data integration~etl|knowledge graph~graph database~neo4j~rdf|big data|sql server~ssis~etl' | split: '|' %}
+  <div class="network-layout" data-research-network>
+    <div class="network-diagram" aria-label="Research topic navigation">
+      <svg class="network-edges" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true">
+        <path data-edge="context" d="M300 150L100 50"/><path data-edge="ai" d="M300 150L500 50"/><path data-edge="engineering" d="M300 150L100 150"/><path data-edge="graph" d="M300 150L500 150"/><path data-edge="bigdata" d="M300 150L100 250"/><path data-edge="sql" d="M300 150L500 250"/>
+        <path class="network-secondary-edge" d="M100 50V250M500 50V250M100 250H500"/>
+      </svg>
+      {% for topic in topics %}<a class="network-node node-{{ topic }}" href="#network-topic-{{ topic }}" data-network-topic="{{ topic }}"><span class="node-dot" aria-hidden="true"></span>{{ names[forloop.index0] | escape }}</a>{% endfor %}
+    </div>
+    <div class="network-panels">
+      {% assign library = site.posts | where: 'type', 'publication' | sort: 'academic_sort' | reverse %}
+      {% assign writing = site.posts | where: 'type', 'article' %}
+      {% for topic in topics %}
+      {% assign words = keyword_sets[forloop.index0] | split: '~' %}
+      <section id="network-topic-{{ topic }}" class="network-topic-panel" data-network-panel="{{ topic }}" tabindex="-1">
+        <span class="eyebrow">Selected topic</span><h3>{{ names[forloop.index0] | escape }}</h3><p>{{ descriptions[forloop.index0] | escape }}</p>
+        {% for group in (1..2) %}
+          {% if group == 1 %}{% assign records = library %}{% assign group_title = 'Research works' %}{% else %}{% assign records = writing %}{% assign group_title = 'Technical articles' %}{% endif %}
+          {% assign matched = 0 %}
+          {% capture links %}{% for record in records %}{% assign tags_text = record.tags | join: ' ' %}{% assign topics_text = record.topics | join: ' ' %}{% assign searchable = record.title | append: ' ' | append: tags_text | append: ' ' | append: topics_text | downcase %}{% assign is_match = false %}{% for word in words %}{% if searchable contains word %}{% assign is_match = true %}{% break %}{% endif %}{% endfor %}{% if is_match %}<li><a href="{{ record.url | relative_url }}">{{ record.title | escape }} <span aria-hidden="true">↗</span></a></li>{% assign matched = matched | plus: 1 %}{% if matched == 2 %}{% break %}{% endif %}{% endif %}{% endfor %}{% endcapture %}
+          {% if matched > 0 %}<h4>{{ group_title }}</h4><ul>{{ links }}</ul>{% endif %}
+        {% endfor %}
+        <div class="network-links"><a href="{{ '/research/' | relative_url }}">All publications →</a><a href="{{ '/articles/' | relative_url }}">All articles →</a></div>
+      </section>
+      {% endfor %}
+    </div>
+  </div>
+</section>

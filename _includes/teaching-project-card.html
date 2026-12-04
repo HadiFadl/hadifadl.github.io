@@ -4,6 +4,7 @@
   <a class="teaching-screenshot" href="{{ project.url | escape }}">
     <img decoding="async" src="{% include thumbnail-url.html image=project.image size=800 %}" data-original-image="{{ project.image | relative_url | escape }}" alt="{{ project.image_alt | escape }}" loading="lazy" width="800" height="450">
   </a>
+  <div class="creative-preview-row"><a class="creative-text-link" href="{% assign image_prefix = project.image | slice: 0, 1 %}{% if image_prefix == '/' %}{{ project.image | relative_url | escape }}{% else %}{{ project.image | escape }}{% endif %}" data-certificate data-preview-type="Project image" data-certificate-title="{{ project.title | escape }}">Preview project image ↗</a></div>
   {% endif %}
   <div class="teaching-project-body">
     <div class="teaching-card-meta"><span class="eyebrow">{{ project.kind | escape }}</span></div>

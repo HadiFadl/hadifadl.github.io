@@ -114,3 +114,8 @@ html:not([data-motion-effective="on"]),html:not([data-motion-effective="on"]) *,
 html:not([data-motion-effective="on"]) .pillar:hover,html:not([data-motion-effective="on"]) .preview-pillars .pillar:hover img,html:not([data-motion-effective="on"]) .preview-pillars .pillar:hover:after,html:not([data-motion-effective="on"]) .teaching-screenshot:hover img,html:not([data-motion-effective="on"]) .home-news-row:hover .news-symbol{transform:none}
 html:not([data-motion-effective="on"]) .preview-pillars .pillar:hover b{translate:none}
 html:not([data-motion-effective="on"]) .career-timeline:after{transform:scaleY(1)}
+
+/* Filter cards share the homepage's subtle reveal, count-up and hover treatment. */
+.service-overview button,.learning-paths button{transition:box-shadow .22s,border-color .22s,background .22s}
+.service-overview button:hover,.learning-paths button:hover{box-shadow:0 10px 25px var(--creative-glow)}
+.learning-paths [data-topic-count]{font-variant-numeric:tabular-nums}

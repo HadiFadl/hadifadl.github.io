@@ -157,6 +157,22 @@ const assert = require('node:assert/strict');
  await page.locator('.nav-dropdown-research summary').click();assert.equal(await count('.nav-dropdown-menu a:visible'),3);await page.locator('.nav-dropdown-menu a[href="/academic-service/"]').click();await page.waitForURL(base+'/academic-service/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile academic service overflow');await go('/research/#academic-service');await page.waitForURL(base+'/academic-service/#academic-service');await page.goto(base+'/research/#conference-participation');await page.waitForURL(base+'/conference-participation/#conference-participation');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile conference participation overflow');
  await go('/articles/');assert.equal(await count('.nav-dropdown-writing summary.nav-active'),1);await page.locator('.nav-dropdown-writing summary').click();await page.waitForFunction(()=>{const r=document.querySelector('.nav-dropdown-writing .nav-dropdown-menu').getBoundingClientRect();return r.left>=0&&r.right<=document.documentElement.clientWidth+1});await page.locator('.nav-dropdown-writing a[href="/series/"]').click();await page.waitForURL(base+'/series/');assert.equal(await count('.nav-dropdown-writing summary.nav-active'),1);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile series overflow');await go('/certification/');await achievementMenu.locator('summary').click();assert.equal(await achievementMenu.locator('.nav-dropdown-menu a:visible').count(),3);await page.waitForFunction(()=>{const r=document.querySelector('.nav-dropdown-achievements .nav-dropdown-menu').getBoundingClientRect();return r.left>=0&&r.right<=document.documentElement.clientWidth+1});await achievementMenu.locator('a[href="/workshops/"]').click();await page.waitForURL(base+'/workshops/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile workshops overflow');await go('/awards/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile awards overflow');
  await go('/articles/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile article overflow');
+ // Motion remains opt-in, and filter counters retain their original values and labels.
+ await page.setViewportSize({width:1280,height:900});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ for(const [path,selector] of [['/research/','.publication-overview button strong'],['/academic-service/','[data-service-count]'],['/articles/','[data-topic-count]']]){
+  await go(path);
+  const numbers=page.locator(selector),original=await numbers.allTextContents();
+  assert.ok(original.length>0&&original.every(s=>/^\s*\d+/.test(s)));
+  assert.equal(await page.locator('#motion-preference').inputValue(),'off');
+  await page.locator('#motion-preference').selectOption('on');
+  assert.equal(await page.locator('html').getAttribute('data-motion-effective'),'on');
+  await numbers.first().scrollIntoViewIfNeeded();
+  await page.waitForFunction(s=>!!document.querySelector(s).closest('button').classList.contains('creative-reveal'),selector);
+  await page.locator('#motion-preference').selectOption('off');
+  assert.deepEqual(await numbers.allTextContents(),original);
+  assert.equal(await page.locator('html').getAttribute('data-motion-effective'),'off');
+ }
  assert.deepEqual(errors,[]);console.log('Browser checks passed:',{metrics,pubs,filtered,service,articles});
  await browser.close();
 })().catch(e=>{console.error(e);process.exit(1)});

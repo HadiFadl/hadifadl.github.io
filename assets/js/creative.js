@@ -47,22 +47,26 @@ if(canvas&&toggle&&canvas.getContext){
  }
 }
 if('IntersectionObserver' in window){
- var revealTargets=Array.from(document.querySelectorAll('.hero-copy,.preview-pillars .pillar,.creative-section-heading,.page-head,.home-news-row,.side-panel,.teaching-project,.credential,.endorsement-card,.academic-recommendation-card,.career-point'));
+ var revealTargets=Array.from(document.querySelectorAll('.hero-copy,.preview-pillars .pillar,.creative-section-heading,.page-head,.home-news-row,.side-panel,.teaching-project,.credential,.endorsement-card,.academic-recommendation-card,.career-point,.service-overview button,.learning-paths button'));
  var timelineTargets=Array.from(document.querySelectorAll('.career-timeline'));
- var counterTargets=Array.from(document.querySelectorAll('.portfolio-stats strong')).map(function(el){return{el:el,value:Number(el.textContent.trim())};});
+ // The earlier deferred portfolio script has already populated filter counts.
+ var counterTargets=Array.from(document.querySelectorAll('.portfolio-stats strong,.service-overview button strong,[data-topic-count]')).map(function(el){
+  var original=el.textContent,parts=original.match(/^\s*(\d+)(\s.*)?$/);
+  return{el:el,original:original,value:parts?Number(parts[1]):NaN,suffix:parts?(parts[2]||''):''};
+ });
  var observers=[],generation=0;
  function initMotion(){
   generation++;var run=generation;
   observers.forEach(function(o){o.disconnect();});observers=[];
   revealTargets.forEach(function(el){el.classList.remove('creative-reveal');});
   timelineTargets.forEach(function(el){el.classList.remove('is-traced');});
-  counterTargets.forEach(function(item){if(Number.isInteger(item.value))item.el.textContent=String(item.value);});
+  counterTargets.forEach(function(item){if(Number.isInteger(item.value))item.el.textContent=item.original;});
   if(!motionEnabled())return;
   var reveal=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting||run!==generation)return;e.target.classList.add('creative-reveal');reveal.unobserve(e.target);});},{threshold:.10});
   revealTargets.forEach(function(el,i){el.style.setProperty('--reveal-delay',Math.min(120,(i%3)*40)+'ms');reveal.observe(el);});
   var timelines=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting&&run===generation){e.target.classList.add('is-traced');timelines.unobserve(e.target);}});},{threshold:.12});
   timelineTargets.forEach(function(el){timelines.observe(el);});
-  var counters=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting||run!==generation)return;var el=e.target;counters.unobserve(el);var item=counterTargets.find(function(t){return t.el===el;}),value=item&&item.value;if(!Number.isInteger(value)||value<2)return;var anchor=el.closest('a');if(anchor){var label=anchor.querySelector('span');anchor.setAttribute('aria-label',value+' '+(label?label.textContent.trim():''));}var start=performance.now();function step(t){if(run!==generation||!motionEnabled())return;var p=Math.max(0,Math.min(1,(t-start)/950));el.textContent=String(Math.max(1,Math.round(value*(.35+.65*(1-Math.pow(1-p,3))))));if(p<1)requestAnimationFrame(step);else el.textContent=String(value);}requestAnimationFrame(step);});},{threshold:.5});
+  var counters=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting||run!==generation)return;var el=e.target;counters.unobserve(el);var item=counterTargets.find(function(t){return t.el===el;}),value=item&&item.value;if(!Number.isInteger(value)||value<2)return;var control=el.closest('button,a');if(control&&!control.hasAttribute('aria-label')){control.setAttribute('aria-label',control.innerText.replace(/\s+/g,' ').trim());}var start=performance.now();function step(t){if(run!==generation||!motionEnabled())return;var p=Math.max(0,Math.min(1,(t-start)/950));el.textContent=String(Math.max(1,Math.round(value*(.35+.65*(1-Math.pow(1-p,3))))))+item.suffix;if(p<1)requestAnimationFrame(step);else el.textContent=item.original;}requestAnimationFrame(step);});},{threshold:.5});
   counterTargets.forEach(function(item){counters.observe(item.el);});observers=[reveal,timelines,counters];
  }
  document.addEventListener('portfolio-motion-change',initMotion);initMotion();

@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 (async () => {
  require('./site-integrity.cjs').checkSite();
  const browser = await chromium.launch({headless:true});
- const context = await browser.newContext({viewport:{width:1280,height:900},permissions:['clipboard-read','clipboard-write']});
+ const context = await browser.newContext({viewport:{width:1280,height:900},permissions:['clipboard-read','clipboard-write'],reducedMotion:'reduce'});
  await context.route('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/stackexchange-flair.json',route=>route.fulfill({json:{reputation:12345,gold:12,silver:34,bronze:56,display_name:'Hadi'},headers:{'access-control-allow-origin':'*'}}));
  const page = await context.newPage();
  const errors = [];
@@ -12,6 +12,17 @@ const assert = require('node:assert/strict');
  async function go(path){await page.goto(base+path,{waitUntil:'domcontentloaded'}); await page.waitForFunction(()=>document.readyState==='complete');}
  async function count(selector){return page.locator(selector).count();}
  await go('/');
+ assert.equal(await page.locator('#motion-preference').inputValue(),'system');
+ assert.equal(await page.locator('html').getAttribute('data-motion-effective'),'off');
+ await page.locator('#motion-preference').selectOption('off');
+ const footer=page.locator('.footer-icon-links a');
+ assert.deepEqual(await footer.evaluateAll(as=>as.map(a=>a.getAttribute('aria-label'))),['Google Scholar','DBLP','Scopus','ORCID','LinkedIn','GitHub','Stack Overflow','RSS feed']);
+ assert.equal(await count('.footer-icon-links a svg.footer-icon'),8);
+ assert.ok(await footer.evaluateAll(as=>as.every(a=>a.title===a.getAttribute('aria-label')&&a.querySelector('svg').getAttribute('aria-hidden')==='true'&&a.textContent.trim()==='')));
+ const footerColor=await footer.first().evaluate(a=>getComputedStyle(a).color);
+ await page.locator('#theme').click();
+ assert.notEqual(await footer.first().evaluate(a=>getComputedStyle(a).color),footerColor);
+ await page.locator('#theme').click();
  const metrics=await page.locator('.portfolio-stats strong').allTextContents();assert.equal(metrics.length,4);metrics.forEach(n=>assert.ok(Number(n)>0));assert.equal(await count('.portfolio-stats .stat-value'),4);assert.equal(await count('.portfolio-stats .stat-icon[aria-hidden="true"]'),4);assert.equal(new Set(await page.locator('.portfolio-stats .stat-icon').evaluateAll(icons=>icons.map(i=>getComputedStyle(i).color))).size,4);assert.equal(await count('.portfolio-stats > a'),5);const flair=page.locator('.portfolio-stats a.stat-flair');assert.equal(await flair.getAttribute('href'),'https://stackexchange.com/users/9455902');const custom=flair.locator('.stack-flair-custom');await custom.waitFor();assert.ok(await custom.evaluate(i=>{const r=i.getBoundingClientRect();return Math.abs(r.width-208)<1&&Math.abs(r.height-58)<1&&getComputedStyle(i).borderRadius===getComputedStyle(document.documentElement).getPropertyValue('--radius').trim()}));assert.equal(await custom.locator('[data-stack-name]').textContent(),'Hadi');assert.equal(await custom.locator('[data-stack-reputation]').textContent(),'12,345');assert.deepEqual(await custom.locator('.stack-badge').allTextContents(),['12','34','56']);assert.equal(await custom.locator('.stack-flair-avatar').evaluate(i=>getComputedStyle(i).borderRadius),'8px');assert.deepEqual(await custom.locator('.stack-flair-sites img').evaluateAll(i=>i.map(x=>x.alt)),['Stack Overflow','Database Administrators Stack Exchange']);const lightFlairColor=await custom.evaluate(i=>getComputedStyle(i).backgroundColor);await page.locator('#theme').click();assert.notEqual(await custom.evaluate(i=>getComputedStyle(i).backgroundColor),lightFlairColor);await page.locator('#theme').click();assert.equal(await custom.evaluate(i=>getComputedStyle(i).backgroundColor),lightFlairColor);assert.equal(await flair.locator('.stack-flair-image:visible').count(),0);
  assert.equal(await count('.main-column .homepage-news'),1);assert.equal(await count('.homepage-news .entry .excerpt'),0);assert.equal(await count('.sidebar .side-panel:nth-child(2) .series-shortcut a.button[href="/series/"]'),1);assert.equal(await count('.main-column h2:text-is("Academic service")'),0);assert.deepEqual(await page.locator('.sidebar .side-panel h2').allTextContents(),['Recent publications','Featured articles','Research & expertise']);assert.equal(await count('.main-column h2:text-is("Featured articles")'),0);assert.equal(await count('.sidebar .side-panel:nth-child(2) [data-type="article"]'),3);assert.equal(await count('.sidebar .side-panel:first-child [data-type="publication"]'),3);const recentTitles=await page.locator('.sidebar .side-panel:first-child [data-entry]').evaluateAll(entries=>entries.map(e=>e.dataset.title));
  assert.equal(await count('.preview-pillars .pillar'),4);assert.equal(await count('.pillar-teaching img[data-original-image="/assets/img/avatar-sql2.jpg"]'),1);assert.equal(await count('.home-news-row'),13);assert.equal(await count('.hero-profile-icons a'),9);assert.deepEqual(await page.locator('.hero-profile-icons a').evaluateAll(links=>links.map(a=>a.getAttribute('aria-label'))),['Google Scholar','DBLP','Scopus','ORCID','LinkedIn','GitHub','Stack Overflow','ResearchGate','Medium']);assert.equal(await count('.hero-actions a'),2);for(const a of await page.locator('.hero-profile-icons a').all()){assert.equal(await a.getAttribute('title'),await a.getAttribute('aria-label'));assert.match(await a.getAttribute('href'),/^https:\/\//);assert.ok(await a.evaluate(e=>{const r=e.getBoundingClientRect();return r.width===44&&r.height===44;}));await a.locator('img').evaluate(i=>i.decode());}
@@ -157,7 +168,7 @@ const assert = require('node:assert/strict');
  await page.locator('.nav-dropdown-research summary').click();assert.equal(await count('.nav-dropdown-menu a:visible'),3);await page.locator('.nav-dropdown-menu a[href="/academic-service/"]').click();await page.waitForURL(base+'/academic-service/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile academic service overflow');await go('/research/#academic-service');await page.waitForURL(base+'/academic-service/#academic-service');await page.goto(base+'/research/#conference-participation');await page.waitForURL(base+'/conference-participation/#conference-participation');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile conference participation overflow');
  await go('/articles/');assert.equal(await count('.nav-dropdown-writing summary.nav-active'),1);await page.locator('.nav-dropdown-writing summary').click();await page.waitForFunction(()=>{const r=document.querySelector('.nav-dropdown-writing .nav-dropdown-menu').getBoundingClientRect();return r.left>=0&&r.right<=document.documentElement.clientWidth+1});await page.locator('.nav-dropdown-writing a[href="/series/"]').click();await page.waitForURL(base+'/series/');assert.equal(await count('.nav-dropdown-writing summary.nav-active'),1);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile series overflow');await go('/certification/');await achievementMenu.locator('summary').click();assert.equal(await achievementMenu.locator('.nav-dropdown-menu a:visible').count(),3);await page.waitForFunction(()=>{const r=document.querySelector('.nav-dropdown-achievements .nav-dropdown-menu').getBoundingClientRect();return r.left>=0&&r.right<=document.documentElement.clientWidth+1});await achievementMenu.locator('a[href="/workshops/"]').click();await page.waitForURL(base+'/workshops/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile workshops overflow');await go('/awards/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile awards overflow');
  await go('/articles/');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile article overflow');
- // Motion remains opt-in, and filter counters retain their original values and labels.
+ // Saved motion preferences persist, and filter counters retain their original values and labels.
  await page.setViewportSize({width:1280,height:900});
  await page.emulateMedia({reducedMotion:'reduce'});
  for(const [path,selector] of [['/research/','.publication-overview button strong'],['/academic-service/','[data-service-count]'],['/articles/','[data-topic-count]']]){
@@ -174,6 +185,30 @@ const assert = require('node:assert/strict');
   assert.deepEqual(await numbers.allTextContents(),original);
   assert.equal(await page.locator('html').getAttribute('data-motion-effective'),'off');
  }
+ // Test the network's visibility-aware animation and System preference.
+ await go('/');
+ const graph=page.locator('[data-research-network]');
+ await page.locator('#motion-preference').selectOption('system');
+ assert.equal(await page.locator('html').getAttribute('data-motion-effective'),'off');
+ await graph.locator('.network-diagram').scrollIntoViewIfNeeded();
+ assert.equal(await count('.network-motion-active'),0);
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await page.waitForFunction(()=>document.documentElement.dataset.motionEffective==='on'&&document.querySelector('[data-research-network]').classList.contains('network-motion-active'));
+ assert.equal(await count('.network-particle'),6);
+ await page.waitForFunction(()=>document.querySelector('.network-particle').hasAttribute('cx'));
+ const firstX=await page.locator('.network-particle').first().getAttribute('cx');
+ await page.waitForFunction(x=>document.querySelector('.network-particle').getAttribute('cx')!==x,firstX);
+ await graph.locator('[data-network-topic="ai"]').click();
+ assert.equal(await graph.locator('[data-network-topic="ai"]').getAttribute('aria-current'),'true');
+ assert.equal(await count('.network-edges [data-edge].is-active'),1);
+ assert.equal(await count('[data-network-panel]:visible'),1);
+ await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+ await page.waitForFunction(()=>!document.querySelector('[data-research-network]').classList.contains('network-motion-active'));
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await page.waitForFunction(()=>document.documentElement.dataset.motionEffective==='off');
+ assert.equal(await count('.network-particles:visible'),0);
+ await page.reload();
+ assert.equal(await page.locator('#motion-preference').inputValue(),'system');
  assert.deepEqual(errors,[]);console.log('Browser checks passed:',{metrics,pubs,filtered,service,articles});
  await browser.close();
 })().catch(e=>{console.error(e);process.exit(1)});

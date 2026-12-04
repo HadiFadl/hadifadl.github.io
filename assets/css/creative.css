@@ -110,7 +110,7 @@ body[data-page^="/awards"] .page-head:after,body[data-page^="/certification"] .p
 .nav-tools{align-items:center;flex-shrink:0}
 @media(max-width:600px){.motion-setting>span{display:none}.motion-setting select{max-width:72px}.nav-tools{gap:4px}.nav-shell{column-gap:6px}}
 @media(max-width:420px){.nav-tools{flex-wrap:wrap;justify-content:flex-end}.nav-shell{flex-wrap:wrap}}
-/* Motion is opt-in. Preserve structural transforms for layouts and controls. */
+/* System preference by default; preserve structural transforms when motion is off. */
 html:not([data-motion-effective="on"]),html:not([data-motion-effective="on"]) *,html:not([data-motion-effective="on"]) *::before,html:not([data-motion-effective="on"]) *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 html:not([data-motion-effective="on"]) .pillar:hover,html:not([data-motion-effective="on"]) .preview-pillars .pillar:hover img,html:not([data-motion-effective="on"]) .preview-pillars .pillar:hover:after,html:not([data-motion-effective="on"]) .teaching-screenshot:hover img,html:not([data-motion-effective="on"]) .home-news-row:hover .news-symbol{transform:none}
 html:not([data-motion-effective="on"]) .preview-pillars .pillar:hover b{translate:none}
@@ -133,3 +133,30 @@ html:not([data-motion-effective="on"]) .career-timeline:after{transform:scaleY(1
 @media(max-width:760px){.service-overview,.learning-paths{gap:9px}.service-overview button{min-height:96px;padding:12px 8px;gap:5px;font-size:.76rem}.service-count-line svg{width:17px;height:17px;flex-basis:17px}.learning-paths button{min-height:128px;padding:13px 12px;gap:6px}.learning-paths button>strong{font-size:.86rem;gap:6px}.learning-paths .learning-path-icon{width:17px;height:17px;flex-basis:17px}.learning-paths button>span{font-size:.75rem}.learning-paths [data-topic-count]{font-size:.95rem;padding-top:6px}}
 @media(max-width:360px){.learning-paths{grid-template-columns:1fr}.learning-paths button{min-height:104px}}
 
+
+/* Knowledge graph: static navigation remains usable with reduced motion. */
+.network-edges{pointer-events:none}
+.network-edges path[data-edge]{transition:opacity .25s,stroke-width .25s}
+.network-edges path[data-edge]:not(.is-active){opacity:.20}
+.network-edges .network-trace{stroke:var(--accent);stroke-width:2.2;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.network-particles{display:none;pointer-events:none}
+.network-particle{fill:var(--accent);opacity:0;filter:drop-shadow(0 0 3px var(--accent))}
+.network-particle.is-active{opacity:.95}
+.network-motion-active .network-particles{display:block}
+.network-node.is-preview{border-color:var(--accent);background:var(--accent2)}
+.network-node:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.network-intro-played .network-trace{animation:network-draw .85s ease-out var(--trace-delay,0ms) both}
+.network-intro-played .network-node{animation:network-node-arrive .5s ease-out var(--node-delay,0ms) both}
+.network-intro-played:not(.network-motion-active) .network-trace,.network-intro-played:not(.network-motion-active) .network-node{animation-play-state:paused}
+.network-motion-active .node-quality .node-dot{animation:network-pulse 2.8s ease-in-out infinite}
+@keyframes network-draw{0%{stroke-dashoffset:1;opacity:0}15%{opacity:.8}75%{stroke-dashoffset:0;opacity:.8}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes network-node-arrive{from{opacity:.55;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+@keyframes network-pulse{0%,100%{box-shadow:0 0 0 0 var(--creative-glow)}50%{box-shadow:0 0 0 8px var(--creative-glow)}}
+html:not([data-motion-effective="on"]) .network-particles,html:not([data-motion-effective="on"]) .network-traces{display:none}
+/* Monochrome footer profile icons: use the same neutral text color in each theme. */
+.footer-inner{align-items:center}
+.footer-links.footer-icon-links{align-items:center;justify-content:center;gap:7px;max-width:100%}
+.footer-icon-links a{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;color:var(--muted);border:1px solid var(--line);border-radius:10px;background:var(--surface);transition:color .2s,background .2s,border-color .2s;text-decoration:none}
+.footer-icon-links a:hover,.footer-icon-links a:focus-visible{color:var(--ink);background:var(--surface2);border-color:var(--muted);text-decoration:none}
+.footer-icon-links .footer-icon{display:block;width:19px;height:19px;flex-shrink:0}
+@media(max-width:760px){.footer-inner{align-items:flex-start;gap:15px}.footer-links.footer-icon-links{justify-content:flex-start;gap:6px}.footer-icon-links a{width:35px;height:35px;flex-basis:35px}.footer-icon-links .footer-icon{width:18px;height:18px}}

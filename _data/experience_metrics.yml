@@ -9,6 +9,11 @@
   start_month: 9
   since: Since September 2021
   tone: blue
+- id: research
+  label: Years of research
+  start_year: 2017
+  since: Since 2017
+  tone: purple
 - id: writing
   label: Years of technical writing
   start_year: 2017

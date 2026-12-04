@@ -188,6 +188,8 @@ html:not([data-motion-effective="on"]) .network-particles,html:not([data-motion-
 .research-impact-card strong{font-size:clamp(1.25rem,2.2vw,1.75rem);letter-spacing:-.035em;line-height:1.15;font-variant-numeric:tabular-nums;color:var(--accent)}
 .research-impact-card .experience-metric-label{font-size:.76rem;color:var(--muted);font-weight:600}
 .research-impact-note{margin-top:8px;font-size:.72rem;color:var(--muted)}
+.research-impact-note.research-impact-provisional{color:#b42318}
+html[data-theme=dark] .research-impact-note.research-impact-provisional{color:#fca5a5}
 .research-impact-scope{margin-top:2px;font-size:.72rem;color:var(--muted)}
 @media(max-width:480px){.research-impact{padding:12px}.research-impact-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:0}.research-impact-card{padding:8px 5px}.research-impact-card:nth-child(3){border-left:0}.research-impact-card:nth-child(n+3){border-top:1px solid var(--line)}}
 

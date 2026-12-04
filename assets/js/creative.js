@@ -101,7 +101,7 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
  function accept(data){
   if(!valid(data)||(current&&Date.parse(current.updated_at)>=Date.parse(data.updated_at)))return false;
   finish();current=data;render(1);
-  status.textContent='Updated '+data.updated_at.slice(0,10)+' (UTC)';
+  status.textContent='Updated '+new Date(data.updated_at).toISOString().slice(0,16).replace('T',' ')+' (UTC)';
   try{localStorage.setItem(cacheKey,JSON.stringify(data));}catch(e){}
   animate();return true;
  }

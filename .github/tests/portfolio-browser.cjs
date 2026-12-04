@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
  require('./site-integrity.cjs').checkSite();
  const browser = await chromium.launch({headless:true});
  const context = await browser.newContext({viewport:{width:1280,height:900},permissions:['clipboard-read','clipboard-write'],reducedMotion:'reduce'});
- await context.route('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/openalex-metrics.json',route=>route.fulfill({json:{author_id:'A5022962261',citations:123,h_index:7,i10_index:4,coauthors:12,updated_at:'2026-12-04T04:41:00+00:00'},headers:{'access-control-allow-origin':'*'}}));
+ await context.route('**/assets/data/openalex-metrics.json',route=>route.fulfill({json:{author_id:'A5022962261',citations:123,h_index:7,i10_index:4,coauthors:12,updated_at:'2026-12-04T04:41:00+00:00'},headers:{'access-control-allow-origin':'*'}}));
  await context.route('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/stackexchange-flair.json',route=>route.fulfill({json:{reputation:12345,gold:12,silver:34,bronze:56,display_name:'Hadi'},headers:{'access-control-allow-origin':'*'}}));
  const page = await context.newPage();
  const errors = [];

@@ -161,21 +161,27 @@ html:not([data-motion-effective="on"]) .network-particles,html:not([data-motion-
 .footer-icon-links .footer-icon{display:block;width:19px;height:19px;flex-shrink:0}
 @media(max-width:760px){.footer-inner{align-items:flex-start;gap:15px}.footer-links.footer-icon-links{justify-content:flex-start;gap:6px}.footer-icon-links a{width:35px;height:35px;flex-basis:35px}.footer-icon-links .footer-icon{width:18px;height:18px}}
 
-/* About page: informational experience metrics, using the shared fact card surface. */
+/* About page: career-oriented experience cards. */
 .experience-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:1120px;margin:-22px auto 30px}
-.experience-metric{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;text-align:center;border:1px solid var(--line);padding:18px 12px;min-width:0;min-height:124px}
-.experience-metric-value{display:flex;align-items:center;justify-content:center;gap:7px;color:var(--accent)}
-.experience-metric strong{line-height:1.15;font-variant-numeric:tabular-nums}
-.experience-metric-icon{flex:0 0 20px}
-.experience-tone-teal{color:var(--subject-teal)}
-.experience-tone-blue{color:var(--subject-blue)}
-.experience-tone-amber{color:var(--subject-amber)}
-.experience-tone-purple{color:var(--category-teaching)}
+.experience-metrics .experience-metric{position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:10px;text-align:left;border:1px solid var(--line);border-radius:16px;padding:15px 16px 17px;min-width:0;min-height:145px;background:linear-gradient(155deg,var(--surface),var(--surface2));overflow:hidden}
+.experience-metric:after{content:"";position:absolute;bottom:0;left:16px;right:16px;height:2px;background:var(--experience-tone);opacity:.48;border-radius:2px}
+.experience-tone-teal{--experience-tone:var(--subject-teal);--experience-tint:#176b7d14}
+.experience-tone-blue{--experience-tone:var(--subject-blue);--experience-tint:#345f9114}
+.experience-tone-purple{--experience-tone:#76549a;--experience-tint:#76549a14}
+.experience-tone-amber{--experience-tone:var(--subject-amber);--experience-tint:#91601414}
+html[data-theme=dark] .experience-tone-teal{--experience-tint:#82d4de20}
+html[data-theme=dark] .experience-tone-blue{--experience-tint:#91b9e920}
+html[data-theme=dark] .experience-tone-purple{--experience-tone:#c5afe8;--experience-tint:#c5afe820}
+html[data-theme=dark] .experience-tone-amber{--experience-tint:#e8be7720}
+.experience-metric-head{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.experience-icon-tile{display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;border-radius:11px;background:var(--experience-tint);color:var(--experience-tone)}
+.experience-metric-icon{display:block;width:23px;height:23px}
+.experience-metric-value{display:flex;align-items:baseline;justify-content:flex-start;gap:6px;color:var(--experience-tone,var(--accent))}
+.experience-metric strong{font-size:clamp(1.9rem,3.2vw,2.6rem);line-height:1;font-variant-numeric:tabular-nums}
+.experience-metric-unit{color:var(--muted);font-size:.78rem;font-weight:500}
 .experience-metric-label{color:var(--ink);font-size:.86rem;font-weight:650;line-height:1.4}
-.experience-metric-since,.experience-metric-detail{color:var(--muted);font-size:.75rem;line-height:1.4}
-@media(max-width:760px){.experience-metrics{margin:0 auto 24px;gap:8px}.experience-metric{padding:12px 7px;min-height:112px}.experience-metric-label{font-size:.75rem}.experience-metric-since,.experience-metric-detail{font-size:.68rem}.experience-metric-icon{width:17px;height:17px;flex-basis:17px}}
-@media(max-width:760px){.experience-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
+.experience-metric-since{color:var(--muted);font-size:.72rem;line-height:1.35;text-align:right;min-width:0}
+@media(max-width:760px){.experience-metrics{grid-template-columns:repeat(2,minmax(0,1fr));margin:0 auto 24px;gap:8px}.experience-metrics .experience-metric{padding:12px 10px 15px;min-height:132px;gap:8px}.experience-metric:after{left:10px;right:10px}.experience-icon-tile{flex-basis:33px;width:33px;height:33px;border-radius:9px}.experience-metric-icon{width:19px;height:19px}.experience-metric-label{font-size:.8rem}.experience-metric-since{font-size:.65rem}}
 /* OpenAlex: compact, non-interactive statistics strip, distinct from filter cards. */
 .research-impact{margin:20px 0 24px;padding:14px 18px 12px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--surface)}
 .research-impact-header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}

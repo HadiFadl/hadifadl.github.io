@@ -133,6 +133,7 @@ document.querySelectorAll('[data-visitor-metrics]').forEach(function(section){
  function accept(d){
   if(!valid(d)||(current&&Date.parse(current.updated_at)>=Date.parse(d.updated_at)))return;
   finish();current=d;render(1);status.textContent='Google Analytics · Updated '+new Date(d.updated_at).toISOString().slice(0,16).replace('T',' ')+' (UTC)';
+  status.title='Reporting baseline: '+d.start_date+' · GA4 statistics from available property history through yesterday; unknown country locations excluded.';
   try{localStorage.setItem(cacheKey,JSON.stringify(d));}catch(e){}
   animate();
  }

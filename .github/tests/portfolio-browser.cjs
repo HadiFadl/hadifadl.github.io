@@ -21,6 +21,7 @@ const assert = require('node:assert/strict');
  await page.waitForFunction(()=>document.querySelector('[data-visitor-value="visitors"]').textContent==='1,234');
  assert.deepEqual(await traffic.locator('[data-visitor-value]').allTextContents(),['1,234','5,678','42']);
  assert.equal(await traffic.locator('[data-visitor-status]').textContent(),'Google Analytics · Updated 2026-12-04 04:53 (UTC)');
+ assert.equal(await traffic.locator('[data-visitor-status]').getAttribute('title'),'Reporting baseline: 2020-10-14 · GA4 statistics from available property history through yesterday; unknown country locations excluded.');
  const footer=page.locator('.footer-icon-links a');
  assert.deepEqual(await footer.evaluateAll(as=>as.map(a=>a.getAttribute('aria-label'))),['Google Scholar','DBLP','Scopus','ORCID','LinkedIn','GitHub','Stack Overflow','RSS feed']);
  assert.equal(await count('.footer-icon-links a svg.footer-icon'),8);

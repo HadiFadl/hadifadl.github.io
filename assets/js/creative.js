@@ -99,7 +99,7 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
   frame=requestAnimationFrame(step);
  }
  var results=document.getElementById('publication-results'),sortControl=document.querySelector('[data-publication-sort]'),citationStatus=document.querySelector('[data-publication-citation-status]');
- var cards=results?Array.from(results.querySelectorAll('[data-publication-citations]')).map(function(label,i){return {entry:label.closest('[data-entry]'),label:label,index:i,count:null};}):[];
+ var cards=results?Array.from(results.querySelectorAll('[data-publication-citations]')).map(function(label,i){return {entry:label.closest('[data-entry]'),label:label,value:label.querySelector('[data-citation-value]'),index:i,count:null};}):[];
  function doiKey(s){return String(s||'').trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'').replace(/^doi:\s*/,'');}
  function titleKey(s){return String(s||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');}
  function sortPublications(){
@@ -125,7 +125,7 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
    var doi=doiKey(card.entry.dataset.publicationDoi),title=titleKey(card.entry.dataset.title);
    var matches=doi?byDoi.get(doi):byTitle.get(title),work=matches&&matches.length===1?matches[0]:null;
    card.count=work?work.citations:null;
-   card.label.textContent='Citations: '+(work?work.citations.toLocaleString('en-US'):'—');
+   if(card.value)card.value.textContent=work?work.citations.toLocaleString('en-US'):'—';
    card.label.title=work?'OpenAlex · '+new Date(data.updated_at).toISOString().slice(0,10):'No unique matching OpenAlex record';
   });
   if(citationStatus)citationStatus.textContent='Publication citations: OpenAlex · '+cards.filter(function(card){return card.count!==null;}).length+' of '+cards.length+' matched · — means unavailable.';

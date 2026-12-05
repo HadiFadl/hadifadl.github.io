@@ -60,3 +60,6 @@ html[data-theme=dark] .publication-tone-preprint{color:#ffd19a}
 html[data-theme=dark] .publication-tone-doctoral-thesis{color:#e0c7ff}
 .kind.kind-publication-poster{color:var(--category-research);background:color-mix(in srgb,var(--category-research) 13%,var(--surface))}
 @media(max-width:760px){.publication-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Publication sorting and citation counts */
+.publication-sort-toolbar{align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.publication-sort{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--muted)}.publication-sort select{max-width:100%;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);font:inherit}.publication-sort[hidden]{display:none}.entry-meta .publication-citations{font-weight:600;color:var(--accent)}.publication-citation-note{margin:12px 0 8px}

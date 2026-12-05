@@ -39,12 +39,13 @@ def snapshot():
     }
     # Deduplicate resolved OpenAlex author IDs across all indexed works.
     coauthors, seen_works, seen_cursors = set(), set(), set()
+    works = []
     cursor = "*"
     while cursor:
         if cursor in seen_cursors:
             raise ValueError("Repeated pagination cursor")
         seen_cursors.add(cursor)
-        page = get("/works", filter="author.id:" + AUTHOR, select="id,authorships,is_authors_truncated", per_page=100, cursor=cursor)
+        page = get("/works", filter="author.id:" + AUTHOR, select="id,doi,display_name,cited_by_count,authorships,is_authors_truncated", per_page=100, cursor=cursor)
         rows = page["results"]
         if not rows:
             break
@@ -53,6 +54,12 @@ def snapshot():
             if work_id in seen_works:
                 continue
             seen_works.add(work_id)
+            works.append({
+                "id": work_id,
+                "doi": work.get("doi"),
+                "title": work["display_name"],
+                "citations": integer(work["cited_by_count"]),
+            })
             if work.get("is_authors_truncated"):
                 work = get("/works/" + work_id, select="id,authorships")
             for item in work["authorships"]:
@@ -61,6 +68,7 @@ def snapshot():
                     coauthors.add(aid)
         cursor = page["meta"]["next_cursor"]
     result["coauthors"] = len(coauthors)
+    result["works"] = sorted(works, key=lambda work: work["id"])
     result["updated_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     return result
 

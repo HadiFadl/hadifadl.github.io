@@ -6,7 +6,7 @@ subtitle: "Tech Blog"
 date: "2023-02-26T23:12:11+02:00"
 external_url: "https://medium.com/munchy-bytes/sql-quick-tips-how-to-parse-an-sql-command-c61dbc7fb24a"
 medium_id: "c61dbc7fb24a"
-image: "/assets/img/avatar-sql.jpg"
+image: "/assets/img/avatar-csharp.jpg"
 featured: false
 show_in_news: true
 tags: ["regular-expressions", "tech-tips", "sql", "csharp", "sql-server"]

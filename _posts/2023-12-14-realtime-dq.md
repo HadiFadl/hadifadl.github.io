@@ -7,6 +7,7 @@ date: '2023-12-14'
 image: /assets/img/conferences/imcet-2023.webp
 logo_image: true
 external_url: https://doi.org/10.1109/IMCET59736.2023.10368261
+github_url: https://github.com/HadiFadl/BIGQA-Demo
 tags:
 - real-time processinng
 - big data

@@ -1,8 +1,8 @@
 <nav class="section-nav achievements-nav" aria-label="Achievements sections">
-  <a {% if page.url == '/awards/' %}class="section-local" href="#awards"{% else %}{% if page.url == '/certification/' %}id="awards" data-legacy-section {% endif %}href="{{ '/awards/' | relative_url }}#awards"{% endif %}>Awards</a>
+  <a {% if page.url == '/awards/' %}class="section-local" aria-current="page" href="{{ '/awards/' | relative_url }}"{% else %}{% if page.url == '/certification/' %}id="awards" data-legacy-section {% endif %}href="{{ '/awards/' | relative_url }}"{% endif %}>Awards</a>
   <a {% if page.url == '/awards/' %}class="section-local" href="#recognition"{% else %}{% if page.url == '/certification/' %}id="recognition" data-legacy-section {% endif %}href="{{ '/awards/' | relative_url }}#recognition"{% endif %}>Other recognition</a>
-  <a {% if page.url == '/certification/' %}class="section-local" href="#certifications"{% else %}href="{{ '/certification/' | relative_url }}#certifications"{% endif %}>Certifications</a>
+  <a {% if page.url == '/certification/' %}class="section-local" aria-current="page" href="{{ '/certification/' | relative_url }}"{% else %}href="{{ '/certification/' | relative_url }}"{% endif %}>Certifications</a>
   <a {% if page.url == '/certification/' %}class="section-local" href="#skill-assessments"{% else %}href="{{ '/certification/' | relative_url }}#skill-assessments"{% endif %}>Skill assessments</a>
-  <a {% if page.url == '/workshops/' %}class="section-local" href="#workshops"{% else %}{% if page.url == '/certification/' %}id="workshops" data-legacy-section {% endif %}href="{{ '/workshops/' | relative_url }}#workshops"{% endif %}>Workshops</a>
+  <a {% if page.url == '/workshops/' %}class="section-local" aria-current="page" href="{{ '/workshops/' | relative_url }}"{% else %}{% if page.url == '/certification/' %}id="workshops" data-legacy-section {% endif %}href="{{ '/workshops/' | relative_url }}"{% endif %}>Workshops</a>
   <a {% if page.url == '/workshops/' %}class="section-local" href="#online-courses"{% else %}{% if page.url == '/certification/' %}id="online-courses" data-legacy-section {% endif %}href="{{ '/workshops/' | relative_url }}#online-courses"{% endif %}>Online courses</a>
 </nav>

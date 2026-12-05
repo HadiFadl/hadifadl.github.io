@@ -98,9 +98,42 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
   }
   frame=requestAnimationFrame(step);
  }
+ var results=document.getElementById('publication-results'),sortControl=document.querySelector('[data-publication-sort]'),citationStatus=document.querySelector('[data-publication-citation-status]');
+ var cards=results?Array.from(results.querySelectorAll('[data-publication-citations]')).map(function(label,i){return {entry:label.closest('[data-entry]'),label:label,index:i,count:null};}):[];
+ function doiKey(s){return String(s||'').trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'').replace(/^doi:\s*/,'');}
+ function titleKey(s){return String(s||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');}
+ function sortPublications(){
+  if(!results||!sortControl)return;
+  var mode=sortControl.value,ordered=cards.slice();
+  ordered.sort(function(a,b){
+   if(mode.indexOf('citations')===0){
+    if(a.count===null&&b.count!==null)return 1;if(b.count===null&&a.count!==null)return -1;
+    if(a.count!==null&&b.count!==null&&a.count!==b.count)return mode==='citations-asc'?a.count-b.count:b.count-a.count;
+   }
+   var cmp=String(b.entry.dataset.publicationDate||'').localeCompare(String(a.entry.dataset.publicationDate||''));
+   return (mode==='date-asc'?-cmp:cmp)||a.index-b.index;
+  });
+  ordered.forEach(function(card){results.appendChild(card.entry);});
+ }
+ if(sortControl){sortControl.closest('label').hidden=false;sortControl.addEventListener('change',sortPublications);}
+ function publicationCounts(data){
+  if(!cards.length||!Array.isArray(data.works))return;
+  var byDoi=new Map(),byTitle=new Map();
+  function add(map,key,work){if(!key)return;var list=map.get(key)||[];list.push(work);map.set(key,list);}
+  data.works.forEach(function(work){if(!work||!Number.isSafeInteger(work.citations)||work.citations<0)return;add(byDoi,doiKey(work.doi),work);add(byTitle,titleKey(work.title),work);});
+  cards.forEach(function(card){
+   var doi=doiKey(card.entry.dataset.publicationDoi),title=titleKey(card.entry.dataset.title);
+   var matches=doi?byDoi.get(doi):byTitle.get(title),work=matches&&matches.length===1?matches[0]:null;
+   card.count=work?work.citations:null;
+   card.label.textContent='Citations: '+(work?work.citations.toLocaleString('en-US'):'—');
+   card.label.title=work?'OpenAlex · '+new Date(data.updated_at).toISOString().slice(0,10):'No unique matching OpenAlex record';
+  });
+  if(citationStatus)citationStatus.textContent='Publication citations: OpenAlex · '+cards.filter(function(card){return card.count!==null;}).length+' of '+cards.length+' matched · — means unavailable.';
+  if(sortControl&&sortControl.value.indexOf('citations')===0)sortPublications();
+ }
  function accept(data){
   if(!valid(data)||(current&&Date.parse(current.updated_at)>=Date.parse(data.updated_at)))return false;
-  finish();current=data;render(1);
+  finish();current=data;render(1);publicationCounts(data);
   status.textContent='Updated '+new Date(data.updated_at).toISOString().slice(0,16).replace('T',' ')+' (UTC)';
   try{localStorage.setItem(cacheKey,JSON.stringify(data));}catch(e){}
   animate();return true;

@@ -6,7 +6,7 @@ subtitle: "Tech Blog"
 date: "2023-02-26T22:07:27+02:00"
 external_url: "https://medium.com/munchy-bytes/exception-has-been-thrown-by-the-target-of-an-invocation-error-in-the-ssis-script-task-25a39d279ab3"
 medium_id: "25a39d279ab3"
-image: "/assets/img/avatar-ssis.jpg"
+image: "/assets/img/avatar-error.jpg"
 featured: false
 show_in_news: true
 tags: ["etl", "tech-tips", "script-task", "sql-server", "ssi"]

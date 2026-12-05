@@ -23,6 +23,9 @@ DC = "{http://purl.org/dc/elements/1.1/}"
 CONTENT = "{http://purl.org/rss/1.0/modules/content/}"
 ID = re.compile(r"(?:-|/)([0-9a-f]{12})(?=$|[/?#&\s\"'])", re.I)
 BEIRUT = __import__("zoneinfo").ZoneInfo("Asia/Beirut")
+TECH_BLOG_IMAGE = "/assets/img/posts/techblog_avatar.png"
+MEDIUM_IMAGE = "/assets/img/tag-icons/medium.svg"
+GENERIC_IMAGE = "/assets/img/avatar-articles.jpg"
 
 
 def key(value):
@@ -144,6 +147,50 @@ def existing(posts):
     return ids, titles
 
 
+class FeedImages(HTMLParser):
+    """Find the first eligible article image, not a tracking pixel."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.images = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag != "img":
+            return
+        attrs = dict(attrs)
+        if any(attrs.get(dimension, "").strip() in {"0", "1"} for dimension in ("width", "height")):
+            return
+        self.images.append(attrs.get("src", ""))
+
+
+def featured_image(item):
+    media = "{http://search.yahoo.com/mrss/}"
+    urls = [node.get("url", "") for node in item.iter()
+            if node.tag in {media + "thumbnail", media + "content", "enclosure"}
+            and (node.tag == media + "thumbnail" or node.get("type", "").startswith("image/")
+                 or node.get("medium") == "image")]
+    parser = FeedImages()
+    parser.feed(item.findtext(CONTENT + "encoded") or item.findtext("description", ""))
+    for url in urls + parser.images:
+        p = urlsplit(url.strip())
+        if (p.scheme == "https" and p.hostname in {"cdn-images-1.medium.com", "cdn-images-2.medium.com", "miro.medium.com"}
+                and not p.username and not p.password and p.netloc == p.hostname
+                and re.fullmatch(r"/[A-Za-z0-9_./%*!~+@=,:-]+", p.path)):
+            return urlunsplit((p.scheme, p.netloc, p.path, "", ""))
+    return None
+
+
+def select_image(item, tech, root):
+    # Reuse the site's own platform avatars; never prefer article artwork.
+    order = ([TECH_BLOG_IMAGE] if tech else []) + [MEDIUM_IMAGE, GENERIC_IMAGE]
+    for image in order:
+        if (root / image.lstrip("/")).is_file():
+            return image
+    image = featured_image(item)
+    if image:
+        return image
+    raise ValueError("No local avatar or eligible RSS article image found")
+
+
 def make_posts(posts, records, write=False):
     ids, titles = existing(posts)
     created = []
@@ -166,7 +213,7 @@ def make_posts(posts, records, write=False):
                       subtitle="Tech Blog" if tech else "Medium",
                       date=date.astimezone(BEIRUT).isoformat(),
                       external_url=link, medium_id=mid,
-                      image="/assets/img/avatar-articles.jpg",
+                      image=select_image(item, tech, posts.parent),
                       featured=False, show_in_news=True, tags=tags)
         # JSON strings/lists are valid YAML; encode untrusted text as inert HTML.
         header = "\n".join(f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fields.items())
@@ -178,7 +225,7 @@ def make_posts(posts, records, write=False):
         created.append(path)
         ids.add(mid)
         titles.add(key(title))
-        print(f"{'Created' if write else 'Would create'} {path.name} [{fields['subtitle']}]")
+        print(f"{'Created' if write else 'Would create'} {path.name} [{fields['subtitle']}] image={fields['image']}")
     return created
 
 
@@ -198,13 +245,25 @@ def self_test():
     assert set(records) == {"aaaaaaaaaaaa", "bbbbbbbbbbbb", "dddddddddddd"}
     assert records["aaaaaaaaaaaa"][2] and not records["bbbbbbbbbbbb"][2]
     with tempfile.TemporaryDirectory() as folder:
-        posts = Path(folder)
+        root = Path(folder)
+        posts = root / "_posts"
+        posts.mkdir()
+        a.find("description").text = '<p>Sample excerpt.</p><img src="https://miro.medium.com/v2/1*example.png">'
+        fallback = "https://miro.medium.com/v2/1*example.png"
+        assert select_image(a, True, root) == fallback
+        for image in (GENERIC_IMAGE, MEDIUM_IMAGE, TECH_BLOG_IMAGE):
+            asset = root / image.lstrip("/")
+            asset.parent.mkdir(parents=True, exist_ok=True)
+            asset.touch()
+            assert select_image(a, True, root) == image
+        assert select_image(b, False, root) == MEDIUM_IMAGE
         (posts / "legacy.md").write_text('---\ntype: article\ntitle: "Personal story"\n---\n', encoding="utf-8")
         assert len(make_posts(posts, records)) == 2
         assert len(list(posts.iterdir())) == 1
         created = make_posts(posts, records, write=True)
         assert len(created) == 2
         assert all('subtitle: "Tech Blog"' in path.read_text() for path in created)
+        assert all(yaml.safe_load(path.read_text().split('---')[1])['image'] == TECH_BLOG_IMAGE for path in created)
         assert not make_posts(posts, records, write=True)
     print("Self-test passed")
 

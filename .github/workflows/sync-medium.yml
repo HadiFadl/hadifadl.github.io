@@ -1,0 +1,59 @@
+name: Sync Medium articles
+
+on:
+  schedule:
+    - cron: '17 5,17 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview imports without committing
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: medium-rss-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          token: ${{ secrets.MEDIUM_SYNC_TOKEN || github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install parser
+        run: python -m pip install 'PyYAML==6.0.2'
+      - name: Test classification and deduplication
+        run: python scripts/sync_medium.py --self-test
+      - name: Read feeds and generate entries
+        env:
+          CAN_WRITE: ${{ secrets.MEDIUM_SYNC_TOKEN != '' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            python scripts/sync_medium.py
+          elif [ "$CAN_WRITE" != "true" ]; then
+            python scripts/sync_medium.py
+            echo "::warning::MEDIUM_SYNC_TOKEN is not configured. Preview only; automatic publishing is disabled."
+          else
+            python scripts/sync_medium.py --write
+          fi
+      - name: Commit new articles
+        run: |
+          git add -- _posts/
+          if git diff --cached --quiet; then
+            echo "No new entries to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync new Medium and Tech Blog articles"
+          git push origin HEAD:master

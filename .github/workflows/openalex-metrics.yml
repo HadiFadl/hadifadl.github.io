@@ -2,6 +2,7 @@ name: Refresh OpenAlex metrics
 on:
   schedule:
     - cron: '41 4 * * *'
+  # Allow on-demand refreshes in addition to the daily schedule.
   workflow_dispatch:
   push:
     branches: [master]

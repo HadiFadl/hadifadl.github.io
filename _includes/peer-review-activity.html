@@ -1,6 +1,6 @@
 {% assign reviews = site.data.peer_reviews %}
 {% assign wos = reviews.web_of_science %}
-<section class="research-impact peer-review-impact" aria-labelledby="peer-review-impact-title" data-peer-review-metrics data-orcid-id="{{ reviews.orcid.id }}" data-snapshot="{{ '/assets/data/orcid-peer-reviews.json' | relative_url }}">
+<section class="research-impact peer-review-impact" aria-labelledby="peer-review-impact-title" data-peer-review-metrics data-orcid-id="{{ reviews.orcid.id }}" data-orcid-initial-updated="{{ reviews.orcid.initial_updated_at | escape }}" data-snapshot="{{ '/assets/data/orcid-peer-reviews.json' | relative_url }}">
   <header class="research-impact-header">
     <h2 id="peer-review-impact-title"><img class="research-impact-logo peer-review-logo" src="{{ '/assets/img/clarivate.webp' | relative_url }}" alt="" width="23" height="23">Peer review activity</h2>
     <a href="https://www.webofscience.com/wos/author/record/QDO-6838-2026">Web of Science profile ↗</a>
@@ -12,7 +12,7 @@
   </div>
   <p class="research-impact-note">Web of Science · Updated {{ wos.updated_at | date: '%Y-%m-%d' }} (manual)</p>
   <div class="peer-review-orcid">
-    <div class="peer-review-orcid-label"><img src="{{ '/assets/img/tag-icons/orcid.svg' | relative_url }}" alt="" width="20" height="20"><div><a href="https://orcid.org/{{ reviews.orcid.id }}">ORCID peer reviews ↗</a><p class="research-impact-note" data-orcid-status role="status">Reported {{ reviews.orcid.initial_date }} · awaiting first API refresh</p></div></div>
+    <div class="peer-review-orcid-label"><img src="{{ '/assets/img/tag-icons/orcid.svg' | relative_url }}" alt="" width="20" height="20"><div><a href="https://orcid.org/{{ reviews.orcid.id }}">ORCID peer reviews ↗</a><p class="research-impact-note" data-orcid-status role="status">API updated {{ reviews.orcid.initial_updated_label }}</p></div></div>
     <strong data-orcid-count>{{ reviews.orcid.initial_count }}</strong>
   </div>
   <p class="research-impact-scope">ORCID records overlap with Web of Science; counts are not added together. Academic service entries below reflect roles rather than individual reviews.</p>

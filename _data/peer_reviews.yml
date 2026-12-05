@@ -8,4 +8,6 @@ web_of_science:
 orcid:
   id: "0000-0003-1160-5980"
   initial_count: 13
-  initial_date: "2026-12-05"
+  # First API-confirmed fallback, used if fresh snapshots cannot be loaded.
+  initial_updated_at: "2026-12-05T12:23:46+00:00"
+  initial_updated_label: "2026-12-05 12:23 (UTC)"

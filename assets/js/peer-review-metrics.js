@@ -2,7 +2,7 @@
   'use strict';
   document.querySelectorAll('[data-peer-review-metrics]').forEach(function(section){
     var count=section.querySelector('[data-orcid-count]'),status=section.querySelector('[data-orcid-status]');
-    var id=section.dataset.orcidId,key='portfolio-orcid-peer-reviews-'+id+'-v1',latest=0;
+    var id=section.dataset.orcidId,key='portfolio-orcid-peer-reviews-'+id+'-v1',latest=Date.parse(section.dataset.orcidInitialUpdated)||0;
     function accept(data){
       if(!data||data.orcid_id!==id||data.source!=='orcid-api'||!Number.isSafeInteger(data.count)||data.count<0||typeof data.updated_at!=='string')return;
       var timestamp=Date.parse(data.updated_at);

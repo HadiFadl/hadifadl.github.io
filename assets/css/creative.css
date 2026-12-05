@@ -223,7 +223,5 @@ html[data-theme=dark] .research-impact-note.research-impact-provisional{color:#f
 .peer-review-impact .research-impact-scope{margin-top:8px}
 @media(max-width:480px){.peer-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.peer-review-grid .peer-review-total{grid-column:1/-1}.peer-review-grid .research-impact-card:nth-child(2),.peer-review-grid .research-impact-card:nth-child(3){border-top:1px solid var(--line)}.peer-review-grid .research-impact-card:nth-child(2){border-left:0}.peer-review-grid .research-impact-card:nth-child(3){border-left:1px solid var(--line)}}
 
-/* Small, theme-aware repository link for publications with source code. */
-.entry-actions .publication-github-link{display:inline-flex;align-items:center;justify-content:center;min-width:24px;min-height:24px;color:var(--accent);flex-shrink:0}
-.entry-actions .publication-github-link .footer-icon{width:16px;height:16px;display:block;fill:currentColor}
-.entry-actions .publication-github-link:hover{color:var(--ink)}
+/* Emphasized repository hyperlink, consistent with other publication actions. */
+.entry-actions .publication-github-link{font-weight:750}

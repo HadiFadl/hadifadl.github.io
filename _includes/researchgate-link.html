@@ -2,6 +2,6 @@
 {%- if rg_pub.type == 'publication' -%}
   {%- assign rg_url = rg_pub.researchgate_url | default: site.data.researchgate[rg_pub.external_url] -%}
   {%- if rg_url and rg_url != empty -%}
-    <a{% if include.button %} class="button"{% endif %} href="{{ rg_url | escape }}">Read on ResearchGate ↗</a>
+    <a class="publication-action" href="{{ rg_url | escape }}"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M9 3h4v4M13 3 7 9M11 9v4H3V5h4"/></svg>Read on ResearchGate ↗</a>
   {%- endif -%}
 {%- endif -%}

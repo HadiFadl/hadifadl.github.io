@@ -8,6 +8,7 @@ type: publication
 image: /assets/img/conferences/menacomm-2026.webp
 logo_image: true
 external_url: https://doi.org/10.1109/MENACOMM69507.2026.11532924
+github_url: https://github.com/usal-research/rag_ctxdq
 subtitle: IEEE MENACOMM 2026
 authors: Hadi Fadlallah; Ibrahim Dhaini; Rima Kilany Chamoun
 doi: 10.1109/MENACOMM69507.2026.11532924

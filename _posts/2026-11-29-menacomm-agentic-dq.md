@@ -8,6 +8,7 @@ type: publication
 image: /assets/img/conferences/menacomm-2026.webp
 logo_image: true
 external_url: https://doi.org/10.1109/MENACOMM69507.2026.11532938
+github_url: https://github.com/usal-research/qualitydata_ai
 subtitle: IEEE MENACOMM 2026
 authors: Fatima Mubarak; Hadi Fadlallah
 doi: 10.1109/MENACOMM69507.2026.11532938

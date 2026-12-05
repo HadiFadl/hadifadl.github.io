@@ -1,0 +1,38 @@
+name: Refresh ORCID peer reviews
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/orcid-peer-reviews.yml'
+      - '.github/scripts/refresh-orcid-peer-reviews.py'
+      - '.github/tests/test-orcid-peer-reviews.py'
+permissions:
+  contents: write
+concurrency:
+  group: orcid-peer-reviews-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - name: Test review counting
+        run: python3 .github/tests/test-orcid-peer-reviews.py
+      - name: Refresh public snapshot
+        run: python3 .github/scripts/refresh-orcid-peer-reviews.py
+      - name: Save snapshot
+        run: |
+          git add assets/data/orcid-peer-reviews.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh ORCID peer review metrics"
+          git pull --rebase origin master
+          git push origin HEAD:master

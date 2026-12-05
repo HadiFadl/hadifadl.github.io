@@ -1,0 +1,11 @@
+# Manually update Web of Science figures after checking the verified review report.
+web_of_science:
+  conference_reviews: 41
+  journal_reviews: 4
+  conference_venues: 12
+  journal_venues: 3
+  updated_at: "2026-12-05"
+orcid:
+  id: "0000-0003-1160-5980"
+  initial_count: 13
+  initial_date: "2026-12-05"

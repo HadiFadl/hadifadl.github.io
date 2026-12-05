@@ -223,6 +223,6 @@ html[data-theme=dark] .research-impact-note.research-impact-provisional{color:#f
 .peer-review-impact .research-impact-scope{margin-top:8px}
 @media(max-width:480px){.peer-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.peer-review-grid .peer-review-total{grid-column:1/-1}.peer-review-grid .research-impact-card:nth-child(2),.peer-review-grid .research-impact-card:nth-child(3){border-top:1px solid var(--line)}.peer-review-grid .research-impact-card:nth-child(2){border-left:0}.peer-review-grid .research-impact-card:nth-child(3){border-left:1px solid var(--line)}}
 
-/* Emphasized repository hyperlink, consistent with other publication actions. */
-.entry-actions a.publication-github-link{font-weight:800;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
-.entry-actions a.publication-github-link strong{font-weight:inherit}
+/* Compact DOI action, following the text links. */
+.entry-actions .doi-copy-button{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:5px;padding:2px 8px;background:var(--surface2);color:var(--accent);font-size:.72rem;line-height:1.5;font-weight:600;white-space:nowrap}
+.entry-actions .doi-copy-button:hover{border-color:var(--accent);background:var(--accent2)}

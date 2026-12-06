@@ -1,0 +1,43 @@
+name: Test Google Scholar metrics
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/test-google-scholar.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Scholarly
+        run: python -m pip install scholarly==1.7.11
+      - name: Test direct Google Scholar access
+        run: |
+          timeout 90s python -u - <<'PY'
+          import json
+          from scholarly import scholarly
+
+          scholarly.set_timeout(15)
+          scholarly.set_retries(1)
+          author_id = "X-tjT_EAAAAJ"
+          print("Retrieving public author profile:", author_id)
+          author = scholarly.search_author_id(author_id)
+          author = scholarly.fill(author, sections=["indices", "counts", "publications"])
+          if author.get("scholar_id") != author_id:
+              raise RuntimeError("Unexpected author ID")
+          metrics = {k: author.get(k) for k in ("name", "citedby", "hindex", "i10index", "cites_per_year")}
+          publications = [
+              {"title": p.get("bib", {}).get("title"), "citations": p.get("num_citations")}
+              for p in author.get("publications", [])
+          ]
+          print(json.dumps({"metrics": metrics, "publication_count": len(publications), "publications": publications}, indent=2, ensure_ascii=False))
+          if any(not isinstance(metrics[k], int) for k in ("citedby", "hindex", "i10index")) or not publications:
+              raise RuntimeError("Incomplete Google Scholar result")
+          print("TEST PASSED")
+          PY

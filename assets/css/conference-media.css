@@ -1,0 +1,30 @@
+/* Conference presentation materials and on-demand media viewer. */
+.conference-presentations{border-top:1px solid var(--line);margin-top:12px;padding-top:10px;display:grid;gap:9px;min-width:0}
+.conference-media-heading{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.conference-presentation+.conference-presentation{border-top:1px solid var(--line);padding-top:9px}
+.conference-presentation-title{font-size:.84rem;font-weight:650;line-height:1.45;overflow-wrap:anywhere;color:var(--ink)}
+.conference-presentation-title a{color:var(--ink)}
+.conference-presentation-title a:hover{color:var(--accent)}
+.conference-media-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:7px}
+.conference-media-button{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:.75rem;font-weight:650;color:var(--accent);background:var(--surface);line-height:1.4}
+.conference-media-button svg{width:16px;height:16px;flex:none}
+.conference-media-button:hover{border-color:var(--accent);background:var(--accent2);text-decoration:none}
+.conference-video-button{background:var(--surface2)}
+.conference-media-dialog{width:min(94vw,1080px);max-width:94vw;max-height:92vh;overscroll-behavior:contain}
+.conference-media-dialog .certificate-toolbar{align-items:center}
+.conference-media-dialog .media-heading{flex:1 1 230px;min-width:0}
+.conference-media-dialog .media-heading strong{display:block;font-size:.95rem;line-height:1.4;overflow-wrap:anywhere}
+.conference-media-dialog .media-heading small{color:var(--muted)}
+.conference-media-stage{min-width:0;background:var(--surface2);border-radius:9px;overflow:hidden}
+.conference-media-stage video{display:block;width:100%;max-height:70vh;background:#111}
+.conference-media-stage .video-js{max-height:70vh;width:100%;font-size:12px}
+.conference-media-stage .video-js.vjs-fluid{padding-top:0;height:min(52vw,65vh)}
+.conference-media-stage .video-js .vjs-big-play-button{background:#176b7d;border-color:#fff}
+.conference-pdf-controls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;padding:8px;background:var(--surface);border-bottom:1px solid var(--line)}
+.conference-pdf-controls .button{min-height:32px;padding:4px 10px}
+.conference-pdf-controls button:disabled{opacity:.45;cursor:default}
+.conference-pdf-page{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.conference-pdf-viewport{max-height:66vh;overflow:auto;padding:8px;text-align:center}
+.conference-pdf-viewport canvas{display:block;margin:0 auto;max-width:none;background:white}
+.conference-media-status{font-size:.83rem;color:var(--muted);padding:12px}
+@media(max-width:600px){.conference-media-dialog{padding:10px}.conference-media-dialog .certificate-toolbar .button{padding:6px 9px;font-size:.76rem;min-height:34px}.conference-media-stage .video-js.vjs-fluid{height:52vw}.conference-pdf-viewport{max-height:58vh}}

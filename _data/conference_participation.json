@@ -6,9 +6,16 @@
     "location": "Hammamet, Tunisia (hybrid conference)",
     "sort_date": "2026-05-12",
     "role": "Research Author",
-    "publication_subtitle": "IEEE MENACOMM 2026",
     "image": "/assets/img/conferences/menacomm-2026.webp",
-    "website": "https://menacomm.org/"
+    "website": "https://menacomm.org/",
+    "presentations": [
+      {
+        "title": "A Retrieval-Augmented Framework for Executable Context-Aware Data Quality Assessment",
+        "post": "_posts/2026-11-29-menacomm-retrieval-dq.md",
+        "slides": "/assets/presentations/RAG-DataQuality_MENACOMM26.pdf",
+        "video": "/assets/presentations/RAG-DataQuality_MENACOMM26.mp4"
+      }
+    ]
   },
   {
     "title": "IEEE IMCET 2023",
@@ -17,9 +24,22 @@
     "location": "Beirut, Lebanon",
     "sort_date": "2023-12-12",
     "role": "Research Author",
-    "publication_subtitle": "IMCET'2023",
     "image": "/assets/img/conferences/imcet-2023.webp",
-    "certificate": "/assets/certificate/conference-participation/imcet-2023.webp"
+    "certificate": "/assets/certificate/conference-participation/imcet-2023.webp",
+    "presentations": [
+      {
+        "title": "CTXDQ: An Automated Context-Driven Data Quality Assessment",
+        "post": "_posts/2023-12-14-ctxdq.md",
+        "slides": "/assets/presentations/CTXDQ_IMCET23.pdf",
+        "video": "/assets/presentations/CTXDQ_IMCET23.mp4"
+      },
+      {
+        "title": "Addressing the Velocity Challenge of Big Data in Radiation Pollution Monitoring: Implementation and Demonstration",
+        "post": "_posts/2023-12-14-realtime-dq.md",
+        "slides": "/assets/presentations/DEMO_IMCET23.pdf",
+        "video": "/assets/presentations/DEMO_IMCET23.mp4"
+      }
+    ]
   },
   {
     "title": "BDCSIntell 2019",
@@ -28,9 +48,15 @@
     "location": "Versailles, France",
     "sort_date": "2019-12-16",
     "role": "Research Author",
-    "publication_subtitle": "BDCSIntell'2019",
     "image": "/assets/img/conferences/bdcsintell-2019.webp",
-    "certificate": "/assets/certificate/conference-participation/bdcsintell-2019.webp"
+    "certificate": "/assets/certificate/conference-participation/bdcsintell-2019.webp",
+    "presentations": [
+      {
+        "title": "ORADIEX: A Big Data driven smart framework for real-time surveillance and analysis of individual exposure to radioactive pollution",
+        "post": "_posts/2019-12-16-oradiex.md",
+        "slides": "/assets/presentations/ORADIEX_BDCSIntell19.pdf"
+      }
+    ]
   },
   {
     "title": "Women in Data Science (WiDS) 2019",
@@ -49,8 +75,14 @@
     "location": "Beirut, Lebanon",
     "sort_date": "2018-12-13",
     "role": "Research Author",
-    "publication_subtitle": "BDCSIntell'2018",
     "image": "/assets/img/conferences/bdcsintell-2018.webp",
-    "certificate": "/assets/certificate/conference-participation/bdcsintell-2018.webp"
+    "certificate": "/assets/certificate/conference-participation/bdcsintell-2018.webp",
+    "presentations": [
+      {
+        "title": "RaDEn: A Scalable and Efficient Radiation Data Engineering",
+        "post": "_posts/2018-12-13-raden.md",
+        "slides": "/assets/presentations/RaDEn_BDCSIntell18.pdf"
+      }
+    ]
   }
 ]

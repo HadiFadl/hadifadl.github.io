@@ -4,7 +4,6 @@
     {% assign conferences = site.data.conference_participation | sort: 'sort_date' | reverse %}
     {% assign conference_publications = site.posts | where: 'type', 'publication' %}
     {% for conference in conferences %}
-      {% if conference.publication_subtitle %}{% assign related = conference_publications | where: 'subtitle', conference.publication_subtitle %}{% else %}{% assign related = '' | split: ',' %}{% endif %}
       <article class="entry conference-entry">
         <span class="entry-photo" aria-hidden="true"><img decoding="async" loading="lazy" width="76" height="76" src="{% include thumbnail-url.html image=conference.image size=400 %}" data-original-image="{{ conference.image | relative_url | escape }}" alt="" style="object-fit:contain;background:#fff;padding:3px"></span>
         <div class="entry-body">
@@ -15,13 +14,22 @@
             {% if conference.certificate %}<a href="{{ conference.certificate | relative_url }}" data-certificate data-certificate-title="{{ conference.title | escape }} — Participation certificate">View certificate ↗</a>{% endif %}
             {% if conference.website %}<a href="{{ conference.website | escape }}">Conference website ↗</a>{% endif %}
           </div>
-          {% if related.size > 0 %}
-            <details style="margin-top:9px;font-size:.82rem">
-              <summary style="cursor:pointer;color:var(--accent);font-weight:650">{{ related.size }} related publication{% unless related.size == 1 %}s{% endunless %}</summary>
-              <ul style="padding-left:18px;margin:6px 0 0;overflow-wrap:anywhere">
-                {% for paper in related %}<li><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></li>{% endfor %}
-              </ul>
-            </details>
+          {% if conference.presentations.size > 0 %}
+            <div class="conference-presentations">
+              <div class="conference-media-heading">My presentations</div>
+              {% for presentation in conference.presentations %}
+                {% assign paper = conference_publications | where: 'path', presentation.post | first %}
+                {% assign slide_file = site.static_files | where: 'path', presentation.slides | first %}
+                {% assign video_file = site.static_files | where: 'path', presentation.video | first %}
+                <div class="conference-presentation">
+                  <div class="conference-presentation-title">{% if paper %}<a href="{{ paper.url | relative_url }}">{{ presentation.title | escape }}</a>{% else %}{{ presentation.title | escape }}{% endif %}</div>
+                  <div class="conference-media-actions">
+                    {% if presentation.slides and slide_file %}<a class="conference-media-button" href="{{ presentation.slides | relative_url }}" data-conference-media="slides" data-media-title="{{ presentation.title | escape }}" data-media-conference="{{ conference.title | escape }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v13H3zM12 16v5m-4 0h8M7 12l3-3 3 2 4-4"/></svg>View slides</a>{% endif %}
+                    {% if presentation.video and video_file %}<a class="conference-media-button conference-video-button" href="{{ presentation.video | relative_url }}" data-conference-media="video" data-media-title="{{ presentation.title | escape }}" data-media-conference="{{ conference.title | escape }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg>Watch video</a>{% endif %}
+                  </div>
+                </div>
+              {% endfor %}
+            </div>
           {% endif %}
         </div>
       </article>

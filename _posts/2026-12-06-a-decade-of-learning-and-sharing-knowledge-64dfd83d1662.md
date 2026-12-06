@@ -6,7 +6,7 @@ subtitle: "Tech Blog"
 date: "2026-12-06T15:14:25+02:00"
 external_url: "https://medium.com/munchy-bytes/a-decade-of-learning-and-sharing-knowledge-64dfd83d1662"
 medium_id: "64dfd83d1662"
-image: "https://cdn-images-1.medium.com/max/1024/0*gqn0WHJIhrDfPDvE"
+image: "/assets/img/posts/avatar-learning-journey.webp"
 featured: false
 show_in_news: true
 tags: ["artificial-intelligence", "data-engineering", "knowledge-sharing", "career-development", "learning"]

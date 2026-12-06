@@ -58,7 +58,7 @@ description: Teaching experience, interactive laboratories, educational games, h
         <div class="tags">{% for tag in post.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | uri_escape }}">{{ tag | escape }}</a>{% endfor %}</div>
         <div class="teaching-project-links">
           <a class="button primary" href="{{ post.url | relative_url }}">More details →</a>
-          {% if post.presentation_pdf %}<a class="button" href="{{ post.presentation_pdf | relative_url }}" target="_blank" rel="noopener">View presentation (PDF) ↗</a>{% endif %}
+          {% if post.presentation_pdf %}<a class="button" href="{{ post.presentation_pdf | relative_url }}" data-conference-media="slides" data-media-title="{{ post.title | escape }}" data-media-conference="{{ post.subtitle | default: 'Workshop or seminar' | escape }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right:6px;flex-shrink:0"><path d="M3 3h18v13H3zM12 16v5m-4 0h8M7 12l3-3 3 2 4-4"/></svg>View slides</a>{% endif %}
           {% if post.credential_image %}
           <a class="button" href="{{ post.credential_image | relative_url }}" data-certificate data-certificate-title="{{ post.title | escape }}">View certificate ↗</a>
           {% elsif post.image %}
@@ -70,3 +70,6 @@ description: Teaching experience, interactive laboratories, educational games, h
     {% endfor %}
   </div>
 </section>
+
+<link rel="stylesheet" href="{{ '/assets/css/conference-media.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script defer src="{{ '/assets/js/conference-media.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

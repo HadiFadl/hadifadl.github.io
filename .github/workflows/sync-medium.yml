@@ -3,6 +3,12 @@ name: Sync Medium articles
 on:
   schedule:
     - cron: '17 5,17 * * *'
+  # Re-run the importer when its implementation changes on the publishing branch.
+  push:
+    branches: [master]
+    paths:
+      - 'scripts/sync_medium.py'
+      - '.github/workflows/sync-medium.yml'
   workflow_dispatch:
     inputs:
       dry_run:

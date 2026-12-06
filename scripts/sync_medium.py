@@ -180,14 +180,14 @@ def featured_image(item):
 
 
 def select_image(item, tech, root):
-    # Reuse the site's own platform avatars; never prefer article artwork.
+    # Prefer the article artwork; fall back to the existing platform avatars.
+    image = featured_image(item)
+    if image:
+        return image
     order = ([TECH_BLOG_IMAGE] if tech else []) + [MEDIUM_IMAGE, GENERIC_IMAGE]
     for image in order:
         if (root / image.lstrip("/")).is_file():
             return image
-    image = featured_image(item)
-    if image:
-        return image
     raise ValueError("No local avatar or eligible RSS article image found")
 
 
@@ -248,22 +248,27 @@ def self_test():
         root = Path(folder)
         posts = root / "_posts"
         posts.mkdir()
-        a.find("description").text = '<p>Sample excerpt.</p><img src="https://miro.medium.com/v2/1*example.png">'
-        fallback = "https://miro.medium.com/v2/1*example.png"
-        assert select_image(a, True, root) == fallback
+        artwork = "https://miro.medium.com/v2/resize:fit:800/1*example.png"
+        for story in (p, b):
+            story.find("description").text = '<p>Sample excerpt.</p><img src="https://miro.medium.com/v2/1*pixel.png" width="1" height="1"><img src="' + artwork + '">'
+        assert select_image(p, True, root) == artwork
+        assert select_image(b, False, root) == artwork
         for image in (GENERIC_IMAGE, MEDIUM_IMAGE, TECH_BLOG_IMAGE):
             asset = root / image.lstrip("/")
             asset.parent.mkdir(parents=True, exist_ok=True)
             asset.touch()
-            assert select_image(a, True, root) == image
-        assert select_image(b, False, root) == MEDIUM_IMAGE
+            assert select_image(p, True, root) == artwork
+            assert select_image(b, False, root) == artwork
+            assert select_image(d, True, root) == image
+        assert select_image(a, False, root) == MEDIUM_IMAGE
         (posts / "legacy.md").write_text('---\ntype: article\ntitle: "Personal story"\n---\n', encoding="utf-8")
         assert len(make_posts(posts, records)) == 2
         assert len(list(posts.iterdir())) == 1
         created = make_posts(posts, records, write=True)
         assert len(created) == 2
         assert all('subtitle: "Tech Blog"' in path.read_text() for path in created)
-        assert all(yaml.safe_load(path.read_text().split('---')[1])['image'] == TECH_BLOG_IMAGE for path in created)
+        images = {yaml.safe_load(path.read_text().split('---')[1])["medium_id"]: yaml.safe_load(path.read_text().split('---')[1])["image"] for path in created}
+        assert images == {"aaaaaaaaaaaa": artwork, "dddddddddddd": TECH_BLOG_IMAGE}
         assert not make_posts(posts, records, write=True)
     print("Self-test passed")
 

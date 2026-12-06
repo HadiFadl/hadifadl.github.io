@@ -1,6 +1,6 @@
 <section id="conference-participation" class="separated" aria-labelledby="conference-participation-title">
-  <div class="research-view-toolbar"><div class="view-switch research-view-switch" role="group" aria-label="Display layout" data-view-target="conference-results" data-default-view="grid" hidden><button type="button" data-research-view="list" aria-controls="conference-results" aria-pressed="false">☰ List</button><button type="button" data-research-view="grid" aria-controls="conference-results" aria-pressed="true">▦ Grid</button></div></div>
-  <div class="stack research-view is-grid" id="conference-results">
+  <div class="research-view-toolbar"><div class="view-switch research-view-switch" role="group" aria-label="Display layout" data-view-target="conference-results" data-default-view="list" hidden><button type="button" data-research-view="list" aria-controls="conference-results" aria-pressed="true">☰ List</button><button type="button" data-research-view="grid" aria-controls="conference-results" aria-pressed="false">▦ Grid</button></div></div>
+  <div class="stack research-view is-list" id="conference-results">
     {% assign conferences = site.data.conference_participation | sort: 'sort_date' | reverse %}
     {% assign conference_publications = site.posts | where: 'type', 'publication' %}
     {% for conference in conferences %}

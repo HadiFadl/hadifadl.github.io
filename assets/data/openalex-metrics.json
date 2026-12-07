@@ -114,12 +114,6 @@
       "citations": 0
     },
     {
-      "id": "W7204526266",
-      "doi": "https://doi.org/10.2139/ssrn.7360141",
-      "title": "Revisiting Context-aware Data Quality Assessment in the AI Era",
-      "citations": 0
-    },
-    {
       "id": "W7239351313",
       "doi": "https://doi.org/10.1109/iconet71383.2026.11794683",
       "title": "Benchmarking Prompting Strategies for Agentic Data Quality Assessment",
@@ -132,5 +126,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-06T13:55:50+00:00"
+  "updated_at": "2026-12-07T16:14:19+00:00"
 }

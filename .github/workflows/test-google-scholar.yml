@@ -10,53 +10,65 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 4
     steps:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Install Requests and BeautifulSoup
+      - name: Install HTTP and HTML libraries
         run: python -m pip install requests beautifulsoup4 protego
-      - name: Test direct Google Scholar HTTP access
+      - name: Test ScraperAPI profile retrieval
+        env:
+          SCRAPERAPI_KEY: ${{ secrets.scraper_api }}
         run: |
           python -u - <<'PY'
+          import os
           import json
           import requests
           from bs4 import BeautifulSoup
+          from protego import Protego
 
+          key = os.environ.get("SCRAPERAPI_KEY", "").strip()
+          if not key:
+              raise SystemExit("Missing repository secret: scraper_api")
           base = "https://scholar.google.com"
           url = base + "/citations?user=X-tjT_EAAAAJ&hl=en"
           agent = "PersonalWebsiteMetricsTest/1.0"
-          headers = {"User-Agent": agent}
-          robots = requests.get(base + "/robots.txt", headers=headers, timeout=(10, 15))
-          print("robots.txt HTTP status:", robots.status_code)
-          robots.raise_for_status()
-          from protego import Protego
+          try:
+              robots = requests.get(base + "/robots.txt", headers={"User-Agent": agent}, timeout=(10, 15))
+              robots.raise_for_status()
+          except requests.RequestException:
+              raise SystemExit("Could not verify crawling rules")
           if not Protego.parse(robots.text).can_fetch(url, agent):
-              raise SystemExit("STOP: profile URL disallowed by robots.txt")
-          print("Requesting:", url)
-          response = requests.get(url, headers=headers, timeout=(10, 20), allow_redirects=False)
-          print("HTTP status:", response.status_code)
-          print("Content-Type:", response.headers.get("Content-Type"))
-          print("Response bytes:", len(response.content))
-          soup = BeautifulSoup(response.content, "html.parser")
-          print("HTML title:", soup.title.get_text(strip=True) if soup.title else None)
-          if response.is_redirect:
-              print("Redirect returned; not following automatically.")
-              raise SystemExit("Redirect prevents direct retrieval")
+              raise SystemExit("Profile URL disallowed by robots.txt")
+          print("Public profile URL:", url)
+          print("Maximum credit cost: 25; standard API only")
+          try:
+              response = requests.get(
+                  "https://api.scraperapi.com/",
+                  params={"api_key": key, "url": url, "max_cost": 25},
+                  timeout=(10, 80), allow_redirects=False
+              )
+          except requests.RequestException as exc:
+              raise SystemExit("API request failed: " + type(exc).__name__)
+          print("API HTTP status:", response.status_code)
+          print("Reported credit cost:", response.headers.get("sa-credit-cost", "not reported"))
           if response.status_code != 200:
-              raise SystemExit("Direct access unsuccessful; no retry")
+              raise SystemExit("API returned an unsuccessful status; no retry")
+          soup = BeautifulSoup(response.content, "html.parser")
           author = soup.select_one("#gsc_prf_in")
-          rows = soup.select("#gsc_rsb_st tr")
+          if not author or "hadi" not in author.get_text(strip=True).casefold() or "fadl" not in author.get_text(strip=True).casefold():
+              raise SystemExit("Expected author profile missing")
           metrics = {}
-          for row in rows:
+          for row in soup.select("#gsc_rsb_st tr"):
               cells = row.select("td")
               if len(cells) == 3:
                   label = cells[0].get_text(strip=True)
-                  metrics[label] = {
-                      "all": int(cells[1].get_text(strip=True).replace(",", "")),
-                      "recent": int(cells[2].get_text(strip=True).replace(",", ""))
-                  }
+                  values = [c.get_text(strip=True).replace(",", "") for c in cells[1:]]
+                  if all(v.isdigit() for v in values):
+                      metrics[label] = {"all": int(values[0]), "recent": int(values[1])}
+          if not all(k in metrics for k in ("Citations", "h-index", "i10-index")):
+              raise SystemExit("Expected metrics missing")
           publications = []
           for row in soup.select("tr.gsc_a_tr"):
               title = row.select_one(".gsc_a_at")
@@ -64,11 +76,6 @@ jobs:
               if title:
                   raw = cites.get_text(strip=True).replace(",", "") if cites else ""
                   publications.append({"title": title.get_text(strip=True), "citations": int(raw) if raw.isdigit() else None})
-          if not author or not all(k in metrics for k in ("Citations", "h-index", "i10-index")):
-              body = soup.get_text(" ", strip=True).lower()
-              if any(x in body for x in ("unusual traffic", "captcha", "not a robot", "automated queries")):
-                  print("Possible automated-access challenge detected.")
-              raise SystemExit("Expected author profile/metrics missing")
           more = soup.select_one("#gsc_bpf_more")
           print(json.dumps({
               "author": author.get_text(strip=True),

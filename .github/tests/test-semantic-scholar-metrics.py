@@ -1,0 +1,41 @@
+import importlib.util
+import pathlib
+import unittest
+
+spec = importlib.util.spec_from_file_location("semantic", pathlib.Path(__file__).resolve().parents[1] / "scripts" / "refresh-semantic-scholar-metrics.py")
+semantic = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(semantic)
+
+class SnapshotTests(unittest.TestCase):
+    def fixture(self):
+        return {"authorId": semantic.AUTHOR, "paperCount": 2, "citationCount": 12, "hIndex": 1,
+                "papers": [{"paperId": "a", "title": "First", "externalIds": {"DOI": "10.1234/example"}, "citationCount": 12},
+                           {"paperId": "b", "title": "Second", "externalIds": None, "citationCount": 0}]}
+
+    def test_counts(self):
+        data = semantic.snapshot(self.fixture())
+        self.assertEqual(data["i10_index"], 1)
+        self.assertEqual(data["profile_entries"], 2)
+        self.assertEqual(data["works"][1]["citations"], 0)
+        self.assertEqual(data["works"][0]["doi"], "10.1234/example")
+
+    def test_wrong_author(self):
+        data = self.fixture()
+        data["authorId"] = "wrong"
+        with self.assertRaises(ValueError):
+            semantic.snapshot(data)
+
+    def test_partial(self):
+        data = self.fixture()
+        data["paperCount"] = 3
+        with self.assertRaises(ValueError):
+            semantic.snapshot(data)
+
+    def test_duplicate(self):
+        data = self.fixture()
+        data["papers"][1]["paperId"] = "a"
+        with self.assertRaises(ValueError):
+            semantic.snapshot(data)
+
+if __name__ == "__main__":
+    unittest.main()

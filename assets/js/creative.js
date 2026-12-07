@@ -80,9 +80,9 @@ if('IntersectionObserver' in window){
 // Public metrics snapshots only; API keys never enter the browser.
 document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
  var keys=['citations','h_index','i10_index','coauthors'],status=section.querySelector('[data-openalex-status]');
- var providers={openalex:{id:'A5022962261',name:'OpenAlex',profile:'https://openalex.org/A5022962261',snapshot:section.dataset.snapshot,file:'openalex-metrics.json',cache:'portfolio-openalex-A5022962261-v1',fourth:'coauthors',label:'Co-authors',scope:'Co-authors are distinct indexed author IDs, excluding this profile.'},scholar:{id:'X-tjT_EAAAAJ',name:'Google Scholar',profile:'https://scholar.google.com/citations?user=X-tjT_EAAAAJ',snapshot:section.dataset.scholarSnapshot,file:'google-scholar-metrics.json',cache:'portfolio-google-scholar-X-tjT_EAAAAJ-v1',fourth:'profile_entries',label:'Profile entries',scope:'Profile entries include all Google Scholar records, which may include non-research articles.'}};
+ var providers={openalex:{id:'A5022962261',name:'OpenAlex',profile:'https://openalex.org/A5022962261',snapshot:section.dataset.snapshot,file:'openalex-metrics.json',cache:'portfolio-openalex-A5022962261-v1',fourth:'coauthors',label:'Co-authors',scope:'Co-authors are distinct indexed author IDs, excluding this profile.'},scholar:{id:'X-tjT_EAAAAJ',name:'Google Scholar',profile:'https://scholar.google.com/citations?user=X-tjT_EAAAAJ',snapshot:section.dataset.scholarSnapshot,file:'google-scholar-metrics.json',cache:'portfolio-google-scholar-X-tjT_EAAAAJ-v1',fourth:'profile_entries',label:'Profile entries',scope:'Profile entries include all Google Scholar records, which may include non-research articles.'},semantic:{id:'90642309',name:'Semantic Scholar',profile:'https://www.semanticscholar.org/author/Hadi-Fadlallah/90642309',snapshot:section.dataset.semanticSnapshot,file:'semantic-scholar-metrics.json',cache:'portfolio-semantic-scholar-90642309-v1',fourth:'profile_entries',label:'Indexed records',scope:'The i10-index is calculated from Semantic Scholar indexed records, which may include separate versions of the same work.'}};
  var selected='scholar',snapshots={},current=null,visible=false,frame=0,animated=false;
- try{var saved=localStorage.getItem('portfolio-research-provider');if(Object.hasOwn(providers,saved))selected=saved;}catch(e){}
+ try{var saved=localStorage.getItem('portfolio-research-provider');if(Object.prototype.hasOwnProperty.call(providers,saved))selected=saved;}catch(e){}
  var switches=section.querySelectorAll('[data-research-provider]');
  var values=keys.map(function(k){return section.querySelector('[data-openalex-value="'+k+'"]');});
  function valid(data,provider){var config=providers[provider];return data&&data.author_id===config.id&&typeof data.updated_at==='string'&&Number.isFinite(Date.parse(data.updated_at))&&['citations','h_index','i10_index',config.fourth].every(function(k){return Number.isSafeInteger(data[k])&&data[k]>=0;});}
@@ -127,7 +127,8 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
   cards.forEach(function(card){
    var doi=doiKey(card.entry.dataset.publicationDoi),title=titleKey(card.entry.dataset.title);
    var matches=doi?byDoi.get(doi):byTitle.get(title);
-   if(selected==='scholar'&&!matches)matches=byTitle.get(title);
+   if(!matches&&selected==='scholar')matches=byTitle.get(title);
+   if(!matches&&selected==='semantic'){var exact=byTitle.get(title);if(exact&&exact.length===1&&(!doi||!doiKey(exact[0].doi)))matches=exact;}
    var work=matches&&matches.length===1?matches[0]:null;
    card.count=work?work.citations:null;
    if(card.value)card.value.textContent=work?work.citations.toLocaleString('en-US'):'—';
@@ -144,6 +145,7 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
   section.querySelectorAll('[data-impact-logo]').forEach(function(logo){logo.hidden=logo.dataset.impactLogo!==selected;});
   var link=section.querySelector('[data-impact-profile]');link.href=provider.profile;link.textContent=provider.name+' profile ↗';
   section.querySelector('[data-impact-fourth-label]').textContent=provider.label;
+  section.querySelector('[data-impact-third-label]').textContent=selected==='semantic'?'i10-index (calculated)':'i10-index';
   section.querySelector('[data-impact-scope]').textContent=provider.scope+" Publication filters below reflect this website's own records.";
   render(1);publicationCounts(current);
   status.textContent=current?'Updated '+new Date(current.updated_at).toISOString().slice(0,16).replace('T',' ')+' (UTC)':'Statistics awaiting first successful refresh.';
@@ -157,7 +159,7 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
  }
  Object.keys(providers).forEach(function(provider){try{accept(JSON.parse(localStorage.getItem(providers[provider].cache)),provider);}catch(e){}});
  switches.forEach(function(button){button.addEventListener('click',function(){
-  var next=button.dataset.researchProvider;if(next===selected||!Object.hasOwn(providers,next))return;
+  var next=button.dataset.researchProvider;if(next===selected||!Object.prototype.hasOwnProperty.call(providers,next))return;
   selected=next;try{localStorage.setItem('portfolio-research-provider',selected);}catch(e){}
   showProvider();
  });});

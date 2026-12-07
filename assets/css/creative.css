@@ -232,3 +232,8 @@ html[data-theme=dark] .experience-tone-amber{--experience-tint:#e8be7720}
 .research-provider-switch[hidden],.research-impact [data-impact-logo][hidden]{display:none}
 .research-impact [data-impact-logo]{display:flex;align-items:center}
 @media(max-width:480px){.research-impact-controls{width:100%;justify-content:space-between;gap:6px}.research-provider-switch button{padding:5px 7px}}
+
+/* Three research providers: wrap cleanly on small screens. */
+.research-provider-switch{flex-wrap:wrap;max-width:100%}
+.research-impact-controls{max-width:100%}
+@media(max-width:480px){.research-provider-switch{width:100%;display:flex}.research-provider-switch button{flex:1 1 auto;white-space:normal}}

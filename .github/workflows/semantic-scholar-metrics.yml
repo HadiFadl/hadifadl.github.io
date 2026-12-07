@@ -1,0 +1,39 @@
+name: Refresh Semantic Scholar metrics
+on:
+  schedule:
+    - cron: '31 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/semantic-scholar-metrics.yml'
+      - '.github/scripts/refresh-semantic-scholar-metrics.py'
+permissions:
+  contents: write
+concurrency:
+  group: semantic-scholar-metrics-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - name: Test snapshot validation
+        run: python3 .github/tests/test-semantic-scholar-metrics.py
+      - name: Refresh public snapshot
+        env:
+          SEMANTIC_SCHOLAR_API: ${{ secrets.SEMANTIC_SCHOLAR_API }}
+        run: python3 .github/scripts/refresh-semantic-scholar-metrics.py
+      - name: Save snapshot
+        run: |
+          git add assets/data/semantic-scholar-metrics.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh Semantic Scholar research metrics"
+          git pull --rebase origin master
+          git push origin HEAD:master

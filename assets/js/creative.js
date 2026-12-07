@@ -81,7 +81,7 @@ if('IntersectionObserver' in window){
 document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
  var keys=['citations','h_index','i10_index','coauthors'],status=section.querySelector('[data-openalex-status]');
  var providers={openalex:{id:'A5022962261',name:'OpenAlex',profile:'https://openalex.org/A5022962261',snapshot:section.dataset.snapshot,file:'openalex-metrics.json',cache:'portfolio-openalex-A5022962261-v1',fourth:'coauthors',label:'Co-authors',scope:'Co-authors are distinct indexed author IDs, excluding this profile.'},scholar:{id:'X-tjT_EAAAAJ',name:'Google Scholar',profile:'https://scholar.google.com/citations?user=X-tjT_EAAAAJ',snapshot:section.dataset.scholarSnapshot,file:'google-scholar-metrics.json',cache:'portfolio-google-scholar-X-tjT_EAAAAJ-v1',fourth:'profile_entries',label:'Profile entries',scope:'Profile entries include all Google Scholar records, which may include non-research articles.'}};
- var selected='openalex',snapshots={},current=null,visible=false,frame=0,animated=false;
+ var selected='scholar',snapshots={},current=null,visible=false,frame=0,animated=false;
  try{var saved=localStorage.getItem('portfolio-research-provider');if(Object.hasOwn(providers,saved))selected=saved;}catch(e){}
  var switches=section.querySelectorAll('[data-research-provider]');
  var values=keys.map(function(k){return section.querySelector('[data-openalex-value="'+k+'"]');});

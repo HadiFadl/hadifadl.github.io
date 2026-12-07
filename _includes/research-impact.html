@@ -1,17 +1,17 @@
 <section class="research-impact" data-openalex-metrics data-snapshot="{{ '/assets/data/openalex-metrics.json' | relative_url }}" data-scholar-snapshot="{{ '/assets/data/google-scholar-metrics.json' | relative_url }}" aria-labelledby="research-impact-title">
   <header class="research-impact-header">
-    <h2 id="research-impact-title"><span data-impact-logo="openalex">{% include openalex-mark.html %}</span><span data-impact-logo="scholar" hidden><svg class="research-impact-logo" width="23" height="23" role="img" aria-label="Google Scholar" focusable="false" fill="currentColor" viewBox="0 0 24 24"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></span>Research impact</h2>
+    <h2 id="research-impact-title"><span data-impact-logo="openalex" hidden>{% include openalex-mark.html %}</span><span data-impact-logo="scholar"><svg class="research-impact-logo" width="23" height="23" role="img" aria-label="Google Scholar" focusable="false" fill="currentColor" viewBox="0 0 24 24"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></span>Research impact</h2>
     <div class="research-impact-controls">
       <div class="view-switch research-provider-switch" data-research-provider-switch role="group" aria-label="Research metrics provider" hidden>
-        <button type="button" data-research-provider="openalex" aria-pressed="true">OpenAlex</button>
-        <button type="button" data-research-provider="scholar" aria-pressed="false">Google Scholar</button>
+        <button type="button" data-research-provider="openalex" aria-pressed="false">OpenAlex</button>
+        <button type="button" data-research-provider="scholar" aria-pressed="true">Google Scholar</button>
       </div>
-      <a data-impact-profile href="https://openalex.org/A5022962261">OpenAlex profile ↗</a>
+      <a data-impact-profile href="https://scholar.google.com/citations?user=X-tjT_EAAAAJ">Google Scholar profile ↗</a>
     </div>
   </header>
   <div class="research-impact-grid">
     {% assign metric_keys = 'citations|h_index|i10_index|coauthors' | split: '|' %}
-    {% assign metric_labels = 'Citations|h-index|i10-index|Co-authors' | split: '|' %}
+    {% assign metric_labels = 'Citations|h-index|i10-index|Profile entries' | split: '|' %}
     {% for key in metric_keys %}
     <div class="research-impact-card">
       <strong data-openalex-value="{{ key }}">—</strong>
@@ -20,6 +20,6 @@
     {% endfor %}
   </div>
   <p class="research-impact-note"><span data-openalex-status role="status">Statistics awaiting first successful refresh.</span></p>
-  <p class="research-impact-scope" data-impact-scope>Co-authors are distinct indexed author IDs, excluding this profile. Publication filters below reflect this website's own records.</p>
+  <p class="research-impact-scope" data-impact-scope>Profile entries include all Google Scholar records, which may include non-research articles. Publication filters below reflect this website's own records.</p>
   <p class="research-impact-scope">The metrics above may differ from those on other platforms due to differences in coverage and calculation methods.</p>
 </section>

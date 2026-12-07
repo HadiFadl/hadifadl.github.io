@@ -9,8 +9,8 @@ spec.loader.exec_module(semantic)
 class SnapshotTests(unittest.TestCase):
     def fixture(self):
         return {"authorId": semantic.AUTHOR, "paperCount": 2, "citationCount": 12, "hIndex": 1,
-                "papers": [{"paperId": "a", "title": "First", "externalIds": {"DOI": "10.1234/example"}, "citationCount": 12},
-                           {"paperId": "b", "title": "Second", "externalIds": None, "citationCount": 0}]}
+                "papers": [{"paperId": "a", "title": "First", "externalIds": {"DOI": "10.1234/example"}, "citationCount": 12, "authors": [{"authorId": semantic.AUTHOR}, {"authorId": "one"}]},
+                           {"paperId": "b", "title": "Second", "externalIds": None, "citationCount": 0, "authors": [{"authorId": semantic.AUTHOR}, {"authorId": "one"}, {"authorId": "two"}, {"authorId": None}]}]}
 
     def test_counts(self):
         data = semantic.snapshot(self.fixture())
@@ -18,6 +18,12 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(data["profile_entries"], 2)
         self.assertEqual(data["works"][1]["citations"], 0)
         self.assertEqual(data["works"][0]["doi"], "10.1234/example")
+
+    def test_distinct_coauthors(self):
+        self.assertEqual(semantic.snapshot(self.fixture())["coauthors"], 2)
+        data = self.fixture()
+        del data["papers"][0]["authors"]
+        self.assertIsNone(semantic.snapshot(data)["coauthors"])
 
     def test_wrong_author(self):
         data = self.fixture()

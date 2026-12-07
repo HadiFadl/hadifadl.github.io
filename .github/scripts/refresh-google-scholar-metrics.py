@@ -64,12 +64,22 @@ def snapshot(payload):
         seen.add(ident)
         works.append({"id": ident, "doi": DOIS.get(ident), "title": title,
                       "citations": integer(row["cited_by"])})
+    # The profile co-author list is not necessarily an exhaustive collaborator list.
+    listed = payload.get("co_authors")
+    coauthors = None
+    if isinstance(listed, list):
+        ids = {row["user_id"] for row in listed
+               if isinstance(row, dict) and isinstance(row.get("user_id"), str)
+               and row["user_id"] and row["user_id"] != AUTHOR}
+        coauthors = len(ids) if all(isinstance(row, dict) and isinstance(row.get("user_id"), str)
+                                    and row["user_id"] for row in listed) else None
     metrics = payload["metrics"]
     result = {"author_id": AUTHOR,
               "citations": integer(metrics["citations"]["all"]),
               "h_index": integer(metrics["h_index"]["all"]),
               "i10_index": integer(metrics["i10_index"]["all"]),
               "profile_entries": count,
+              "coauthors": coauthors,
               "works": works,
               "updated_at": payload["fetched_at"]}
     timestamp(result["updated_at"])
@@ -87,7 +97,7 @@ def main():
             data = snapshot(json.load(response))
         if DEST.exists():
             old = json.loads(DEST.read_text(encoding="utf-8"))
-            if timestamp(data["updated_at"]) <= timestamp(old["updated_at"]):
+            if timestamp(data["updated_at"]) < timestamp(old["updated_at"]) or (timestamp(data["updated_at"]) == timestamp(old["updated_at"]) and "coauthors" in old):
                 print("No newer Google Scholar snapshot; keeping existing data.")
                 return 0
         DEST.parent.mkdir(parents=True, exist_ok=True)

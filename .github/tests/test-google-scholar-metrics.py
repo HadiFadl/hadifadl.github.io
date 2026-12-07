@@ -12,12 +12,19 @@ class SnapshotTests(unittest.TestCase):
         return {"user_id": scholar.AUTHOR, "next_page": None, "count": 1,
                 "articles": [{"citation_id": scholar.AUTHOR + ":35N4QoGY0k4C", "title": "Old title", "cited_by": 0}],
                 "metrics": {"citations": {"all": 0}, "h_index": {"all": 0}, "i10_index": {"all": 0}},
+                "co_authors": [{"user_id": "one"}, {"user_id": "one"}, {"user_id": scholar.AUTHOR}, {"user_id": "two"}],
                 "fetched_at": "2026-12-07T22:11:49.373Z"}
 
     def test_zero_and_explicit_mapping(self):
         data = scholar.snapshot(self.fixture())
         self.assertEqual(data["works"][0]["citations"], 0)
         self.assertEqual(data["works"][0]["doi"], "10.2139/ssrn.7360141")
+
+    def test_listed_coauthors(self):
+        self.assertEqual(scholar.snapshot(self.fixture())["coauthors"], 2)
+        data = self.fixture()
+        del data["co_authors"]
+        self.assertIsNone(scholar.snapshot(data)["coauthors"])
 
     def test_wrong_author(self):
         data = self.fixture()

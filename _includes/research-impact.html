@@ -3,24 +3,24 @@
     <h2 id="research-impact-title"><span data-impact-logo="openalex" hidden>{% include openalex-mark.html %}</span><span data-impact-logo="scholar"><svg class="research-impact-logo" width="23" height="23" role="img" aria-label="Google Scholar" focusable="false" fill="currentColor" viewBox="0 0 24 24"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></span><span data-impact-logo="semantic" hidden><svg class="research-impact-logo" width="23" height="23" role="img" aria-label="Semantic Scholar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h5c2 0 4 1 4 3v12c0-2-2-3-4-3H3zM12 8c0-2 2-3 4-3h5v12h-5c-2 0-4 1-4 3"/><path d="M16 9h2m-2 4h2M6 9h2m-2 4h2"/></svg></span>Research impact</h2>
     <div class="research-impact-controls">
       <div class="view-switch research-provider-switch" data-research-provider-switch role="group" aria-label="Research metrics provider" hidden>
-        <button type="button" data-research-provider="openalex" aria-pressed="false">OpenAlex</button>
-        <button type="button" data-research-provider="scholar" aria-pressed="true">Google Scholar</button>
-        <button type="button" data-research-provider="semantic" aria-pressed="false">Semantic Scholar</button>
+        <button type="button" data-research-provider="openalex" aria-pressed="false"><span class="research-provider-icon" aria-hidden="true">{% include openalex-mark.html %}</span><span>OpenAlex</span></button>
+        <button type="button" data-research-provider="scholar" aria-pressed="true"><span class="research-provider-icon" aria-hidden="true"><svg class="research-impact-logo" width="23" height="23" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></span><span>Google Scholar</span></button>
+        <button type="button" data-research-provider="semantic" aria-pressed="false"><span class="research-provider-icon" aria-hidden="true"><svg class="research-impact-logo" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h5c2 0 4 1 4 3v12c0-2-2-3-4-3H3zM12 8c0-2 2-3 4-3h5v12h-5c-2 0-4 1-4 3"/><path d="M16 9h2m-2 4h2M6 9h2m-2 4h2"/></svg></span><span>Semantic Scholar</span></button>
       </div>
       <a data-impact-profile href="https://scholar.google.com/citations?user=X-tjT_EAAAAJ">Google Scholar profile ↗</a>
     </div>
   </header>
   <div class="research-impact-grid">
-    {% assign metric_keys = 'citations|h_index|i10_index|coauthors' | split: '|' %}
-    {% assign metric_labels = 'Citations|h-index|i10-index|Profile entries' | split: '|' %}
+    {% assign metric_keys = 'citations|h_index|i10_index|profile_entries|coauthors' | split: '|' %}
+    {% assign metric_labels = 'Citations|h-index|i10-index|Profile entries|Listed co-authors' | split: '|' %}
     {% for key in metric_keys %}
     <div class="research-impact-card">
       <strong data-openalex-value="{{ key }}">—</strong>
-      <span class="experience-metric-label"{% if key == 'coauthors' %} data-impact-fourth-label{% elsif key == 'i10_index' %} data-impact-third-label{% endif %}>{{ metric_labels[forloop.index0] }}</span>
+      <span class="experience-metric-label"{% if key == 'profile_entries' %} data-impact-fourth-label{% elsif key == 'coauthors' %} data-impact-fifth-label{% elsif key == 'i10_index' %} data-impact-third-label{% endif %}>{{ metric_labels[forloop.index0] }}</span>
     </div>
     {% endfor %}
   </div>
   <p class="research-impact-note"><span data-openalex-status role="status">Statistics awaiting first successful refresh.</span></p>
-  <p class="research-impact-scope" data-impact-scope>Profile entries include all Google Scholar records, which may include non-research articles. Publication filters below reflect this website's own records.</p>
+  <p class="research-impact-scope" data-impact-scope>Profile entries may include non-research articles. Listed co-authors are those shown on the Google Scholar profile, not necessarily all collaborators. Publication filters below reflect this website's own records.</p>
   <p class="research-impact-scope">The metrics above may differ from those on other platforms due to differences in coverage and calculation methods.</p>
 </section>

@@ -79,15 +79,15 @@ if('IntersectionObserver' in window){
 }
 // Public metrics snapshots only; API keys never enter the browser.
 document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
- var keys=['citations','h_index','i10_index','coauthors'],status=section.querySelector('[data-openalex-status]');
- var providers={openalex:{id:'A5022962261',name:'OpenAlex',profile:'https://openalex.org/A5022962261',snapshot:section.dataset.snapshot,file:'openalex-metrics.json',cache:'portfolio-openalex-A5022962261-v1',fourth:'coauthors',label:'Co-authors',scope:'Co-authors are distinct indexed author IDs, excluding this profile.'},scholar:{id:'X-tjT_EAAAAJ',name:'Google Scholar',profile:'https://scholar.google.com/citations?user=X-tjT_EAAAAJ',snapshot:section.dataset.scholarSnapshot,file:'google-scholar-metrics.json',cache:'portfolio-google-scholar-X-tjT_EAAAAJ-v1',fourth:'profile_entries',label:'Profile entries',scope:'Profile entries include all Google Scholar records, which may include non-research articles.'},semantic:{id:'90642309',name:'Semantic Scholar',profile:'https://www.semanticscholar.org/author/Hadi-Fadlallah/90642309',snapshot:section.dataset.semanticSnapshot,file:'semantic-scholar-metrics.json',cache:'portfolio-semantic-scholar-90642309-v1',fourth:'profile_entries',label:'Indexed records',scope:'The i10-index is calculated from Semantic Scholar indexed records, which may include separate versions of the same work.'}};
+ var keys=['citations','h_index','i10_index','profile_entries','coauthors'],status=section.querySelector('[data-openalex-status]');
+ var providers={openalex:{id:'A5022962261',name:'OpenAlex',profile:'https://openalex.org/A5022962261',snapshot:section.dataset.snapshot,file:'openalex-metrics.json',cache:'portfolio-openalex-A5022962261-v2',label:'Indexed records',coauthorLabel:'Co-authors',scope:'Co-authors are distinct indexed author IDs across works, excluding this profile.'},scholar:{id:'X-tjT_EAAAAJ',name:'Google Scholar',profile:'https://scholar.google.com/citations?user=X-tjT_EAAAAJ',snapshot:section.dataset.scholarSnapshot,file:'google-scholar-metrics.json',cache:'portfolio-google-scholar-X-tjT_EAAAAJ-v2',label:'Profile entries',coauthorLabel:'Listed co-authors',scope:'Profile entries may include non-research articles. Listed co-authors are those returned from the Google Scholar profile, not necessarily all collaborators.'},semantic:{id:'90642309',name:'Semantic Scholar',profile:'https://www.semanticscholar.org/author/Hadi-Fadlallah/90642309',snapshot:section.dataset.semanticSnapshot,file:'semantic-scholar-metrics.json',cache:'portfolio-semantic-scholar-90642309-v2',label:'Indexed records',coauthorLabel:'Co-authors',scope:'The i10-index is calculated from indexed records, which may include separate versions of a work. Co-authors count distinct resolved author IDs across indexed papers, excluding this profile.'}};
  var selected='scholar',snapshots={},current=null,visible=false,frame=0,animated=false;
  try{var saved=localStorage.getItem('portfolio-research-provider');if(Object.prototype.hasOwnProperty.call(providers,saved))selected=saved;}catch(e){}
  var switches=section.querySelectorAll('[data-research-provider]');
  var values=keys.map(function(k){return section.querySelector('[data-openalex-value="'+k+'"]');});
- function valid(data,provider){var config=providers[provider];return data&&data.author_id===config.id&&typeof data.updated_at==='string'&&Number.isFinite(Date.parse(data.updated_at))&&['citations','h_index','i10_index',config.fourth].every(function(k){return Number.isSafeInteger(data[k])&&data[k]>=0;});}
+ function valid(data,provider){var config=providers[provider];return data&&data.author_id===config.id&&typeof data.updated_at==='string'&&Number.isFinite(Date.parse(data.updated_at))&&['citations','h_index','i10_index'].every(function(k){return Number.isSafeInteger(data[k])&&data[k]>=0;});}
  function render(fraction){
-  keys.forEach(function(k,i){var actual=k==='coauthors'?providers[selected].fourth:k;values[i].textContent=current?Math.round(current[actual]*fraction).toLocaleString('en-US'):'—';});
+  keys.forEach(function(k,i){var value=current&&current[k];if(k==='profile_entries'&&current&&selected==='openalex'&&!Number.isSafeInteger(value)&&Array.isArray(current.works))value=current.works.length;values[i].textContent=Number.isSafeInteger(value)&&value>=0?Math.round(value*fraction).toLocaleString('en-US'):'—';});
  }
  function finish(){if(frame)cancelAnimationFrame(frame);frame=0;render(1);}
  function animate(){
@@ -145,6 +145,7 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
   section.querySelectorAll('[data-impact-logo]').forEach(function(logo){logo.hidden=logo.dataset.impactLogo!==selected;});
   var link=section.querySelector('[data-impact-profile]');link.href=provider.profile;link.textContent=provider.name+' profile ↗';
   section.querySelector('[data-impact-fourth-label]').textContent=provider.label;
+  section.querySelector('[data-impact-fifth-label]').textContent=provider.coauthorLabel;
   section.querySelector('[data-impact-third-label]').textContent=selected==='semantic'?'i10-index (calculated)':'i10-index';
   section.querySelector('[data-impact-scope]').textContent=provider.scope+" Publication filters below reflect this website's own records.";
   render(1);publicationCounts(current);

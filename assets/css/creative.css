@@ -237,3 +237,10 @@ html[data-theme=dark] .experience-tone-amber{--experience-tint:#e8be7720}
 .research-provider-switch{flex-wrap:wrap;max-width:100%}
 .research-impact-controls{max-width:100%}
 @media(max-width:480px){.research-provider-switch{width:100%;display:flex}.research-provider-switch button{flex:1 1 auto;white-space:normal}}
+
+/* Five research metrics; keep the academic-service strip unaffected. */
+[data-openalex-metrics] .research-impact-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.research-provider-switch button{display:inline-flex;align-items:center;justify-content:center;gap:5px}
+.research-provider-icon{display:inline-flex;align-items:center;justify-content:center;flex:0 0 13px}
+.research-provider-icon .research-impact-logo{width:13px;height:13px;flex:0 0 13px;color:currentColor}
+@media(max-width:600px){[data-openalex-metrics] .research-impact-grid{grid-template-columns:repeat(6,minmax(0,1fr));padding:0}[data-openalex-metrics] .research-impact-card{grid-column:span 2;padding:8px 5px;border-top:0;border-left:1px solid var(--line)}[data-openalex-metrics] .research-impact-card:nth-child(1),[data-openalex-metrics] .research-impact-card:nth-child(4){border-left:0}[data-openalex-metrics] .research-impact-card:nth-child(n+4){grid-column:span 3;border-top:1px solid var(--line)}}

@@ -11,7 +11,7 @@ import urllib.request
 AUTHOR = "90642309"
 DEST = pathlib.Path("assets/data/semantic-scholar-metrics.json")
 API = "https://api.semanticscholar.org/graph/v1/author/" + AUTHOR
-FIELDS = "name,paperCount,citationCount,hIndex,papers.title,papers.externalIds,papers.citationCount"
+FIELDS = "name,paperCount,citationCount,hIndex,papers.title,papers.externalIds,papers.citationCount,papers.authors"
 
 def integer(value):
     if type(value) is not int or value < 0:
@@ -25,7 +25,8 @@ def snapshot(data):
     rows = data["papers"]
     if not isinstance(rows, list) or not rows or len(rows) != count:
         raise ValueError("Incomplete publication list")
-    works, seen = [], set()
+    works, seen, coauthors = [], set(), set()
+    author_lists_available = True
     for row in rows:
         ident, title = row["paperId"], row["title"]
         if not isinstance(ident, str) or not ident or ident in seen:
@@ -33,6 +34,14 @@ def snapshot(data):
         if not isinstance(title, str) or not title.strip():
             raise ValueError("Missing title")
         seen.add(ident)
+        authors = row.get("authors")
+        if not isinstance(authors, list) or not authors or len(authors) >= 500:
+            author_lists_available = False
+        else:
+            for author in authors:
+                aid = author.get("authorId") if isinstance(author, dict) else None
+                if isinstance(aid, str) and aid and aid != AUTHOR:
+                    coauthors.add(aid)
         doi = (row.get("externalIds") or {}).get("DOI")
         if doi is not None and not isinstance(doi, str):
             raise ValueError("Invalid DOI")
@@ -41,7 +50,8 @@ def snapshot(data):
     return {"author_id": AUTHOR, "citations": integer(data["citationCount"]),
             "h_index": integer(data["hIndex"]),
             "i10_index": sum(w["citations"] >= 10 for w in works),
-            "profile_entries": count, "works": sorted(works, key=lambda w: w["id"]),
+            "profile_entries": count, "coauthors": len(coauthors) if author_lists_available else None,
+            "works": sorted(works, key=lambda w: w["id"]),
             "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}
 
 def main():

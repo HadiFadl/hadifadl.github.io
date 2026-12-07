@@ -67,6 +67,7 @@ def snapshot():
                 if aid.startswith("A") and aid[1:].isdigit() and aid != AUTHOR:
                     coauthors.add(aid)
         cursor = page["meta"]["next_cursor"]
+    result["profile_entries"] = len(works)
     result["coauthors"] = len(coauthors)
     result["works"] = sorted(works, key=lambda work: work["id"])
     result["updated_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")

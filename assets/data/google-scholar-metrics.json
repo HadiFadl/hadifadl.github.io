@@ -1,0 +1,142 @@
+{
+  "author_id": "X-tjT_EAAAAJ",
+  "citations": 153,
+  "h_index": 7,
+  "i10_index": 4,
+  "profile_entries": 22,
+  "works": [
+    {
+      "id": "X-tjT_EAAAAJ:zYLM7Y9cAGgC",
+      "doi": "10.1145/3603707",
+      "title": "Context-aware big data quality assessment: a scoping review",
+      "citations": 59
+    },
+    {
+      "id": "X-tjT_EAAAAJ:ufrVoPGSRksC",
+      "doi": "10.1145/3603706",
+      "title": "BIGQA: Declarative big data quality assessment",
+      "citations": 27
+    },
+    {
+      "id": "X-tjT_EAAAAJ:W7OEmFMy1HYC",
+      "doi": "10.1109/imcet59736.2023.10368231",
+      "title": "CTXDQ: An automated context-driven data quality assessment",
+      "citations": 13
+    },
+    {
+      "id": "X-tjT_EAAAAJ:u-x6o8ySG0sC",
+      "doi": null,
+      "title": "RaDEn: A scalable and efficient radiation data engineering.",
+      "citations": 11
+    },
+    {
+      "id": "X-tjT_EAAAAJ:_FxGoFyzp5QC",
+      "doi": "10.1504/ijdmmm.2025.150987",
+      "title": "Automated big data quality assessment using knowledge graph embeddings",
+      "citations": 9
+    },
+    {
+      "id": "X-tjT_EAAAAJ:Y0pCki6q_DkC",
+      "doi": "10.1109/imcet59736.2023.10368261",
+      "title": "Addressing the velocity challenge of big data in radiation pollution monitoring: Implementation and demonstration",
+      "citations": 7
+    },
+    {
+      "id": "X-tjT_EAAAAJ:d1gkVwhDpl0C",
+      "doi": null,
+      "title": "ORADIEX: A big data driven smart framework for real-time surveillance and analysis of individual exposure to radioactive pollution.",
+      "citations": 7
+    },
+    {
+      "id": "X-tjT_EAAAAJ:Se3iqnhoufwC",
+      "doi": "10.1109/menacomm69507.2026.11532938",
+      "title": "Agentic AI for Context-Aware and Autonomous Data Quality Assessment",
+      "citations": 4
+    },
+    {
+      "id": "X-tjT_EAAAAJ:UebtZRa9Y70C",
+      "doi": "10.1109/menacomm69507.2026.11532924",
+      "title": "A Retrieval-Augmented Framework for Executable Context-Aware Data Quality Assessment",
+      "citations": 3
+    },
+    {
+      "id": "X-tjT_EAAAAJ:LkGwnXOMwfcC",
+      "doi": "10.1016/j.procs.2026.03.101",
+      "title": "Next-Generation Multimodal Data Governance in Healthcare: Integrating Blockchain, Quality Assurance, and Semantic Intelligence",
+      "citations": 3
+    },
+    {
+      "id": "X-tjT_EAAAAJ:WF5omc3nYNoC",
+      "doi": "10.1109/menacomm62946.2025.10910992",
+      "title": "FedDQ: An Intelligent Federated Data Quality Assessment for Wireless Sensors Network",
+      "citations": 3
+    },
+    {
+      "id": "X-tjT_EAAAAJ:lSLTfruPkqcC",
+      "doi": "10.48550/arxiv.2608.14765",
+      "title": "Agentic Data Cleaning Without a Clean Reference: An Experimental Study of Capabilities and Trade-offs",
+      "citations": 2
+    },
+    {
+      "id": "X-tjT_EAAAAJ:3fE2CSJIrl8C",
+      "doi": "10.13140/rg.2.2.24319.98721",
+      "title": "An Integrated Context-Aware Framework for Data Quality in the Domain of Big Data",
+      "citations": 2
+    },
+    {
+      "id": "X-tjT_EAAAAJ:kNdYIx-mwKoC",
+      "doi": "10.2139/ssrn.7159578",
+      "title": "A Conceptual Reference Architecture for Closed-Loop Intelligent Data Quality Governance",
+      "citations": 1
+    },
+    {
+      "id": "X-tjT_EAAAAJ:MXK_kJrjxJIC",
+      "doi": "10.48550/arxiv.2606.13692",
+      "title": "An Agentic Retrieval Framework for Autonomous Context-Aware Data Quality Assessment",
+      "citations": 1
+    },
+    {
+      "id": "X-tjT_EAAAAJ:2osOgNQ5qMEC",
+      "doi": null,
+      "title": "An Introduction to Data Quality",
+      "citations": 1
+    },
+    {
+      "id": "X-tjT_EAAAAJ:2P1L_qKh6hAC",
+      "doi": "10.1109/iconet71383.2026.11794620",
+      "title": "Evaluating Temporal Evidence in LLM-Assisted Sensor Data Cleaning",
+      "citations": 0
+    },
+    {
+      "id": "X-tjT_EAAAAJ:70eg2SAEIzsC",
+      "doi": "10.1109/iconet71383.2026.11794683",
+      "title": "Benchmarking Prompting Strategies for Agentic Data Quality Assessment",
+      "citations": 0
+    },
+    {
+      "id": "X-tjT_EAAAAJ:35N4QoGY0k4C",
+      "doi": "10.2139/ssrn.7360141",
+      "title": "Revisiting Context-aware Data Quality Assessment in the AI Era",
+      "citations": 0
+    },
+    {
+      "id": "X-tjT_EAAAAJ:vV6vV6tmYwMC",
+      "doi": "10.2139/ssrn.7318259",
+      "title": "A Benchmark and Evaluation Framework for Autonomous Context-Aware Data Quality Assessment",
+      "citations": 0
+    },
+    {
+      "id": "X-tjT_EAAAAJ:KlAtU1dfN6UC",
+      "doi": "10.2139/ssrn.7159518",
+      "title": "From Machine Learning to Agentic AI: A Systematic Survey of Intelligent Data Quality Assessment",
+      "citations": 0
+    },
+    {
+      "id": "X-tjT_EAAAAJ:Tyk-4Ss8FVUC",
+      "doi": null,
+      "title": "Data and Information Quality",
+      "citations": 0
+    }
+  ],
+  "updated_at": "2026-12-07T22:11:49.373Z"
+}

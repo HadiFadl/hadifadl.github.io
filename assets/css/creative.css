@@ -224,3 +224,11 @@ html[data-theme=dark] .experience-tone-amber{--experience-tint:#e8be7720}
 /* Compact DOI action, following the text links. */
 .entry-actions .doi-copy-button{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:5px;padding:2px 8px;background:var(--surface2);color:var(--accent);font-size:.72rem;line-height:1.5;font-weight:600;white-space:nowrap}
 .entry-actions .doi-copy-button:hover{border-color:var(--accent);background:var(--accent2)}
+
+/* Keep the provider control compact and consistent with the research view switch. */
+.research-impact-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.research-provider-switch{display:inline-flex;flex-wrap:nowrap}
+.research-provider-switch button{font-size:.72rem;padding:5px 9px;white-space:nowrap}
+.research-provider-switch[hidden],.research-impact [data-impact-logo][hidden]{display:none}
+.research-impact [data-impact-logo]{display:flex;align-items:center}
+@media(max-width:480px){.research-impact-controls{width:100%;justify-content:space-between;gap:6px}.research-provider-switch button{padding:5px 7px}}

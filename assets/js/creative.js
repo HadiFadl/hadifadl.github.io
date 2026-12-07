@@ -77,15 +77,17 @@ if('IntersectionObserver' in window){
  }
  document.addEventListener('portfolio-motion-change',initMotion);initMotion();
 }
-// OpenAlex snapshots are public counts only; the API key never enters the browser.
+// Public metrics snapshots only; API keys never enter the browser.
 document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
  var keys=['citations','h_index','i10_index','coauthors'],status=section.querySelector('[data-openalex-status]');
- var cacheKey='portfolio-openalex-A5022962261-v1',current=null,visible=false,frame=0,animated=false;
+ var providers={openalex:{id:'A5022962261',name:'OpenAlex',profile:'https://openalex.org/A5022962261',snapshot:section.dataset.snapshot,file:'openalex-metrics.json',cache:'portfolio-openalex-A5022962261-v1',fourth:'coauthors',label:'Co-authors',scope:'Co-authors are distinct indexed author IDs, excluding this profile.'},scholar:{id:'X-tjT_EAAAAJ',name:'Google Scholar',profile:'https://scholar.google.com/citations?user=X-tjT_EAAAAJ',snapshot:section.dataset.scholarSnapshot,file:'google-scholar-metrics.json',cache:'portfolio-google-scholar-X-tjT_EAAAAJ-v1',fourth:'profile_entries',label:'Profile entries',scope:'Profile entries include all Google Scholar records, which may include non-research articles.'}};
+ var selected='openalex',snapshots={},current=null,visible=false,frame=0,animated=false;
+ try{var saved=localStorage.getItem('portfolio-research-provider');if(Object.hasOwn(providers,saved))selected=saved;}catch(e){}
+ var switches=section.querySelectorAll('[data-research-provider]');
  var values=keys.map(function(k){return section.querySelector('[data-openalex-value="'+k+'"]');});
- function valid(data){return data&&data.author_id==='A5022962261'&&typeof data.updated_at==='string'&&Number.isFinite(Date.parse(data.updated_at))&&keys.every(function(k){return Number.isSafeInteger(data[k])&&data[k]>=0;});}
+ function valid(data,provider){var config=providers[provider];return data&&data.author_id===config.id&&typeof data.updated_at==='string'&&Number.isFinite(Date.parse(data.updated_at))&&['citations','h_index','i10_index',config.fourth].every(function(k){return Number.isSafeInteger(data[k])&&data[k]>=0;});}
  function render(fraction){
-  if(!current)return;
-  keys.forEach(function(k,i){values[i].textContent=Math.round(current[k]*fraction).toLocaleString('en-US');});
+  keys.forEach(function(k,i){var actual=k==='coauthors'?providers[selected].fourth:k;values[i].textContent=current?Math.round(current[actual]*fraction).toLocaleString('en-US'):'—';});
  }
  function finish(){if(frame)cancelAnimationFrame(frame);frame=0;render(1);}
  function animate(){
@@ -117,36 +119,58 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
  }
  if(sortControl){sortControl.closest('label').hidden=false;sortControl.addEventListener('change',sortPublications);}
  function publicationCounts(data){
-  if(!cards.length||!Array.isArray(data.works))return;
+  if(!cards.length)return;
+  var provider=providers[selected];
   var byDoi=new Map(),byTitle=new Map();
   function add(map,key,work){if(!key)return;var list=map.get(key)||[];list.push(work);map.set(key,list);}
-  data.works.forEach(function(work){if(!work||!Number.isSafeInteger(work.citations)||work.citations<0)return;add(byDoi,doiKey(work.doi),work);add(byTitle,titleKey(work.title),work);});
+  (data&&Array.isArray(data.works)?data.works:[]).forEach(function(work){if(!work||!Number.isSafeInteger(work.citations)||work.citations<0)return;add(byDoi,doiKey(work.doi),work);add(byTitle,titleKey(work.title),work);});
   cards.forEach(function(card){
    var doi=doiKey(card.entry.dataset.publicationDoi),title=titleKey(card.entry.dataset.title);
-   var matches=doi?byDoi.get(doi):byTitle.get(title),work=matches&&matches.length===1?matches[0]:null;
+   var matches=doi?byDoi.get(doi):byTitle.get(title);
+   if(selected==='scholar'&&!matches)matches=byTitle.get(title);
+   var work=matches&&matches.length===1?matches[0]:null;
    card.count=work?work.citations:null;
    if(card.value)card.value.textContent=work?work.citations.toLocaleString('en-US'):'—';
-   card.label.title=work?'OpenAlex · '+new Date(data.updated_at).toISOString().slice(0,10):'No unique matching OpenAlex record';
+   card.label.setAttribute('aria-label',provider.name+' citation count');
+   card.label.title=work?provider.name+' · '+new Date(data.updated_at).toISOString().slice(0,10):'No unique matching '+provider.name+' record';
   });
-  if(citationStatus)citationStatus.textContent='Publication citations: OpenAlex · '+cards.filter(function(card){return card.count!==null;}).length+' of '+cards.length+' matched · — means unavailable.';
+  if(citationStatus)citationStatus.textContent='Publication citations: '+provider.name+' · '+cards.filter(function(card){return card.count!==null;}).length+' of '+cards.length+' matched · — means unavailable.';
   if(sortControl&&sortControl.value.indexOf('citations')===0)sortPublications();
  }
- function accept(data){
-  if(!valid(data)||(current&&Date.parse(current.updated_at)>=Date.parse(data.updated_at)))return false;
-  finish();current=data;render(1);publicationCounts(data);
-  status.textContent='Updated '+new Date(data.updated_at).toISOString().slice(0,16).replace('T',' ')+' (UTC)';
-  try{localStorage.setItem(cacheKey,JSON.stringify(data));}catch(e){}
-  animate();return true;
+ function showProvider(){
+  finish();current=snapshots[selected]||null;animated=false;
+  var provider=providers[selected];
+  switches.forEach(function(button){button.setAttribute('aria-pressed',String(button.dataset.researchProvider===selected));});
+  section.querySelectorAll('[data-impact-logo]').forEach(function(logo){logo.hidden=logo.dataset.impactLogo!==selected;});
+  var link=section.querySelector('[data-impact-profile]');link.href=provider.profile;link.textContent=provider.name+' profile ↗';
+  section.querySelector('[data-impact-fourth-label]').textContent=provider.label;
+  section.querySelector('[data-impact-scope]').textContent=provider.scope+" Publication filters below reflect this website's own records.";
+  render(1);publicationCounts(current);
+  status.textContent=current?'Updated '+new Date(current.updated_at).toISOString().slice(0,16).replace('T',' ')+' (UTC)':'Statistics awaiting first successful refresh.';
+  animate();
  }
- try{accept(JSON.parse(localStorage.getItem(cacheKey)));}catch(e){}
+ function accept(data,provider){
+  if(!valid(data,provider)||(snapshots[provider]&&Date.parse(snapshots[provider].updated_at)>=Date.parse(data.updated_at)))return false;
+  snapshots[provider]=data;
+  try{localStorage.setItem(providers[provider].cache,JSON.stringify(data));}catch(e){}
+  if(provider===selected)showProvider();return true;
+ }
+ Object.keys(providers).forEach(function(provider){try{accept(JSON.parse(localStorage.getItem(providers[provider].cache)),provider);}catch(e){}});
+ switches.forEach(function(button){button.addEventListener('click',function(){
+  var next=button.dataset.researchProvider;if(next===selected||!Object.hasOwn(providers,next))return;
+  selected=next;try{localStorage.setItem('portfolio-research-provider',selected);}catch(e){}
+  showProvider();
+ });});
+ section.querySelector('[data-research-provider-switch]').hidden=false;showProvider();
  if('IntersectionObserver' in window){
   new IntersectionObserver(function(entries){visible=entries[0].isIntersecting;if(visible)animate();else finish();},{threshold:.15}).observe(section);
  }
  document.addEventListener('portfolio-motion-change',function(){finish();if(motionEnabled()){animated=false;animate();}});
  document.addEventListener('visibilitychange',function(){if(document.hidden)finish();else animate();});
- function load(url){return fetch(url,{credentials:'omit',cache:'no-cache'}).then(function(r){if(!r.ok)throw Error('Snapshot unavailable');return r.json();}).then(accept).catch(function(){return false;});}
- Promise.all([load(section.dataset.snapshot),load('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/openalex-metrics.json')]).then(function(){
-  if(!current)status.textContent='Statistics awaiting first successful refresh.';
+ function load(url,provider){return fetch(url,{credentials:'omit',cache:'no-cache'}).then(function(r){if(!r.ok)throw Error('Snapshot unavailable');return r.json();}).then(function(data){return accept(data,provider);}).catch(function(){return false;});}
+ Object.keys(providers).forEach(function(provider){
+  var config=providers[provider];
+  load(config.snapshot,provider);load('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/'+config.file,provider);
  });
 });
 // Only public aggregated counts are fetched; analytics credentials remain in Actions.

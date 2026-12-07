@@ -6,6 +6,7 @@ const assert = require('node:assert/strict');
  const context = await browser.newContext({viewport:{width:1280,height:900},permissions:['clipboard-read','clipboard-write'],reducedMotion:'reduce'});
  await context.route('**/assets/data/visitor-stats.json',route=>route.fulfill({json:{visitors:1234,page_views:5678,countries:42,start_date:'2020-10-14',updated_at:'2026-12-04T04:53:00+00:00'},headers:{'access-control-allow-origin':'*'}}));
  await context.route('**/assets/data/openalex-metrics.json',route=>route.fulfill({json:{author_id:'A5022962261',citations:123,h_index:7,i10_index:4,coauthors:12,updated_at:'2026-12-04T04:41:00+00:00'},headers:{'access-control-allow-origin':'*'}}));
+ await context.route('**/assets/data/google-scholar-metrics.json',route=>route.fulfill({json:{author_id:'X-tjT_EAAAAJ',citations:153,h_index:7,i10_index:4,profile_entries:22,updated_at:'2026-12-07T22:11:49Z',works:[{title:'BIGQA: Declarative Big Data Quality Assessment',doi:'10.1145/3603706',citations:27},{title:'Context-aware big data quality assessment: a scoping review',doi:'10.1145/3603707',citations:59},{title:'Revisiting Context-aware Data Quality Assessment in the AI Era',doi:'10.2139/ssrn.7360141',citations:0}]},headers:{'access-control-allow-origin':'*'}}));
  await context.route('**/assets/data/orcid-peer-reviews.json',route=>route.fulfill({json:{orcid_id:'0000-0003-1160-5980',count:14,source:'orcid-api',updated_at:'2026-12-05T12:24:00+00:00'},headers:{'access-control-allow-origin':'*'}}));
  await context.route('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/stackexchange-flair.json',route=>route.fulfill({json:{reputation:12345,gold:12,silver:34,bronze:56,display_name:'Hadi'},headers:{'access-control-allow-origin':'*'}}));
  const page = await context.newPage();
@@ -145,6 +146,25 @@ const assert = require('node:assert/strict');
  assert.equal(await impact.locator('[data-openalex-status]').textContent(),'Updated 2026-12-04 04:41 (UTC)');
  assert.equal(await impact.locator('a').getAttribute('href'),'https://openalex.org/A5022962261');
  assert.equal(await impact.locator('h2 .research-impact-logo[aria-label="OpenAlex"]').count(),1);
+ await impact.locator('[data-research-provider="scholar"]').click();
+ await impact.locator('[data-openalex-value="citations"]').filter({hasText:'153'}).waitFor();
+ assert.deepEqual(await impact.locator('[data-openalex-value]').allTextContents(),['153','7','4','22']);
+ assert.equal(await impact.locator('[data-impact-fourth-label]').textContent(),'Profile entries');
+ assert.equal(await impact.locator('[data-impact-profile]').getAttribute('href'),'https://scholar.google.com/citations?user=X-tjT_EAAAAJ');
+ assert.equal(await impact.locator('[data-research-provider="scholar"]').getAttribute('aria-pressed'),'true');
+ const scholarBigqa=page.locator('#publication-results [data-publication-doi="10.1145/3603706"] [data-citation-value]');
+ await scholarBigqa.filter({hasText:'27'}).waitFor();
+ const scholarSort=page.locator('[data-publication-sort]');
+ await scholarSort.selectOption('citations-desc');
+ assert.match(await page.locator('#publication-results [data-entry]').first().getAttribute('data-title'),/Context-aware big data quality assessment/i);
+ await scholarSort.selectOption('date-desc');
+ await go('/research/');
+ await impact.locator('[data-openalex-value="citations"]').filter({hasText:'153'}).waitFor();
+ assert.equal(await impact.locator('[data-research-provider="scholar"]').getAttribute('aria-pressed'),'true');
+ await impact.locator('[data-research-provider="openalex"]').click();
+ await impact.locator('[data-openalex-value="citations"]').filter({hasText:'123'}).waitFor();
+ assert.equal(await impact.locator('[data-impact-fourth-label]').textContent(),'Co-authors');
+
  assert.ok(await impact.locator('.research-impact-card').evaluateAll(es=>es.every(e=>getComputedStyle(e).backgroundImage==='none'&&getComputedStyle(e).borderRadius==='0px')),'Impact statistics should be a unified strip, not individual filter cards');
  const codeLinks=page.locator('#publications .publication-github-link');assert.equal(await codeLinks.count(),6);assert.deepEqual((await codeLinks.evaluateAll(els=>els.map(a=>a.href))).sort(),["https://github.com/Ahmad-Traboulsi/FedDQ","https://github.com/HadiFadl/BIGQA","https://github.com/HadiFadl/BIGQA-Demo","https://github.com/HadiFadl/CTXDQ","https://github.com/usal-research/qualitydata_ai","https://github.com/usal-research/rag_ctxdq"]);for(const a of await codeLinks.all()){assert.ok((await a.getAttribute('aria-label')).startsWith('GitHub repository for '));assert.equal(await a.locator('svg').count(),0);assert.equal(await a.textContent(),'GitHub repository ↗');assert.ok(await a.evaluate(el=>{const style=getComputedStyle(el);const other=el.parentElement.querySelector('a:not(.publication-github-link)');return other&&['fontWeight','fontSize','color','textDecorationLine'].every(prop=>style[prop]===getComputedStyle(other)[prop])&&Array.from(el.parentElement.querySelectorAll('a')).at(-1)===el;}),'GitHub link must match the other hyperlinks and be the last hyperlink');}
  for(const button of await page.locator('#publications .doi-copy-button').all()){assert.ok(await button.evaluate(el=>el.parentElement.lastElementChild===el&&getComputedStyle(el).borderTopStyle==='solid'&&parseFloat(getComputedStyle(el).paddingLeft)>0),'Copy DOI must be the final action and styled as a button');}

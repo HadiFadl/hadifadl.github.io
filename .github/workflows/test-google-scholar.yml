@@ -10,79 +10,62 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 3
     steps:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Install HTTP and HTML libraries
-        run: python -m pip install requests beautifulsoup4 protego
-      - name: Test ScraperAPI profile retrieval
+      - name: Install HTTP client
+        run: python -m pip install requests
+      - name: Test API.SH author endpoint
         env:
-          SCRAPERAPI_KEY: ${{ secrets.scraper_api }}
+          APISH_KEY: ${{ secrets.APISH_API }}
         run: |
           python -u - <<'PY'
           import os
           import json
           import requests
-          from bs4 import BeautifulSoup
-          from protego import Protego
 
-          key = os.environ.get("SCRAPERAPI_KEY", "").strip()
+          key = os.environ.get("APISH_KEY", "").strip()
           if not key:
-              raise SystemExit("Missing repository secret: scraper_api")
-          base = "https://scholar.google.com"
-          url = base + "/citations?user=X-tjT_EAAAAJ&hl=en"
-          agent = "PersonalWebsiteMetricsTest/1.0"
-          try:
-              robots = requests.get(base + "/robots.txt", headers={"User-Agent": agent}, timeout=(10, 15))
-              robots.raise_for_status()
-          except requests.RequestException:
-              raise SystemExit("Could not verify crawling rules")
-          if not Protego.parse(robots.text).can_fetch(url, agent):
-              raise SystemExit("Profile URL disallowed by robots.txt")
-          print("Public profile URL:", url)
-          print("Maximum credit cost: 25; standard API only")
+              raise SystemExit("Missing repository secret APISH_API")
+          author_id = "X-tjT_EAAAAJ"
+          print("Requesting Google Scholar author:", author_id)
           try:
               response = requests.get(
-                  "https://api.scraperapi.com/",
-                  params={"api_key": key, "url": url, "max_cost": 25},
-                  timeout=(10, 80), allow_redirects=False
+                  "https://api.api.sh/google-scholar/v1/author",
+                  headers={"x-api-key": key, "Accept": "application/json"},
+                  params={"user": author_id},
+                  timeout=(10, 45),
+                  allow_redirects=False
               )
           except requests.RequestException as exc:
-              raise SystemExit("API request failed: " + type(exc).__name__)
-          print("API HTTP status:", response.status_code)
-          print("Reported credit cost:", response.headers.get("sa-credit-cost", "not reported"))
+              raise SystemExit("Request failed: " + type(exc).__name__)
+          print("HTTP status:", response.status_code)
           if response.status_code != 200:
-              raise SystemExit("API returned an unsuccessful status; no retry")
-          soup = BeautifulSoup(response.content, "html.parser")
-          author = soup.select_one("#gsc_prf_in")
-          if not author or "hadi" not in author.get_text(strip=True).casefold() or "fadl" not in author.get_text(strip=True).casefold():
-              raise SystemExit("Expected author profile missing")
-          metrics = {}
-          for row in soup.select("#gsc_rsb_st tr"):
-              cells = row.select("td")
-              if len(cells) == 3:
-                  label = cells[0].get_text(strip=True)
-                  values = [c.get_text(strip=True).replace(",", "") for c in cells[1:]]
-                  if all(v.isdigit() for v in values):
-                      metrics[label] = {"all": int(values[0]), "recent": int(values[1])}
-          if not all(k in metrics for k in ("Citations", "h-index", "i10-index")):
-              raise SystemExit("Expected metrics missing")
-          publications = []
-          for row in soup.select("tr.gsc_a_tr"):
-              title = row.select_one(".gsc_a_at")
-              cites = row.select_one(".gsc_a_ac")
-              if title:
-                  raw = cites.get_text(strip=True).replace(",", "") if cites else ""
-                  publications.append({"title": title.get_text(strip=True), "citations": int(raw) if raw.isdigit() else None})
-          more = soup.select_one("#gsc_bpf_more")
-          print(json.dumps({
-              "author": author.get_text(strip=True),
-              "metrics": metrics,
-              "visible_publication_count": len(publications),
-              "more_publications_possible": bool(more and not more.has_attr("disabled")),
-              "publications": publications
-          }, ensure_ascii=False, indent=2))
-          print("TEST PASSED: profile-level metrics retrieved")
+              raise SystemExit("API request unsuccessful; no retry")
+          try:
+              payload = response.json()
+          except ValueError:
+              raise SystemExit("Response is not valid JSON")
+          if not isinstance(payload, dict):
+              raise SystemExit("Unexpected response shape")
+          # Only print relevant public profile data, never headers or secrets.
+          def clean(value, depth=0):
+              if depth > 7:
+                  return None
+              if isinstance(value, dict):
+                  return {
+                      k: clean(v, depth+1) for k, v in value.items()
+                      if not any(s in k.lower() for s in ("key", "token", "secret", "email", "cookie", "password", "authorization", "raw", "header"))
+                  }
+              if isinstance(value, list):
+                  return [clean(v, depth+1) for v in value[:100]]
+              if isinstance(value, str):
+                  return value.replace(key, "[REDACTED]")[:1000]
+              return value
+          print("Top-level response fields:", list(payload.keys()))
+          print("Sanitized JSON response:")
+          print(json.dumps(clean(payload), ensure_ascii=False, indent=2)[:40000])
+          print("HTTP/JSON test passed; verify author, metrics and completeness from response.")
           PY

@@ -272,3 +272,42 @@ html[data-theme="dark"] .scholar-only-disclosure{color:#f4a0a0}
 .not-found-links nav{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:12px}
 .not-found-links nav a{font-weight:650;font-size:.9rem}
 @media(max-width:640px){.not-found{grid-template-columns:1fr;gap:24px;min-height:0}.not-found-code{font-size:clamp(3.5rem,15vw,5rem)}.not-found-illustration img{max-width:260px}}
+
+/* Match certification filter cards to their credential type tags. */
+.certification-overview [data-certification-type="Professional Certification"],
+#certifications .credential[data-subtype="Professional Certification"]{
+  --credential-tone:#244f99;--credential-tint:#e2edff;--credential-edge:#8eace0;
+}
+.certification-overview [data-certification-type="Certificate Program"],
+#certifications .credential[data-subtype="Certificate Program"]{
+  --credential-tone:#63358f;--credential-tint:#ede5f9;--credential-edge:#bba0de;
+}
+html[data-theme=dark] .certification-overview [data-certification-type="Professional Certification"],
+html[data-theme=dark] #certifications .credential[data-subtype="Professional Certification"]{
+  --credential-tone:#b6d2ff;--credential-tint:#253b5e;--credential-edge:#668ac3;
+}
+html[data-theme=dark] .certification-overview [data-certification-type="Certificate Program"],
+html[data-theme=dark] #certifications .credential[data-subtype="Certificate Program"]{
+  --credential-tone:#e0c7ff;--credential-tint:#3e3055;--credential-edge:#9878be;
+}
+.certification-overview [data-certification-type]:not([data-certification-type=""]) .service-count-line,
+.certification-overview [data-certification-type]:not([data-certification-type=""]) .service-count-line strong{
+  color:var(--credential-tone);
+}
+.certification-overview [data-certification-type]:not([data-certification-type=""]){
+  border-top:3px solid var(--credential-edge);
+}
+.certification-overview [data-certification-type]:not([data-certification-type=""]):hover{
+  border-color:var(--credential-edge);
+}
+.certification-overview [data-certification-type]:not([data-certification-type=""])[aria-pressed="true"]{
+  background:linear-gradient(160deg,var(--surface),var(--credential-tint));
+  border-color:var(--credential-edge);
+  box-shadow:inset 0 0 0 1px var(--credential-edge);
+}
+#certifications .credential[data-subtype]{
+  border-top:3px solid var(--credential-edge,var(--line));
+}
+#certifications .credential[data-subtype]:hover{
+  border-color:var(--credential-edge,var(--accent));
+}

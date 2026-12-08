@@ -258,3 +258,13 @@ html[data-theme="dark"] .publication-tone-other{color:#bdcbd7}
 .scholar-other-note{font-size:.76rem;color:var(--muted);margin-top:6px;line-height:1.45}
 .scholar-only-disclosure{font-weight:700;color:#8b1a1a}
 html[data-theme="dark"] .scholar-only-disclosure{color:#f4a0a0}
+
+/* Not found: reuse the portfolio page header, surfaces and theme tokens. */
+.not-found{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(18px,5vw,64px);min-height:260px}
+.not-found-copy{min-width:0}
+.not-found .hero-actions .button{gap:7px}
+.not-found-code{font-size:clamp(5rem,13vw,10rem);line-height:.95;letter-spacing:-.08em;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums;padding-inline-end:.08em}
+.not-found-links{margin:0 0 32px}
+.not-found-links nav{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:12px}
+.not-found-links nav a{font-weight:650;font-size:.9rem}
+@media(max-width:640px){.not-found{grid-template-columns:1fr;gap:14px;min-height:0}.not-found-code{grid-row:1;font-size:clamp(4rem,17vw,6rem)}}

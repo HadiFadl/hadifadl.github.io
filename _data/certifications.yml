@@ -20,6 +20,7 @@
   badge: /assets/badges/acm-certified-reviewer.webp
 - title: "Generative AI in Action: From Creation to Intelligent Agents"
   category: workshop
+  workshop_type: "Workshop"
   issuer: "IEEE PU Student Branch"
   year: '2025'
   issued: "April 7, 2025"
@@ -94,6 +95,7 @@
   url: "https://www.credential.net/41f7f372-3729-40c3-8ba6-1daa6e572576#acc.BMNnQzlJ"
 - title: Beirut AI AGRI Hackathon — Certificate of Participation
   category: workshop
+  workshop_type: "Hackathon"
   issuer: "Beirut AI"
   year: '2021'
   sort_date: '2021-01-31'
@@ -101,6 +103,7 @@
   image: /assets/certificate/beirut-ai-agri-hackathon.webp
 - title: Beirut AI Bootcamp — Certificate of Completion
   category: workshop
+  workshop_type: "Bootcamp"
   year: '2021'
   sort_date: '2021-01-29'
   issued: January 29, 2021
@@ -145,12 +148,14 @@
   url: "https://graphacademy.neo4j.com/c/352d58ad-b60a-46bb-9dbf-684ed5f858be"
 - title: "AI and Computer Vision"
   category: workshop
+  workshop_type: "Training"
   issuer: "Microsoft Learn"
   year: '2021'
   sort_date: '2021'
   image: "/assets/certificate/Microsoft_AI.png"
 - title: "Introduction to AI technical workshop"
   category: workshop
+  workshop_type: "Workshop"
   issuer: "Beirut AI"
   year: '2021'
   sort_date: '2021'
@@ -183,12 +188,14 @@
 
 - title: "First AI Weekend — Technical Track"
   category: workshop
+  workshop_type: "Training"
   issuer: "Beirut AI"
   year: '2020'
   sort_date: '2020'
   image: "/assets/certificate/AiWeekend.png"
 - title: "Agile Scrum Simulation — Workshop #1"
   category: workshop
+  workshop_type: "Workshop"
   year: '2019'
   issuer: "Agile Beirut"
   issued: "August 17, 2019"
@@ -201,6 +208,7 @@
 
 - title: "Summer Code Lab — DevOps, Application Security and Freelancing"
   category: workshop
+  workshop_type: "Workshop"
   year: '2019'
   issuer: "Developer Circles Beirut"
   issued: "July 27, 2019"
@@ -213,6 +221,7 @@
 
 - title: "Machine Learning at Instagram and Continuous Code Deployment"
   category: workshop
+  workshop_type: "Meetup"
   year: '2019'
   issuer: "Developer Circles Beirut"
   issued: "June 15, 2019"
@@ -388,6 +397,7 @@
   link_label: "View Pluralsight profile"
 - title: "Data Science and Machine Learning workshop"
   category: workshop
+  workshop_type: "Meetup"
   issuer: "Developer Circles Beirut"
   year: '2018'
   sort_date: '2018-09-08'
@@ -400,23 +410,27 @@
   link_label: "View event"
 - title: "MIT App Inventor course"
   category: workshop
+  workshop_type: "Training"
   issuer: "University of Sciences and Arts in Lebanon"
   year: '2017'
   sort_date: '2017'
   image: "/assets/certificate/Mobile Application Course.jpg"
 - title: "Ethical Hacking workshop"
   category: workshop
+  workshop_type: "Workshop"
   issuer: "SAIT Experts"
   year: '2017'
   sort_date: '2017'
   image: "/assets/certificate/Ethical Hacking.jpg"
 - title: "System and Network Administration"
   category: workshop
+  workshop_type: "Training"
   year: '2017'
   sort_date: '2017'
   image: "/assets/certificate/System And Network Administration.jpg"
 - title: "Programming SQL Server"
   category: workshop
+  workshop_type: "Training"
   year: '2016'
   sort_date: '2016'
   image: "/assets/certificate/Programming SQL Server.jpg"

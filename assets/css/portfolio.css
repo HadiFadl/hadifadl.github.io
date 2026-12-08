@@ -208,3 +208,15 @@ html[data-theme=dark] .hero-profile-icon.profile-icon-medium img{filter:invert(1
 .credly-profile-button{gap:8px;white-space:nowrap}
 .credly-profile-button img{width:30px;height:19px;object-fit:contain;flex-shrink:0}
 
+/* Workshop type labels — scoped to workshop credential cards. */
+.credential .workshop-type{display:inline-flex;align-items:center;width:fit-content;max-width:100%;font-size:.75rem;font-weight:650;line-height:1.35;border-radius:6px;padding:4px 8px;margin:0 0 7px;letter-spacing:0;text-transform:none}
+.credential .workshop-type-workshop{background:#dbeafe;color:#1e40af}
+.credential .workshop-type-hackathon{background:#ffedd5;color:#9a3412}
+.credential .workshop-type-bootcamp{background:#ede9fe;color:#5b21b6}
+.credential .workshop-type-meetup{background:#d1fae5;color:#065f46}
+.credential .workshop-type-training{background:#fef3c7;color:#854d0e}
+html[data-theme=dark] .credential .workshop-type-workshop{background:#253b5e;color:#b6d2ff}
+html[data-theme=dark] .credential .workshop-type-hackathon{background:#512c15;color:#fdba74}
+html[data-theme=dark] .credential .workshop-type-bootcamp{background:#3e3055;color:#e0c7ff}
+html[data-theme=dark] .credential .workshop-type-meetup{background:#213e32;color:#a5e2b9}
+html[data-theme=dark] .credential .workshop-type-training{background:#493b20;color:#f6d58b}

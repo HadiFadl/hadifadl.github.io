@@ -22,7 +22,7 @@
       "id": "W4380442492",
       "doi": "https://doi.org/10.1145/3603706",
       "title": "BIGQA: Declarative Big Data Quality Assessment",
-      "citations": 26
+      "citations": 27
     },
     {
       "id": "W4380447145",
@@ -127,5 +127,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-07T22:39:47+00:00"
+  "updated_at": "2026-12-08T15:54:09+00:00"
 }

@@ -1,0 +1,8 @@
+{% assign certification_types = 'Professional Certification|Certificate Program' | split: '|' %}
+<div class="service-overview certification-overview" role="group" aria-label="Certification type filters" hidden>
+  <button type="button" data-certification-type="" aria-pressed="true" aria-controls="certification-results"><div class="service-count-line"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><strong>{{ include.certs.size }}</strong></div><span>All credentials</span></button>
+  {% for type in certification_types %}
+    {% assign matching = include.certs | where: 'certification_type', type %}
+    <button type="button" data-certification-type="{{ type | escape }}" aria-pressed="false" aria-controls="certification-results"><div class="service-count-line certification-tone-{{ type | slugify }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{% if forloop.first %}<circle cx="12" cy="8" r="6"/><path d="m8 13-2 9 6-3 6 3-2-9"/>{% else %}<path d="m2 9 10-5 10 5-10 5-10-5zM6 11v6c3 3 9 3 12 0v-6M22 9v7"/>{% endif %}</svg><strong>{{ matching.size }}</strong></div><span>{% if forloop.first %}Professional certifications{% else %}Certificate programs{% endif %}</span></button>
+  {% endfor %}
+</div>

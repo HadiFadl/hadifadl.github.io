@@ -233,3 +233,17 @@ html[data-theme=dark] .credential .workshop-type-training{background:#493b20;col
 .learning-stat:nth-child(4) .learning-stat-value svg{color:var(--subject-amber,var(--accent))}
 .learning-stat-note{margin:8px 0 0;font-size:.76rem;line-height:1.5;color:var(--muted)}
 @media(max-width:760px){.learning-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.learning-stat{min-height:76px;padding:11px 6px}}
+
+/* Credential classification tags and compact type filters. */
+.credential .certification-type{display:inline-flex;align-items:center;max-width:100%;font-size:.75rem;font-weight:650;line-height:1.35;border-radius:6px;padding:4px 8px;margin:0 0 7px;letter-spacing:0;text-transform:none}
+.credential .certification-type-professional-certification{background:#dbeafe;color:#1e40af}
+.credential .certification-type-certificate-program{background:#ede9fe;color:#5b21b6}
+html[data-theme=dark] .credential .certification-type-professional-certification{background:#253b5e;color:#b6d2ff}
+html[data-theme=dark] .credential .certification-type-certificate-program{background:#3e3055;color:#e0c7ff}
+.certification-overview{grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0 18px}
+.certification-overview button{min-height:72px;padding:10px 6px}
+.certification-tone-professional-certification{color:#1e40af}
+.certification-tone-certificate-program{color:#5b21b6}
+html[data-theme=dark] .certification-tone-professional-certification{color:#b6d2ff}
+html[data-theme=dark] .certification-tone-certificate-program{color:#e0c7ff}
+@media(max-width:520px){.certification-overview{gap:6px}.certification-overview button{font-size:.7rem;min-height:76px}}

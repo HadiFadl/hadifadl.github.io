@@ -1,5 +1,7 @@
 - title: Elsevier Certified Peer Reviewer
   category: certification
+  certification_type: "Certificate Program"
+  certification_provider: "Elsevier"
   year: '2026'
   sort_date: '2026-06-01'
   issued: "June 1, 2026"
@@ -14,6 +16,8 @@
   url: "https://www.hackerrank.com/certificates/f9aa98244d88"
 - title: ACM Certified Reviewer
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "ACM"
   year: '2026'
   sort_date: '2026'
   image: /assets/certificate/acm-certified-reviewer.jpg
@@ -29,6 +33,8 @@
 
 - title: QuerySurge Certified BI Tester
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "QuerySurge"
   year: '2024'
   sort_date: '2024-08-19'
   issued: August 19, 2024
@@ -37,6 +43,8 @@
   url: "https://www.credly.com/badges/f2004566-2095-43b1-abf3-9db08facce37"
 - title: KNIME Basic Proficiency in KNIME Analytics Platform
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "KNIME"
   year: '2024'
   sort_date: '2024'
   image: /assets/certificate/knime-basic-proficiency.jpg
@@ -60,6 +68,8 @@
   url: "https://www.hackerrank.com/certificates/dd95cb9a2ef5"
 - title: Certified DevOps for Data Tester
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "QuerySurge"
   score: 90% (45/50)
   image: /assets/certificate/querysurge-devops-data-tester.jpg
   badge: /assets/badges/certified-devops-for-data-tester.png
@@ -79,6 +89,8 @@
   url: "https://www.hackerrank.com/certificates/8d20eb7d4595"
 - title: QuerySurge Certified ETL Tester
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "QuerySurge"
   score: 84% (42/50)
   image: /assets/certificate/CertifiedETLTester_Badge.jpg
   badge: /assets/badges/certified-etl-tester.png
@@ -87,6 +99,8 @@
   url: "https://www.credly.com/badges/10b86294-457c-40ef-9bf6-85b3524fdcc5"
 - title: Redis Certified Developer
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "Redis"
   score: 81.14% (568/700)
   image: /assets/certificate/Redis_CertifiedDeveloper_44725023.jpg
   badge: /assets/badges/Redis-Certified-Developer.png
@@ -110,6 +124,8 @@
   image: /assets/certificate/beirut-ai-bootcamp.jpg
 - title: C100DEV - MongoDB Certified Developer Associate Exam
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "MongoDB"
   score: 84.33% (506/600)
   image: /assets/certificate/MongoDB_137942193.jpg
   badge: /assets/badges/university-badges-dev-lockup.png
@@ -118,6 +134,8 @@
   url: "https://www.credly.com/badges/dfd3df23-216b-47d0-a158-d9be4b83183f"
 - title: Neo4j Graph Data Science Certified
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "Neo4j"
   score: 82.8% (48/58)
   image: /assets/certificate/Neo4jGraphDataScience.jpg
   badge: /assets/badges/Neo4j_GDS.png
@@ -126,6 +144,8 @@
   url: "https://graphacademy.neo4j.com/c/3c8c457d-5fd2-4a0a-bb5a-062794664658"
 - title: Neo4j 4.0 Certified
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "Neo4j"
   score: 82.7%  (43/52)
   image: /assets/certificate/Neo4j 4.png
   badge: /assets/badges/Neo4j4.jpg
@@ -133,6 +153,8 @@
   sort_date: '2021'
 - title: ArangoDB Certified Professional
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "ArangoDB"
   score: 89.5% (51/57)
   image: /assets/certificate/ArangoDB CP.png
   badge: /assets/badges/arangodb-certified.png
@@ -140,6 +162,8 @@
   sort_date: '2021'
 - title: Neo4j Certification
   category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "Neo4j"
   score: 85.3%  (82/102)
   image: /assets/certificate/Neo4j CP.png
   badge: /assets/badges/Neo4jCP.jpeg
@@ -234,6 +258,8 @@
 
 - title: DataCamp Data Analyst in Python
   category: certification
+  certification_type: "Certificate Program"
+  certification_provider: "DataCamp"
   year: '2019'
   sort_date: '2019-06-26'
   issued: "June 26, 2019"
@@ -340,6 +366,8 @@
 
 - title: DataCamp Python Developer
   category: certification
+  certification_type: "Certificate Program"
+  certification_provider: "DataCamp"
   year: '2018'
   sort_date: '2018-03-15'
   issued: "March 15, 2018"

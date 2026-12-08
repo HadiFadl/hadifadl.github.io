@@ -1,5 +1,7 @@
 - title: Google AI Professional Certificate
   category: certification
+  certification_type: "Certificate Program"
+  certification_provider: "Coursera"
   issuer: Google · Coursera
   year: '2026'
   sort_date: '2026-02-26'
@@ -39,6 +41,8 @@
     url: "https://coursera.org/verify/AHV68KN22JV9"
 - title: IBM RAG and Agentic AI Professional Certificate
   category: certification
+  certification_type: "Certificate Program"
+  certification_provider: "Coursera"
   issuer: IBM · Coursera
   year: '2026'
   sort_date: '2026-01-23'
@@ -81,6 +85,8 @@
     url: "https://coursera.org/verify/H2E8DMB7CCFJ"
 - title: IBM AI Engineering Professional Certificate
   category: certification
+  certification_type: "Certificate Program"
+  certification_provider: "Coursera"
   issuer: IBM · Coursera
   year: '2025'
   sort_date: '2025-12-31'

@@ -3,7 +3,8 @@
   year: 2018
   sort_date: '2018-12-09'
   venue: Towards Data Science
-  image: /assets/img/avatar-dq.jpg
+  image: /assets/img/research-logos/tds.webp
+  logo_image: true
   url: https://medium.com/data-science/an-introduction-to-data-quality-951cc6fe0274
   link_label: Read article
   note: Technical article indexed by Google Scholar; not a research publication.

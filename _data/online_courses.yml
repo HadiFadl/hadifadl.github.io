@@ -295,3 +295,9 @@
   - title: "RU203 - Querying, Indexing, and Full-Text Search"
     issued: "January 2022"
     group: "Courses"
+- provider: "KNIME Learning Center"
+  items:
+  - title: "[L1-AP] Data Literacy with KNIME Analytics Platform: Basics"
+    group: "Courses"
+  - title: "[L2-DE] Data Engineering with KNIME Analytics Platform: Advanced"
+    group: "Courses"

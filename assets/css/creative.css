@@ -256,3 +256,5 @@ html[data-theme="dark"] [data-research-provider="semantic"] .research-impact-log
 html[data-theme="dark"] .kind.kind-publication-other{color:#bdcbd7;background:#324353}
 html[data-theme="dark"] .publication-tone-other{color:#bdcbd7}
 .scholar-other-note{font-size:.76rem;color:var(--muted);margin-top:6px;line-height:1.45}
+.scholar-only-disclosure{font-weight:700;color:#8b1a1a}
+html[data-theme="dark"] .scholar-only-disclosure{color:#f4a0a0}

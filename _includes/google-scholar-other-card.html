@@ -6,7 +6,7 @@
     <div class="entry-meta"><span class="kind kind-publication kind-publication-other">Other</span><span>{{ item.year }}</span></div>
     <h3><a href="{{ scholar_url }}">{{ item.title | escape }}</a></h3>
     <p class="source">{{ item.venue | escape }}</p>
-    <p class="scholar-other-note">Google Scholar–only profile entry. {{ item.note | escape }}</p>
+    <p class="scholar-other-note"><strong class="scholar-only-disclosure">Google Scholar–only profile entry.</strong> {{ item.note | escape }}</p>
     <div class="entry-actions">
       <span class="publication-citations publication-action" data-publication-citations aria-label="Google Scholar citation count" title="Google Scholar citation count unavailable"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 4h5v5H4v3H2V4zm7 0h5v5h-3v3H9V4z"/></svg><span data-citation-value>—</span></span>
       {% if item.url %}<a class="publication-action" href="{{ item.url | escape }}">{{ item.link_label | escape }} ↗</a>{% endif %}

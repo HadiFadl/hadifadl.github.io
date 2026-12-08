@@ -199,15 +199,15 @@
   url: "https://www.meetup.com/347c028c-c7b0-4c47-9258-8df05804bfca/events/263513784/"
   link_label: "View event"
 
-- title: "Summer Coding Hands — DevOps, Security and Freelancing"
+- title: "Summer Code Lab — DevOps, Application Security and Freelancing"
   category: workshop
   year: '2019'
   issuer: "Developer Circles Beirut"
   issued: "July 27, 2019"
   sort_date: "2019-07-27"
-  image: "/assets/img/websites/FacebookDeveloperCirclesHero.jpg"
-  event_image: "https://d24wuq6o951i2g.cloudfront.net/img/events/splash/splashthat.com/sites/view/summercodinghands.splashthat.com%3Fpartial%3D883093%26showWorkspace%3D1%26t%3D1563472367007%26screenshotHash%3D43daf9bb7112fa6a%26isTakingScreenshot%3D160.png"
-  event_image_label: "View event image"
+  image: "/assets/img/workshops/summer-code-lab-2019.webp"
+  event_image: "/assets/img/workshops/summer-code-lab-2019.webp"
+  event_image_label: "View event poster"
   url: "https://summercodinghands.splashthat.com/"
   link_label: "View event"
 
@@ -217,8 +217,8 @@
   issuer: "Developer Circles Beirut"
   issued: "June 15, 2019"
   sort_date: "2019-06-15"
-  image: "/assets/img/workshops/ziad-traboulsi-2019.webp"
-  event_image: "/assets/img/workshops/ziad-traboulsi-2019.webp"
+  image: "/assets/img/workshops/ziad-traboulsi-2019-v2.webp"
+  event_image: "/assets/img/workshops/ziad-traboulsi-2019-v2.webp"
   event_image_label: "View event poster"
   url: "https://devcbeirutvip.splashthat.com/"
   link_label: "View event"
@@ -332,6 +332,7 @@
   issued: "September 8, 2018"
   image: "/assets/certificate/Data Science and Machine Learning.jpg"
   event_image: "/assets/img/workshops/data-science-machine-learning-2018.webp"
+  event_image_preview: false
   event_image_label: "View event poster"
   url: "https://datascienceandmachinelearning.splashthat.com/"
   link_label: "View event"

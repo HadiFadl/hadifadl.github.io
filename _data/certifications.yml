@@ -132,14 +132,26 @@
   badge: /assets/badges/Neo4j4.jpg
   year: '2021'
   sort_date: '2021'
-  related_courses_note: "Course completions confirmed by GraphAcademy emails; grouped by subject, not verified as formal certification prerequisites."
+  related_courses_note: "Course completions documented by GraphAcademy certificates; grouped by subject, not verified as formal certification prerequisites."
   related_courses:
   - title: "Overview of Neo4j 4.x"
+    certificate: "/assets/certificate/neo4j-course-overview.webp"
+    issued: "January 17, 2021"
   - title: "Querying with Cypher in Neo4j 4.x"
+    certificate: "/assets/certificate/neo4j-course-cypher.webp"
+    issued: "January 17, 2021"
   - title: "Creating Nodes and Relationships in Neo4j 4.x"
+    certificate: "/assets/certificate/neo4j-course-nodes-relationships.webp"
+    issued: "January 17, 2021"
   - title: "Importing Data with Neo4j 4.x"
+    certificate: "/assets/certificate/neo4j-course-importing-data.webp"
+    issued: "January 17, 2021"
   - title: "Using Indexes and Query Best Practices in Neo4j 4.x"
+    certificate: "/assets/certificate/neo4j-course-indexes.webp"
+    issued: "January 17, 2021"
   - title: "Basic Neo4j 4.x Administration"
+    certificate: "/assets/certificate/neo4j-course-administration.webp"
+    issued: "January 18, 2021"
 - title: ArangoDB Certified Professional
   category: certification
   score: 89.5% (51/57)

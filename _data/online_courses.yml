@@ -179,6 +179,7 @@
     url: "https://www.fun-mooc.fr/media/attestations/attestation_suivi_course-v1:inria+41013+self-paced_cd5351f969779cd2fcddfed921426b78.pdf"
     group: "Courses"
 - provider: "Springer Nature Editorial Academy"
+  logo: "/assets/img/research-logos/springer-nature.webp"
   items:
   - title: "Beginning Your Peer Reviewer Journey"
     certificate: "/assets/certificate/springer-peer-review-journey.webp"

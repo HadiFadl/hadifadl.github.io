@@ -7,8 +7,9 @@ permalink: /404.html
 
 <section class="page-head not-found" aria-labelledby="not-found-title">
   <div class="not-found-copy">
-    <span class="eyebrow">Error 404</span>
-    <h1 id="not-found-title">Page not found</h1>
+    <span class="eyebrow">Lost your way?</span>
+    <div class="not-found-code" aria-hidden="true">404</div>
+    <h1 id="not-found-title">Page not found<span class="not-found-sr"> (404)</span></h1>
     <p>The page you are looking for may have been moved, renamed, or removed. You can return to the homepage or search the website to find what you need.</p>
     <div class="hero-actions">
       <a class="button primary" href="{{ '/' | relative_url }}">← Back to homepage</a>
@@ -18,7 +19,9 @@ permalink: /404.html
       </a>
     </div>
   </div>
-  <div class="not-found-code" aria-hidden="true">404</div>
+  <div class="not-found-illustration">
+    <img src="{{ '/assets/img/404-southpark.jpg' | relative_url }}" width="1536" height="1024" alt="South Park-style avatar in a police uniform: Alright people, move along. There’s nothing to see here.">
+  </div>
 </section>
 
 <section class="side-panel not-found-links" aria-labelledby="not-found-links-title">

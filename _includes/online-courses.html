@@ -7,7 +7,7 @@
   {% for group in course_groups %}
   {% if course_groups.size > 1 %}<h3>{{ group.name | escape }}</h3>{% endif %}
   <ul class="course-list">
-  {% for course in group.items %}<li><span>{{ course.title | escape }}</span><a href="{{ course.url | escape }}" aria-label="View credential for {{ course.title | escape }}">View credential ↗</a></li>{% endfor %}
+  {% for course in group.items %}<li><span>{{ course.title | escape }}{% if course.issued %}<small style="display:block;color:var(--muted)">{{ course.issued | escape }}</small>{% endif %}{% if course.related_certification %}<small style="display:block">Part of: <a href="{{ '/certification/' | relative_url }}">{{ course.related_certification | escape }}</a></small>{% endif %}</span>{% if course.certificate %}<a href="{{ course.certificate | relative_url }}" data-certificate data-certificate-title="{{ course.title | escape }}" aria-label="View certificate for {{ course.title | escape }}">View certificate ↗</a>{% elsif course.url %}<a href="{{ course.url | escape }}" aria-label="View credential for {{ course.title | escape }}">View credential ↗</a>{% endif %}</li>{% endfor %}
   </ul>
   {% endfor %}
   </div>

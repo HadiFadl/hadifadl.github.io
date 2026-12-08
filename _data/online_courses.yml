@@ -178,3 +178,13 @@
   - title: "Introduction to a Web of Linked data"
     url: "https://www.fun-mooc.fr/media/attestations/attestation_suivi_course-v1:inria+41013+self-paced_cd5351f969779cd2fcddfed921426b78.pdf"
     group: "Courses"
+- provider: "Springer Nature Editorial Academy"
+  items:
+  - title: "Beginning Your Peer Reviewer Journey"
+    certificate: "/assets/certificate/springer-peer-review-journey.webp"
+    issued: "November 28, 2026"
+    group: "Courses"
+  - title: "Evaluating a Manuscript and Constructing Your Reviewer Report"
+    certificate: "/assets/certificate/springer-reviewer-report.webp"
+    issued: "November 28, 2026"
+    group: "Courses"

@@ -5,7 +5,7 @@
   {% assign years = experience_year | minus: metric.start_year %}
   {% if metric.start_month and experience_month < metric.start_month %}{% assign years = years | minus: 1 %}{% endif %}
   <div class="experience-metric experience-tone-{{ metric.tone }}">
-    <div class="experience-metric-head">
+    <div class="experience-metric-value">
       <span class="experience-icon-tile">
       <svg class="experience-metric-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
         {% case metric.id %}
@@ -16,13 +16,11 @@
         {% endcase %}
       </svg>
       </span>
-      <small class="experience-metric-since">{{ metric.since }}</small>
-    </div>
-    <div class="experience-metric-value">
       <strong data-experience-years data-start-year="{{ metric.start_year }}"{% if metric.start_month %} data-start-month="{{ metric.start_month }}"{% endif %}>{{ years | at_least: 0 }}</strong>
       <span class="experience-metric-unit">years</span>
     </div>
     <span class="experience-metric-label">{{ metric.label }}</span>
+    <small class="experience-metric-since">{{ metric.since }}</small>
   </div>
   {% endfor %}
 </section>

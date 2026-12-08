@@ -1,0 +1,199 @@
+/* Shared visual system for numeric fact cards, category filters and filter controls.
+   Loaded last intentionally: page-specific styles define structure; this file owns shared appearance. */
+:root{
+  --shared-card-radius:16px;--shared-card-gap:12px;--shared-card-min-height:104px;
+  --shared-card-padding:14px 10px;--shared-control-radius:9px;--shared-control-height:38px;
+  --shared-value-size:clamp(1.65rem,3vw,2.3rem);
+  --shared-card-bg:linear-gradient(160deg,var(--surface),var(--surface2));
+}
+.service-overview [data-service-group="journal"],
+.service-overview [data-publication-type="Poster"],
+.learning-paths [data-topic="etl"],
+.learning-paths [data-topic="bigdata"],
+.portfolio-stats>a:nth-child(1):not(.stat-flair),
+.learning-stat:nth-child(1),
+.experience-tone-teal{--card-tone:#176b7d;--card-tint:#dbeff0;--card-edge:#83b8ba}
+html[data-theme=dark] .service-overview [data-service-group="journal"],
+html[data-theme=dark] .service-overview [data-publication-type="Poster"],
+html[data-theme=dark] .learning-paths [data-topic="etl"],
+html[data-theme=dark] .learning-paths [data-topic="bigdata"],
+html[data-theme=dark] .portfolio-stats>a:nth-child(1):not(.stat-flair),
+html[data-theme=dark] .learning-stat:nth-child(1),
+html[data-theme=dark] .experience-tone-teal{--card-tone:#82d4de;--card-tint:#234853;--card-edge:#5f9b9f}
+.service-overview [data-service-group=""],
+.service-overview [data-publication-type="Conference"],
+.service-overview [data-certification-type="Professional Certification"],
+.learning-paths [data-topic="sql"],
+.learning-paths [data-topic="ai"],
+.portfolio-stats>a:nth-child(2):not(.stat-flair),
+.learning-stat:nth-child(2),
+.experience-tone-blue{--card-tone:#244f99;--card-tint:#e2edff;--card-edge:#8eace0}
+html[data-theme=dark] .service-overview [data-service-group=""],
+html[data-theme=dark] .service-overview [data-publication-type="Conference"],
+html[data-theme=dark] .service-overview [data-certification-type="Professional Certification"],
+html[data-theme=dark] .learning-paths [data-topic="sql"],
+html[data-theme=dark] .learning-paths [data-topic="ai"],
+html[data-theme=dark] .portfolio-stats>a:nth-child(2):not(.stat-flair),
+html[data-theme=dark] .learning-stat:nth-child(2),
+html[data-theme=dark] .experience-tone-blue{--card-tone:#b6d2ff;--card-tint:#253b5e;--card-edge:#668ac3}
+.service-overview [data-publication-type="Journal"],
+.learning-paths [data-topic="quality"],
+.portfolio-stats>a:nth-child(3):not(.stat-flair),
+.learning-stat:nth-child(3){--card-tone:#16613c;--card-tint:#e1f3e8;--card-edge:#90c6a5}
+html[data-theme=dark] .service-overview [data-publication-type="Journal"],
+html[data-theme=dark] .learning-paths [data-topic="quality"],
+html[data-theme=dark] .portfolio-stats>a:nth-child(3):not(.stat-flair),
+html[data-theme=dark] .learning-stat:nth-child(3){--card-tone:#a5e2b9;--card-tint:#213e32;--card-edge:#639d7c}
+.service-overview [data-service-group="committee"],
+.service-overview [data-publication-type="Doctoral thesis"],
+.service-overview [data-certification-type="Certificate Program"],
+.experience-tone-purple{--card-tone:#63358f;--card-tint:#ede5f9;--card-edge:#bba0de}
+html[data-theme=dark] .service-overview [data-service-group="committee"],
+html[data-theme=dark] .service-overview [data-publication-type="Doctoral thesis"],
+html[data-theme=dark] .service-overview [data-certification-type="Certificate Program"],
+html[data-theme=dark] .experience-tone-purple{--card-tone:#e0c7ff;--card-tint:#3e3055;--card-edge:#9878be}
+.service-overview [data-service-group="conference"],
+.service-overview [data-publication-type="Preprint"],
+.learning-paths [data-topic="bi"],
+.portfolio-stats>a:nth-child(4):not(.stat-flair),
+.learning-stat:nth-child(4),
+.experience-tone-amber{--card-tone:#85470a;--card-tint:#fcebd2;--card-edge:#d5ad76}
+html[data-theme=dark] .service-overview [data-service-group="conference"],
+html[data-theme=dark] .service-overview [data-publication-type="Preprint"],
+html[data-theme=dark] .learning-paths [data-topic="bi"],
+html[data-theme=dark] .portfolio-stats>a:nth-child(4):not(.stat-flair),
+html[data-theme=dark] .learning-stat:nth-child(4),
+html[data-theme=dark] .experience-tone-amber{--card-tone:#ffd19a;--card-tint:#493724;--card-edge:#b58b55}
+.service-overview [data-publication-type="Other"]{--card-tone:#596775;--card-tint:#e8edf2;--card-edge:#aebbc8}
+html[data-theme=dark] .service-overview [data-publication-type="Other"]{--card-tone:#bdcbd7;--card-tint:#324353;--card-edge:#8395a6}
+
+/* All category filter cards use the same shell; subject cards keep their descriptions. */
+.service-overview,.learning-paths{gap:var(--shared-card-gap);grid-auto-rows:1fr;margin:12px 0 18px}
+.service-overview button,.learning-paths button,
+.certification-overview [data-certification-type]:not([data-certification-type=""]){
+  --card-active:var(--card-tone,var(--accent));
+  position:relative;min-width:0;min-height:var(--shared-card-min-height);
+  border:1px solid var(--line);border-top:3px solid var(--card-edge,var(--line));
+  border-radius:var(--shared-card-radius);padding:var(--shared-card-padding);
+  background:var(--shared-card-bg);box-shadow:var(--shadow);
+  color:var(--muted);font:inherit;font-size:.82rem;font-weight:650;
+  line-height:1.35;gap:6px;cursor:pointer;
+}
+.service-overview button{align-items:center;justify-content:center;text-align:center}
+.service-overview button .service-count-line,
+.service-overview button .service-count-line strong,
+.certification-overview [data-certification-type]:not([data-certification-type=""]) .service-count-line,
+.certification-overview [data-certification-type]:not([data-certification-type=""]) .service-count-line strong{
+  color:var(--card-tone,var(--accent))
+}
+.service-overview button .service-count-line{gap:7px;max-width:100%}
+.service-overview button .service-count-line strong{font-size:var(--shared-value-size);line-height:1.15;font-weight:750;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.service-overview button .service-count-line svg,.learning-paths button .learning-path-icon{width:20px;height:20px;flex:0 0 20px}
+.service-overview button:hover,.learning-paths button:hover,
+.certification-overview [data-certification-type]:not([data-certification-type=""]):hover{
+  background:var(--shared-card-bg);border-color:var(--card-edge,var(--accent));box-shadow:0 8px 20px var(--creative-glow)
+}
+.service-overview button[aria-pressed=true],.learning-paths button[aria-pressed=true],
+.certification-overview [data-certification-type]:not([data-certification-type=""])[aria-pressed=true]{
+  background:linear-gradient(160deg,var(--surface),var(--card-tint,var(--accent2)));
+  border-color:var(--card-active);box-shadow:inset 0 0 0 1px var(--card-active);
+}
+.service-overview button:focus-visible,.learning-paths button:focus-visible{outline:2px solid var(--card-active,var(--accent));outline-offset:3px}
+.learning-paths button{min-height:136px;align-items:flex-start;justify-content:flex-start;text-align:left;padding:14px 16px}
+.learning-paths button>strong{font-size:.94rem;color:var(--ink);gap:7px}
+.learning-paths button .learning-path-icon{color:var(--card-tone,var(--accent))}
+.learning-paths button>span{font-size:.8rem;font-weight:400;line-height:1.4}
+.learning-paths button [data-topic-count]{color:var(--card-tone,var(--accent));font-size:1.12rem;line-height:1.25;font-weight:750;letter-spacing:-.025em;padding-top:8px;margin-top:auto;border-top:1px solid var(--line);width:100%}
+.certification-overview{grid-template-columns:repeat(3,minmax(0,1fr))}
+.publication-overview{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+
+/* One fact-card shell across home, About, learning statistics, and research/peer-review metrics. */
+.portfolio-stats,.experience-metrics,.learning-stat-grid,.research-impact-grid{gap:var(--shared-card-gap);grid-auto-rows:1fr}
+.portfolio-stats>a,.experience-metrics .experience-metric,.learning-stat,.research-impact-grid .research-impact-card,
+[data-openalex-metrics] .research-impact-grid .research-impact-card{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-width:0;min-height:var(--shared-card-min-height);padding:var(--shared-card-padding);
+  border:1px solid var(--line);border-top:3px solid var(--card-edge,var(--line));
+  border-radius:var(--shared-card-radius);background:var(--shared-card-bg);box-shadow:var(--shadow);
+  color:var(--muted);font-size:.82rem;font-weight:650;line-height:1.35;text-align:center;gap:5px;
+}
+.portfolio-stats>a:not(.stat-flair) .stat-value,.learning-stat-value,.experience-metric-value{
+  display:flex;align-items:center;justify-content:center;gap:6px;max-width:100%;color:var(--card-tone,var(--accent))
+}
+.portfolio-stats>a:not(.stat-flair) .stat-value strong,.learning-stat-value strong,.experience-metric-value strong,
+.research-impact-grid .research-impact-card strong{
+  color:var(--card-tone,var(--accent));font-size:var(--shared-value-size);line-height:1.15;
+  font-weight:750;letter-spacing:-.035em;font-variant-numeric:tabular-nums
+}
+.portfolio-stats>a:not(.stat-flair) .stat-icon,.learning-stat .learning-stat-value svg,.experience-metric-value .experience-metric-icon{
+  color:var(--card-tone,var(--accent));width:20px;height:20px;flex:0 0 20px
+}
+.portfolio-stats>a:not(.stat-flair)>span,.learning-stat>span,.experience-metrics .experience-metric-label,
+.research-impact-grid .research-impact-card .experience-metric-label{font-size:.82rem;color:var(--muted);font-weight:650;line-height:1.35;overflow-wrap:anywhere}
+.experience-metrics .experience-metric:after{display:none}
+.experience-metric-value .experience-icon-tile{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;flex:0 0 20px;background:none;border-radius:0}
+.experience-metric-unit,.experience-metric-since{font-size:.72rem;line-height:1.25;color:var(--muted);font-weight:500;text-align:center}
+.portfolio-stats>a.stat-flair{padding:10px;justify-content:center}
+.portfolio-stats>a:hover{border-color:var(--card-edge,var(--accent));box-shadow:0 8px 20px var(--creative-glow)}
+.portfolio-stats>a:focus-visible{outline:2px solid var(--card-tone,var(--accent));outline-offset:3px}
+.research-impact-grid{background:none;border-radius:0;padding:0}
+.research-impact-grid .research-impact-card+.research-impact-card,
+[data-openalex-metrics] .research-impact-grid .research-impact-card:nth-child(n),
+.peer-review-grid .research-impact-card:nth-child(n){border:1px solid var(--line);border-top:3px solid var(--card-edge,var(--line))}
+.research-impact-grid .peer-review-venues{font-size:.72rem;font-weight:500}
+[data-openalex-metrics] .research-impact-grid .research-impact-card:nth-child(n){grid-column:auto}
+[data-openalex-metrics] .research-impact-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.peer-review-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.learning-stat-note{margin-top:9px}
+
+/* Shared filter controls: collapsed toolbar, search/select inputs, segmented switches, sorting. */
+.filter-toolbar{gap:10px;min-height:var(--shared-control-height);margin-bottom:10px}
+.filter-toolbar .button,.filters .button,.tag-index-search .button,.explore-footer .button{
+  min-height:var(--shared-control-height);padding:7px 11px;border-radius:var(--shared-control-radius);font-size:.8rem;font-weight:650
+}
+.filters{gap:12px;padding:14px;border-radius:var(--shared-card-radius);background:var(--surface);box-shadow:var(--shadow)}
+.filters input,.filters select,.publication-sort select,.tag-index-search input,.global-search-dialog input{
+  box-sizing:border-box;min-height:var(--shared-control-height);border:1px solid var(--line);
+  border-radius:var(--shared-control-radius);background:var(--bg);color:var(--ink);font:inherit;font-size:.84rem;
+  padding:7px 10px
+}
+.filters label,.publication-sort,.tag-index-controls>label,.global-search-label{font-size:.77rem;font-weight:650;color:var(--muted)}
+.filters input:focus-visible,.filters select:focus-visible,.publication-sort select:focus-visible,.tag-index-search input:focus-visible,.global-search-dialog input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.filter-toggle[aria-expanded=true],.filter-toggle.is-active,.explore-footer .button[aria-pressed=true]{
+  border-color:var(--accent);color:var(--accent);background:var(--accent2)
+}
+.filter-active-list span,.tag-directory-item{border:1px solid var(--line);border-radius:var(--shared-control-radius);background:var(--surface2)}
+.view-switch{border-radius:var(--shared-control-radius);min-height:var(--shared-control-height);max-width:100%}
+.view-switch button,.research-provider-switch button{min-height:var(--shared-control-height);padding:6px 10px;font-size:.8rem;font-weight:650;line-height:1.25}
+.view-switch button[aria-pressed=true]{background:var(--accent2);color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
+.view-switch button:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.publication-sort-toolbar{gap:10px}
+
+/* Footer metrics use the same card language in a compact, monochrome variant. */
+.footer-visitor-grid{gap:8px}
+.footer-visitor-stat{min-height:60px;padding:8px 5px;border:1px solid var(--line);border-radius:var(--shared-card-radius);background:var(--shared-card-bg)}
+.footer-visitor-stat strong{font-weight:750;letter-spacing:-.025em}
+.footer-visitor-stat span{font-weight:600}
+
+@media(max-width:760px){
+  :root{--shared-card-gap:8px;--shared-card-min-height:84px;--shared-card-padding:10px 7px;--shared-value-size:clamp(1.4rem,5vw,1.85rem)}
+  .service-overview,.learning-paths,.portfolio-stats,.experience-metrics,.learning-stat-grid,.research-impact-grid{gap:var(--shared-card-gap)}
+  .service-overview,.publication-overview,.portfolio-stats,.experience-metrics,.learning-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .certification-overview{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .service-overview button,.learning-paths button,.portfolio-stats>a,.experience-metrics .experience-metric,.learning-stat,.research-impact-grid .research-impact-card{font-size:.76rem}
+  .service-overview button .service-count-line svg,.learning-paths button .learning-path-icon,.portfolio-stats>a:not(.stat-flair) .stat-icon,.learning-stat .learning-stat-value svg,.experience-metric-value .experience-metric-icon{width:17px;height:17px;flex-basis:17px}
+  .learning-paths button{min-height:118px;padding:12px 10px}
+  .learning-paths button>strong{font-size:.86rem}
+  .learning-paths button>span{font-size:.75rem}
+  .portfolio-stats>a:not(.stat-flair)>span,.learning-stat>span,.experience-metrics .experience-metric-label,.research-impact-grid .research-impact-card .experience-metric-label{font-size:.76rem}
+  [data-openalex-metrics] .research-impact-grid,.peer-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  [data-openalex-metrics] .research-impact-grid .research-impact-card:last-child:nth-child(odd),.peer-review-grid .peer-review-total{grid-column:1/-1}
+  .footer-visitor-grid{gap:5px}.footer-visitor-stat{min-height:56px;padding:6px 3px}
+  .filter-toolbar .button,.view-switch button,.research-provider-switch button{padding:6px 8px;font-size:.75rem}
+}
+@media(max-width:420px){
+  .certification-overview{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .certification-overview button:first-child{grid-column:1/-1}
+  .learning-paths{grid-template-columns:1fr}
+  .learning-paths button{min-height:104px}
+}

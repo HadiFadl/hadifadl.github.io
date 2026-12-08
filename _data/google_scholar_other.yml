@@ -1,0 +1,17 @@
+- id: "X-tjT_EAAAAJ:2osOgNQ5qMEC"
+  title: An Introduction to Data Quality
+  year: 2018
+  sort_date: '2018-12-09'
+  venue: Towards Data Science
+  image: /assets/img/avatar-dq.jpg
+  url: https://medium.com/data-science/an-introduction-to-data-quality-951cc6fe0274
+  link_label: Read article
+  note: Technical article indexed by Google Scholar; not a research publication.
+- id: "X-tjT_EAAAAJ:Tyk-4Ss8FVUC"
+  title: Data and Information Quality
+  year: 2023
+  sort_date: '2023-01-01'
+  venue: ACM Journal of Data and Information Quality 15 (3)
+  image: /assets/img/research-logos/acm.webp
+  logo_image: true
+  note: Journal issue containing two research articles already listed separately.

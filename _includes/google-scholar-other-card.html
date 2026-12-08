@@ -1,0 +1,16 @@
+{% assign item = include.record %}
+{% capture scholar_url %}https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=X-tjT_EAAAAJ&amp;citation_for_view={{ item.id }}{% endcapture %}
+<article class="entry standard scholar-other-entry" data-entry data-scholar-only data-scholar-id="{{ item.id | escape }}" data-title="{{ item.title | escape }}" data-source="{{ item.venue | escape }}" data-type="publication" data-year="{{ item.year }}" data-subtype="Other" data-tags="other google scholar" data-publication-date="{{ item.sort_date }}" hidden>
+  <a class="entry-photo" href="{{ scholar_url }}" tabindex="-1" aria-hidden="true"><img decoding="async" src="{% include thumbnail-url.html image=item.image size=400 %}" data-original-image="{{ item.image | relative_url | escape }}" alt=""{% if item.logo_image %} class="research-logo"{% endif %} loading="lazy" width="76" height="76"></a>
+  <div class="entry-body">
+    <div class="entry-meta"><span class="kind kind-publication kind-publication-other">Other</span><span>{{ item.year }}</span></div>
+    <h3><a href="{{ scholar_url }}">{{ item.title | escape }}</a></h3>
+    <p class="source">{{ item.venue | escape }}</p>
+    <p class="scholar-other-note">Google Scholar–only profile entry. {{ item.note | escape }}</p>
+    <div class="entry-actions">
+      <span class="publication-citations publication-action" data-publication-citations aria-label="Google Scholar citation count" title="Google Scholar citation count unavailable"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 4h5v5H4v3H2V4zm7 0h5v5h-3v3H9V4z"/></svg><span data-citation-value>—</span></span>
+      {% if item.url %}<a class="publication-action" href="{{ item.url | escape }}">{{ item.link_label | escape }} ↗</a>{% endif %}
+      <a class="publication-action" href="{{ scholar_url }}">Google Scholar record ↗</a>
+    </div>
+  </div>
+</article>

@@ -106,7 +106,7 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
  function titleKey(s){return String(s||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');}
  function sortPublications(){
   if(!results||!sortControl)return;
-  var mode=sortControl.value,ordered=cards.slice();
+  var mode=sortControl.value,ordered=cards.filter(function(card){return selected==='scholar'||!card.entry.hasAttribute('data-scholar-only');});
   ordered.sort(function(a,b){
    if(mode.indexOf('citations')===0){
     if(a.count===null&&b.count!==null)return 1;if(b.count===null&&a.count!==null)return -1;
@@ -121,13 +121,14 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
  function publicationCounts(data){
   if(!cards.length)return;
   var provider=providers[selected];
-  var byDoi=new Map(),byTitle=new Map();
+  var byDoi=new Map(),byTitle=new Map(),byId=new Map();
   function add(map,key,work){if(!key)return;var list=map.get(key)||[];list.push(work);map.set(key,list);}
-  (data&&Array.isArray(data.works)?data.works:[]).forEach(function(work){if(!work||!Number.isSafeInteger(work.citations)||work.citations<0)return;add(byDoi,doiKey(work.doi),work);add(byTitle,titleKey(work.title),work);});
-  cards.forEach(function(card){
+  (data&&Array.isArray(data.works)?data.works:[]).forEach(function(work){if(!work||!Number.isSafeInteger(work.citations)||work.citations<0)return;add(byDoi,doiKey(work.doi),work);add(byTitle,titleKey(work.title),work);add(byId,work.id,work);});
+  var activeCards=cards.filter(function(card){return selected==='scholar'||!card.entry.hasAttribute('data-scholar-only');});
+  activeCards.forEach(function(card){
    var doi=doiKey(card.entry.dataset.publicationDoi),title=titleKey(card.entry.dataset.title);
-   var matches=doi?byDoi.get(doi):byTitle.get(title);
-   if(!matches&&selected==='scholar')matches=byTitle.get(title);
+   var matches=card.entry.dataset.scholarId?byId.get(card.entry.dataset.scholarId):(doi?byDoi.get(doi):byTitle.get(title));
+   if(!matches&&selected==='scholar'&&!card.entry.dataset.scholarId)matches=byTitle.get(title);
    if(!matches&&selected==='semantic'){var exact=byTitle.get(title);if(exact&&exact.length===1&&(!doi||!doiKey(exact[0].doi)))matches=exact;}
    var work=matches&&matches.length===1?matches[0]:null;
    card.count=work?work.citations:null;
@@ -135,8 +136,8 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
    card.label.setAttribute('aria-label',provider.name+' citation count');
    card.label.title=work?provider.name+' · '+new Date(data.updated_at).toISOString().slice(0,10):'No unique matching '+provider.name+' record';
   });
-  if(citationStatus)citationStatus.textContent='Publication citations: '+provider.name+' · '+cards.filter(function(card){return card.count!==null;}).length+' of '+cards.length+' matched · — means unavailable.';
-  if(sortControl&&sortControl.value.indexOf('citations')===0)sortPublications();
+  if(citationStatus)citationStatus.textContent='Publication citations: '+provider.name+' · '+activeCards.filter(function(card){return card.count!==null;}).length+' of '+activeCards.length+' matched · — means unavailable.';
+  if(sortControl)sortPublications();
  }
  function showProvider(){
   finish();current=snapshots[selected]||null;animated=false;
@@ -147,7 +148,8 @@ document.querySelectorAll('[data-openalex-metrics]').forEach(function(section){
   section.querySelector('[data-impact-fourth-label]').textContent=provider.label;
   section.querySelector('[data-impact-fifth-label]').textContent=provider.coauthorLabel;
   section.querySelector('[data-impact-third-label]').textContent=selected==='semantic'?'i10-index (calculated)':'i10-index';
-  section.querySelector('[data-impact-scope]').textContent=provider.scope+" Publication filters below reflect this website's own records.";
+  section.querySelector('[data-impact-scope]').textContent=provider.scope+(selected==='scholar'?" Other entries appear only in this view and are excluded from the website’s research publication totals.":" Publication filters below reflect this website’s own records.");
+  if(results)results.closest('.filter-area').dispatchEvent(new CustomEvent('research-provider-change',{detail:{provider:selected}}));
   render(1);publicationCounts(current);
   status.textContent=current?'Updated '+new Date(current.updated_at).toISOString().slice(0,16).replace('T',' ')+' (UTC)':'Statistics awaiting first successful refresh.';
   animate();

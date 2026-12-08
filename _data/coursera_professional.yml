@@ -7,6 +7,35 @@
   image: /assets/certificate/google-ai-professional.jpg
   url: "https://www.credly.com/badges/6f9b3fdd-fd16-4c4c-947e-d61c17773c17"
   link_label: View credential
+  related_courses:
+  - title: "AI Fundamentals"
+    certificate: "/assets/certificate/google-ai-fundamentals.webp"
+    issued: "February 21, 2026"
+    url: "https://coursera.org/verify/56AZ6VQXIYRI"
+  - title: "AI for Brainstorming and Planning"
+    certificate: "/assets/certificate/google-ai-for-brainstorming-and-planning.webp"
+    issued: "February 23, 2026"
+    url: "https://coursera.org/verify/5DECVXMPY3CE"
+  - title: "AI for Research and Insights"
+    certificate: "/assets/certificate/google-ai-for-research-and-insights.webp"
+    issued: "February 23, 2026"
+    url: "https://coursera.org/verify/E78MG18MXX1L"
+  - title: "AI for Writing and Communicating"
+    certificate: "/assets/certificate/google-ai-for-writing-and-communicating.webp"
+    issued: "February 24, 2026"
+    url: "https://coursera.org/verify/XN4GD2E6ZX4L"
+  - title: "AI for Content Creation"
+    certificate: "/assets/certificate/google-ai-for-content-creation.webp"
+    issued: "February 24, 2026"
+    url: "https://coursera.org/verify/ZCQ5RIHSGFW7"
+  - title: "AI for Data Analysis"
+    certificate: "/assets/certificate/google-ai-for-data-analysis.webp"
+    issued: "February 24, 2026"
+    url: "https://coursera.org/verify/8I884UVB1D1B"
+  - title: "AI for App Building"
+    certificate: "/assets/certificate/google-ai-for-app-building.webp"
+    issued: "February 26, 2026"
+    url: "https://coursera.org/verify/AHV68KN22JV9"
 - title: IBM RAG and Agentic AI Professional Certificate
   category: certification
   issuer: IBM · Coursera

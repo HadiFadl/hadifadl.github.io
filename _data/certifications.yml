@@ -328,7 +328,8 @@
   category: workshop
   issuer: "Developer Circles Beirut"
   year: '2018'
-  sort_date: '2018'
+  sort_date: '2018-09-08'
+  issued: "September 8, 2018"
   image: "/assets/certificate/Data Science and Machine Learning.jpg"
 - title: "MIT App Inventor course"
   category: workshop

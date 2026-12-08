@@ -417,7 +417,7 @@
   image: "/assets/certificate/Mobile Application Course.jpg"
 - title: "Ethical Hacking workshop"
   category: workshop
-  workshop_type: "Workshop"
+  workshop_type: "Training"
   issuer: "SAIT Experts"
   year: '2017'
   sort_date: '2017'

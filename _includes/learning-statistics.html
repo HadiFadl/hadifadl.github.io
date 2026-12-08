@@ -1,0 +1,36 @@
+{% assign course_keys = '' | split: ',' %}
+{% assign learning_year = 9999 %}
+{% for workshop in include.workshops %}
+  {% assign activity_year = workshop.year | plus: 0 %}
+  {% if activity_year > 0 and activity_year < learning_year %}{% assign learning_year = activity_year %}{% endif %}
+{% endfor %}
+{% for provider in site.data.online_courses %}
+  {% for course in provider.items %}
+    {% if course.group == 'Courses' %}
+      {% assign fallback_key = provider.provider | append: ':' | append: course.title | downcase | strip %}
+      {% assign course_key = course.certificate | default: course.url | default: fallback_key %}
+      {% assign course_keys = course_keys | push: course_key %}
+      {% if course.issued %}{% assign activity_year = course.issued | slice: -4, 4 | plus: 0 %}{% if activity_year >= 1900 and activity_year < learning_year %}{% assign learning_year = activity_year %}{% endif %}{% endif %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+{% for credential in include.credentials %}
+  {% if credential.related_courses %}
+    {% for course in credential.related_courses %}
+      {% assign fallback_key = course.title | downcase | strip %}
+      {% assign course_key = course.certificate | default: course.url | default: fallback_key %}
+      {% assign course_keys = course_keys | push: course_key %}
+      {% if course.issued %}{% assign activity_year = course.issued | slice: -4, 4 | plus: 0 %}{% if activity_year >= 1900 and activity_year < learning_year %}{% assign learning_year = activity_year %}{% endif %}{% endif %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+{% assign unique_courses = course_keys | uniq %}
+<section class="learning-statistics" aria-label="Continuous learning at a glance">
+  <div class="learning-stat-grid">
+    <div class="learning-stat"><div class="learning-stat-value"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 10 10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5m4-2v6"/></svg><strong>{{ unique_courses.size }}</strong></div><span>Completed courses</span></div>
+    <div class="learning-stat"><div class="learning-stat-value"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5v2"/></svg><strong>{{ include.workshops.size }}</strong></div><span>Workshops &amp; events</span></div>
+    <div class="learning-stat"><div class="learning-stat-value"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V5h10v16m0-10h4v10M8 8h4m-4 4h4m-4 4h4"/></svg><strong>{{ site.data.online_courses.size }}</strong></div><span>Learning providers</span></div>
+    <div class="learning-stat"><div class="learning-stat-value"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h2m4 0h2m-8 3h2"/></svg><strong>{% if learning_year != 9999 %}{{ learning_year }}{% else %}—{% endif %}</strong></div><span>Learning journey since</span></div>
+  </div>
+  <p class="learning-stat-note">Courses include those listed within <a href="{{ '/certification/' | relative_url }}">certification cards</a>, with shared courses counted once. Guided projects and badges are excluded. The year reflects the earliest dated learning activity.</p>
+</section>

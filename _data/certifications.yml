@@ -187,6 +187,42 @@
   year: '2020'
   sort_date: '2020'
   image: "/assets/certificate/AiWeekend.png"
+- title: "Agile Scrum Simulation — Workshop #1"
+  category: workshop
+  year: '2019'
+  issuer: "Agile Beirut"
+  issued: "August 17, 2019"
+  sort_date: "2019-08-17"
+  image: "/assets/img/avatar-certificate.jpg"
+  event_image: "https://secure.meetupstatic.com/photos/event/1/d/5/d/600_483487517.jpeg"
+  event_image_label: "View event poster"
+  url: "https://www.meetup.com/347c028c-c7b0-4c47-9258-8df05804bfca/events/263513784/"
+  link_label: "View event"
+
+- title: "Summer Coding Hands — DevOps, Security and Freelancing"
+  category: workshop
+  year: '2019'
+  issuer: "Developer Circles Beirut"
+  issued: "July 27, 2019"
+  sort_date: "2019-07-27"
+  image: "/assets/img/websites/FacebookDeveloperCirclesHero.jpg"
+  event_image: "https://d24wuq6o951i2g.cloudfront.net/img/events/splash/splashthat.com/sites/view/summercodinghands.splashthat.com%3Fpartial%3D883093%26showWorkspace%3D1%26t%3D1563472367007%26screenshotHash%3D43daf9bb7112fa6a%26isTakingScreenshot%3D160.png"
+  event_image_label: "View event image"
+  url: "https://summercodinghands.splashthat.com/"
+  link_label: "View event"
+
+- title: "Machine Learning at Instagram and Continuous Code Deployment"
+  category: workshop
+  year: '2019'
+  issuer: "Developer Circles Beirut"
+  issued: "June 15, 2019"
+  sort_date: "2019-06-15"
+  image: "/assets/img/websites/FacebookDeveloperCirclesHero.jpg"
+  event_image: "https://d24wuq6o951i2g.cloudfront.net/img/events/id/344/3449109/assets/fb6.61751013_306574133566380_3427836802214395904_n.jpg"
+  event_image_label: "View event poster"
+  url: "https://devcbeirutvip.splashthat.com/"
+  link_label: "View event"
+
 - title: DataCamp Data Analyst in Python
   category: certification
   year: '2019'

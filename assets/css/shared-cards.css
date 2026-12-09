@@ -197,3 +197,8 @@ html[data-theme=dark] .service-overview [data-publication-type="Other"]{--card-t
   .learning-paths{grid-template-columns:1fr}
   .learning-paths button{min-height:104px}
 }
+
+/* Historical training records: illustrative technology icon, never a fabricated certificate. */
+.credential>.credential-illustration{display:flex;align-items:center;justify-content:center;min-height:214px;padding:12px;background:#fff}
+.credential>.credential-illustration img{width:100px;height:100px;object-fit:contain}
+.credential .credential-documentation-note{font-size:.77rem;color:var(--muted);font-style:italic}

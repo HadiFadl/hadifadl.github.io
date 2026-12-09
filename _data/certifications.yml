@@ -462,3 +462,13 @@
   year: '2016'
   sort_date: '2016'
   image: "/assets/certificate/Programming SQL Server.jpg"
+
+- title: "VB.NET Programming (.NET Framework 3.5)"
+  category: workshop
+  workshop_type: "Training"
+  issuer: "AUCE IT Center — Tayyouneh campus"
+  year: '2009'
+  sort_date: '2009'
+  duration: "30 hours"
+  illustration: "/assets/img/tag-icons/vbnet.svg"
+  documentation_note: "Historical training; certificate and event announcement unavailable."

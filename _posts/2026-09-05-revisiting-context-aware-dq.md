@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Context Representation and Management for Intelligent Data Quality Assessment: A Scoping Review"
+title: "Revisiting Context-aware Data Quality Assessment in the AI Era"
 date: '2026-08-28'
 permalink: /2026-09-05-revisiting-context-aware-dq/
 published: true

@@ -118,6 +118,7 @@
 - title: Beirut AI Bootcamp — Certificate of Completion
   category: workshop
   workshop_type: "Training"
+  duration: "5 days"
   year: '2021'
   sort_date: '2021-01-29'
   issued: January 29, 2021
@@ -213,6 +214,7 @@
 - title: "First AI Weekend — Technical Track"
   category: workshop
   workshop_type: "Training"
+  duration: "2 days"
   issuer: "Beirut AI"
   year: '2020'
   sort_date: '2020'

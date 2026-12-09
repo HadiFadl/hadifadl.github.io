@@ -6,6 +6,7 @@
   sort_date: '2026-06-01'
   issued: "June 1, 2026"
   image: /assets/certificate/elsevier-certified-peer-reviewer.jpg
+  badge: /assets/badges/elsevier-certified-reviewer.webp
 - title: "HackerRank Python (Basic) skill assessment"
   category: skill_assessment
   issuer: "HackerRank"

@@ -498,7 +498,9 @@
   sort_date: '2018'
   duration: "3 hours"
   description: "Session on software development trends presented by Hussein Salman, then Team Lead and Architect at Avanade Canada."
-  illustration: "/assets/img/workshops/software-development-icon.svg"
+  image: "/assets/img/workshops/software-factory-2018.webp"
+  event_image: "/assets/img/workshops/software-factory-2018.webp"
+  event_image_label: "View event photo"
   url: "https://www.facebook.com/events/251870825446733"
   link_label: "View event"
 

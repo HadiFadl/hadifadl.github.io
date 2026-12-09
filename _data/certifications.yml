@@ -487,7 +487,7 @@
   sort_date: '2009'
   description: "Building database-connected applications using Visual Studio 2008 and .NET Framework 3.5."
   duration: "30 hours"
-  illustration: "/assets/img/tag-icons/vbnet.svg"
+  image: "/assets/img/workshops/auce.webp"
   documentation_note: "Certificate and event announcement unavailable."
 
 - title: "Latest Trends in Software Development"

@@ -12,3 +12,6 @@ permalink: /workshops/
 {% include workshop-type-filters.html workshops=workshops %}
 <div class="credential-grid workshop-results is-grid" id="workshop-results">{% for cert in workshops %}{% include credential-card.html cert=cert %}{% endfor %}</div></section>
 <section id="online-courses" class="separated"><div class="section-head"><h2>Online courses</h2></div><p class="course-intro">Completed courses, learning tracks and course-related badges, organized by provider. Select a provider to view its entries and credential links. Courses included in a completed certificate program or learning track listed as a certification appear within that credential; exam-based certifications are listed separately on the <a href="{{ '/certification/' | relative_url }}">certifications page</a>.</p>{% include online-courses.html %}</section>
+
+<link rel="stylesheet" href="{{ '/assets/css/conference-media.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script defer src="{{ '/assets/js/conference-media.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

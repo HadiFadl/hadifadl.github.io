@@ -501,3 +501,18 @@
   illustration: "/assets/img/workshops/software-development-icon.svg"
   url: "https://www.facebook.com/events/251870825446733"
   link_label: "View event"
+
+- title: "Cloud Native Technologies: Getting Started with Containers"
+  category: workshop
+  workshop_type: "Webinar"
+  issuer: "Cubicwin"
+  year: '2021'
+  sort_date: '2021-04-10'
+  issued: "April 10, 2021"
+  duration: "50 minutes"
+  description: "An introductory webinar on containers and cloud-native technologies presented by cloud native architect Hussein Salman."
+  image: "/assets/img/workshops/cubicwin-containers-2021.webp"
+  event_image: "/assets/img/workshops/cubicwin-containers-2021.webp"
+  event_image_label: "View event poster"
+  url: "https://www.facebook.com/photo.php?fbid=3992539970789811&set=pb.100063621908944.-2207520000&type=3"
+  link_label: "View event"

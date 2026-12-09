@@ -436,20 +436,24 @@
   event_image_label: "View event poster"
   url: "https://datascienceandmachinelearning.splashthat.com/"
   link_label: "View event"
-- title: "MIT App Inventor course"
+- title: "Mobile Application Course (MIT App Inventor)"
   category: workshop
   workshop_type: "Training"
   issuer: "University of Sciences and Arts in Lebanon"
   year: '2017'
   sort_date: '2017-07-20'
+  description: "Building mobile applications using MIT App Inventor."
+  duration: "12 hours"
   issued: "July 20, 2017"
   image: "/assets/certificate/Mobile Application Course.jpg"
-- title: "Ethical Hacking workshop"
+- title: "Ethical Hacking"
   category: workshop
   workshop_type: "Training"
   issuer: "SAITE"
   year: '2017'
   sort_date: '2017-08-16'
+  description: "Introduction to ethical hacking using Kali Linux."
+  duration: "12 hours"
   issued: "August 7–16, 2017"
   image: "/assets/certificate/Ethical Hacking.jpg"
 - title: "System and Network Administration"
@@ -458,6 +462,8 @@
   issuer: "Craft Incubation"
   year: '2017'
   sort_date: '2017-09-11'
+  description: "Network and server administration using Windows Server 2008 R2."
+  grade: "Excellent"
   issued: "August 1 – September 11, 2017"
   duration: "61 hours"
   image: "/assets/certificate/System And Network Administration.jpg"
@@ -467,16 +473,31 @@
   issuer: "Craft Incubation"
   year: '2016'
   sort_date: '2016-09-22'
+  description: "Administering and querying Microsoft SQL Server 2012."
+  grade: "Very Good"
   issued: "July 12 – September 22, 2016"
   duration: "60 hours"
   image: "/assets/certificate/Programming SQL Server.jpg"
 
-- title: "VB.NET Programming (.NET Framework 3.5)"
+- title: "ADO.NET Application Development (VB.NET)"
   category: workshop
   workshop_type: "Training"
   issuer: "AUCE IT Center — Tayyouneh campus"
   year: '2009'
   sort_date: '2009'
+  description: "Building database-connected applications using Visual Studio 2008 and .NET Framework 3.5."
   duration: "30 hours"
   illustration: "/assets/img/tag-icons/vbnet.svg"
   documentation_note: "Certificate and event announcement unavailable."
+
+- title: "Latest Trends in Software Development"
+  category: workshop
+  workshop_type: "Workshop"
+  issuer: "Software Factory"
+  year: '2018'
+  sort_date: '2018'
+  duration: "3 hours"
+  description: "Session on software development trends presented by Hussein Salman, then Team Lead and Architect at Avanade Canada."
+  illustration: "/assets/img/workshops/software-development-icon.svg"
+  url: "https://www.facebook.com/events/251870825446733"
+  link_label: "View event"

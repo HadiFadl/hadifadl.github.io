@@ -221,3 +221,23 @@ html[data-theme=dark] .service-overview [data-publication-type="Other"]{--card-t
   .workshop-results:not(.is-grid)>.credential>a img,.workshop-results:not(.is-grid)>.credential>img{max-height:100px}
   .workshop-results:not(.is-grid)>.credential>.credential-illustration img{width:56px;height:56px}
 }
+
+/* Book contributions: keep the same card surfaces and responsive fact-card layout. */
+.portfolio-stats.portfolio-stats-with-books{grid-template-columns:repeat(5,minmax(0,1fr)) minmax(226px,1.25fr)}
+.portfolio-stats>a.stat-books{--card-tone:#69449a;--card-edge:#bca6da}
+html[data-theme=dark] .portfolio-stats>a.stat-books{--card-tone:#d6bdfc;--card-edge:#947ab8}
+.book-contributions{scroll-margin-top:100px;margin-bottom:24px}
+.book-contributions-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--shared-card-gap,14px)}
+.book-contribution-card{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:start;gap:16px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--shared-card-radius,16px);box-shadow:var(--shadow)}
+.book-contribution-cover{position:relative;display:grid;place-items:center;aspect-ratio:96/132;background:var(--surface2);border:1px solid var(--line);border-radius:8px;color:var(--muted);overflow:hidden}
+.book-contribution-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--surface2)}
+.book-contribution-cover img[hidden]{display:none}
+.book-contribution-body{min-width:0}
+.book-contribution-body h3{font-size:1rem;line-height:1.35;margin:5px 0}
+.book-contribution-body p{font-size:.86rem;line-height:1.5;margin:5px 0}
+.book-contribution-body .source{color:var(--muted)}
+.book-contribution-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:.84rem;font-weight:650}
+.book-contribution-note{font-size:.86rem;color:var(--muted);margin:12px 0 0}
+@media(max-width:1100px){.portfolio-stats.portfolio-stats-with-books{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.book-contributions-grid{grid-template-columns:minmax(0,1fr)}.portfolio-stats.portfolio-stats-with-books{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.book-contribution-card{grid-template-columns:72px minmax(0,1fr);gap:12px;padding:14px}}

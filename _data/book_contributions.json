@@ -1,0 +1,21 @@
+[
+  {
+    "title": "Learning Microsoft SQL Server",
+    "role": "Documentation contributor",
+    "publisher": "RIP Tutorial",
+    "year": "2019",
+    "description": "A community-authored technical reference for Microsoft SQL Server.",
+    "url": "https://www.dbooks.org/learning-microsoft-sql-server-5605982413/",
+    "cover": "https://www.dbooks.org/img/books/5605982413s.jpg"
+  },
+  {
+    "title": "Microsoft SQL Server Notes for Professionals",
+    "role": "Documentation contributor",
+    "publisher": "GoalKicker",
+    "year": "2018",
+    "description": "A practical SQL Server reference compiled from community documentation.",
+    "url": "https://www.dbooks.org/microsoft-sql-server-notes-for-professionals-1529/",
+    "publisher_url": "https://goalkicker.com/MicrosoftSQLServerBook/",
+    "cover": "https://goalkicker.com/MicrosoftSQLServerBook/MicrosoftSQLServerGrow.png"
+  }
+]

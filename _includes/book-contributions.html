@@ -1,0 +1,22 @@
+<section id="book-contributions" class="book-contributions separated" aria-labelledby="book-contributions-title">
+  <div class="section-head"><div><span class="eyebrow">Community knowledge sharing</span><h2 id="book-contributions-title">Book Contributions</h2></div></div>
+  <p class="course-intro">My contributions to Stack Overflow Documentation (2016–2017) were incorporated into the following community-authored technical books. I am credited as a documentation contributor, not as an individual author.</p>
+  <div class="book-contributions-grid">
+    {% for book in site.data.book_contributions %}
+    <article class="book-contribution-card">
+      <a class="book-contribution-cover" href="{{ book.url | escape }}" aria-label="View {{ book.title | escape }}">
+        <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v15h-4a5 5 0 0 0-5 2 5 5 0 0 0-5-2H3z"/></svg>
+        <img src="{{ book.cover | escape }}" alt="{{ book.title | escape }} book cover" width="96" height="132" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true">
+      </a>
+      <div class="book-contribution-body">
+        <span class="eyebrow">{{ book.role | escape }}</span>
+        <h3>{{ book.title | escape }}</h3>
+        <p class="source">{{ book.publisher | escape }} · {{ book.year | escape }}</p>
+        <p>{{ book.description | escape }}</p>
+        <div class="book-contribution-links"><a href="{{ book.url | escape }}">View book ↗</a>{% if book.publisher_url %}<a href="{{ book.publisher_url | escape }}">Publisher ↗</a>{% endif %}</div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="book-contribution-note">I discovered these credits in January 2026. <a href="{% post_url 2026-01-16-book-contribution %}">Read the story behind these contributions →</a></p>
+</section>

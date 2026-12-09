@@ -55,6 +55,10 @@
     "cognitus": {
       "initials": "COGN",
       "logo": "/assets/img/organizations/cognitus.webp"
+    },
+    "stackoverflow": {
+      "initials": "SO",
+      "logo": "/assets/img/avatar-stackoverflow-books.webp"
     }
   },
   "groups": [
@@ -254,6 +258,25 @@
       "title": "Technical Writing & Editorial Experience",
       "id": "writing",
       "entries": [
+        {
+          "organization": "Stack Overflow Documentation",
+          "logos": [
+            "stackoverflow"
+          ],
+          "role": "From Community Documentation to Published Books",
+          "period": "Jan 2026 · Recognition of earlier contributions",
+          "details": [
+            {
+              "text": "Discovered on January 16, 2026 that my contributions to Stack Overflow Documentation (2016–2017) were incorporated into two community-authored technical books on Microsoft SQL Server."
+            }
+          ],
+          "links": [
+            {
+              "label": "Book contributions",
+              "url": "/articles/#book-contributions"
+            }
+          ]
+        },
         {
           "organization": "MSSQLTips.com",
           "logos": [

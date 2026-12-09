@@ -1,14 +1,19 @@
 {%- assign paper = include.paper -%}
 {%- assign record = site.data.publication_abstracts[paper.external_url] -%}
 {%- if record -%}
+{% if include.expanded %}
+<section class="publication-abstract-detail" aria-labelledby="publication-abstract-heading">
+  <h2 id="publication-abstract-heading">{% if record.preview %}Abstract preview{% else %}Abstract{% endif %}</h2>
+{% else %}
 <details class="publication-abstract">
   <summary><span>{% if record.preview %}Abstract preview{% else %}Abstract{% endif %}</span><span class="publication-abstract-chevron" aria-hidden="true"></span></summary>
+{% endif %}
   <div class="publication-abstract-body">
     {%- if record.preview -%}
       <p>“{{ record.preview | escape }}”{% unless record.preview contains '.' %}…{% endunless %}</p>
       <p class="publication-abstract-note">Excerpt only. <a href="{{ record.source | escape }}" target="_blank" rel="noopener noreferrer">Read full abstract on ResearchGate ↗</a>{% if paper.external_url %} · <a href="{{ paper.external_url | escape }}" target="_blank" rel="noopener noreferrer">Publication source ↗</a>{% endif %}</p>
     {%- elsif record.from_body -%}
-      {%- assign abstract_text = paper.content | strip_html -%}
+      {%- assign abstract_text = include.body | default: paper.content | strip_html -%}
       {%- if record.stop -%}{%- assign abstract_text = abstract_text | split: record.stop | first -%}{%- endif -%}
       {%- assign abstract_text = abstract_text | strip -%}
       {{ abstract_text | markdownify }}
@@ -17,7 +22,8 @@
     {%- endif -%}
     {% if record.note %}<p class="publication-abstract-note">{{ record.note | escape }}</p>{% endif %}
   </div>
-</details>
+{% if include.expanded %}</section>{% else %}</details>{% endif %}
 {%- elsif paper.external_url -%}
+{% if include.expanded %}<h2>Abstract</h2>{% endif %}
 <p class="publication-abstract-missing"><a href="{{ paper.external_url | escape }}" target="_blank" rel="noopener noreferrer">Read abstract at source ↗</a></p>
 {%- endif -%}

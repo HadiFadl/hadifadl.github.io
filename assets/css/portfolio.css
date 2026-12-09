@@ -141,6 +141,7 @@ html[data-theme=dark] .writing-authorship{--authorship-bg:#382b1a;--authorship-b
 .publication-abstract[open] .publication-abstract-chevron{transform:rotate(225deg);margin-bottom:-3px}
 .publication-abstract-body{padding:12px;border-top:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.87rem;line-height:1.65;overflow-wrap:anywhere}
 .publication-abstract-body p+p{margin-top:9px}
+.publication-abstract-detail .publication-abstract-body{padding:0;border:0;background:transparent;font-size:inherit;line-height:inherit}
 .publication-abstract-note,.publication-abstract-missing{font-size:.76rem;color:var(--muted);margin-top:7px}
 .publication-abstract-missing a{font-weight:600}
 

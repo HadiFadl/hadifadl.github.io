@@ -16,6 +16,17 @@ const assert = require('node:assert/strict');
  const base = 'http://127.0.0.1:8765';
  async function go(path){await page.goto(base+path,{waitUntil:'domcontentloaded'}); await page.waitForFunction(()=>document.readyState==='complete');}
  async function count(selector){return page.locator(selector).count();}
+ // The publication cards and detail pages must expose identical abstract text.
+ await go('/research/');
+ const abstractEntries=await page.locator('#publications [data-entry] .publication-abstract').evaluateAll(panels=>panels.map(panel=>({path:panel.closest('[data-entry]').querySelector('h3 a').getAttribute('href'),text:panel.querySelector('.publication-abstract-body').textContent.trim().replace(/\s+/g,' ')})));
+ assert.ok(abstractEntries.length>=20,'Expected the publication abstracts');
+ for(const entry of abstractEntries){
+   await go(entry.path);
+   const detail=page.locator('.publication-abstract-detail .publication-abstract-body');
+   assert.equal(await detail.count(),1,entry.path);
+   assert.ok(await detail.isVisible(),entry.path);
+   assert.equal((await detail.textContent()).trim().replace(/\s+/g,' '),entry.text,entry.path);
+ }
  await go('/');
  assert.equal(await page.locator('#motion-preference').inputValue(),'system');
  assert.equal(await page.locator('html').getAttribute('data-motion-effective'),'off');

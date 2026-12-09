@@ -491,11 +491,12 @@
 - title: "ADO.NET Application Development (VB.NET)"
   category: workshop
   workshop_type: "Training"
-  issuer: "AUCE IT Center — Tayyouneh campus"
-  year: '2009'
-  sort_date: '2009'
+  issuer: "AUCE IT Center (formerly C & E College IT Center) — Tayyouneh campus"
+  year: '2010'
+  sort_date: '2010-06-17'
+  issued: "April 4 – June 17, 2010"
   description: "Building database-connected applications using Visual Studio 2008 and .NET Framework 3.5."
-  duration: "30 hours"
+  duration: "60 hours (20 sessions)"
   image: "/assets/img/workshops/auce.webp"
   documentation_note: "Certificate and event announcement unavailable."
 

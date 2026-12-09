@@ -1,5 +1,6 @@
 <div class="course-providers">
-{% for provider in site.data.online_courses %}
+{% assign sorted_providers = site.data.online_courses | sort_natural: 'provider' %}
+{% for provider in sorted_providers %}
 <details class="course-provider">
   <summary><span class="course-provider-name">{% if provider.logo %}<span class="course-logo"><img decoding="async" src="{% include thumbnail-url.html image=provider.logo size=400 %}" data-original-image="{{ provider.logo | relative_url | escape }}" alt="" loading="lazy"></span>{% endif %}<strong>{{ provider.provider | escape }}</strong></span><span class="course-count">{{ provider.items.size }} entries</span><span class="course-chevron" aria-hidden="true">+</span></summary>
   <div class="course-provider-body">

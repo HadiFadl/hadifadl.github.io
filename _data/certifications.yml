@@ -114,7 +114,7 @@
 - title: Beirut AI AGRI Hackathon — Certificate of Participation
   category: workshop
   workshop_type: "Hackathon"
-  description: "A three-day online competition organized by the Beirut AI community, bringing together 141 participants across 45 teams to develop artificial intelligence solutions for Lebanon’s agriculture sector."
+  description: "A three-day online competition organized by the Beirut AI community, bringing together 141 participants across 45 teams to develop artificial intelligence solutions for Lebanon’s agriculture sector. Our team presented Intelli-Hydroponics, a proposed compact, portable hydroponic system combining real-time monitoring with convolutional neural networks for image-based plant disease detection and mobile alerts."
   issuer: "Beirut AI"
   year: '2021'
   sort_date: '2021-01-31'

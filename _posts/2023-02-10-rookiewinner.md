@@ -10,7 +10,7 @@ subtitle: MSSQLTips.com
 type: award
 credential_image: /assets/certificate/Hadi_2022RookieoftheYear.jpg
 academic_year: '2023'
-academic_date: '2023'
+academic_date: 'February 10, 2023'
 academic_date_label: Award recognition
 academic_sort: '2023-02-10'
 ---

@@ -202,3 +202,22 @@ html[data-theme=dark] .service-overview [data-publication-type="Other"]{--card-t
 .credential>.credential-illustration{display:flex;align-items:center;justify-content:center;min-height:214px;padding:12px;background:#fff}
 .credential>.credential-illustration img{width:100px;height:100px;object-fit:contain}
 .credential .credential-documentation-note{font-size:.77rem;color:var(--muted);font-style:italic}
+
+/* Workshop list view uses the shared research display switch. Grid remains the default. */
+.workshop-results:not(.is-grid){grid-template-columns:minmax(0,1fr);gap:12px}
+.workshop-results:not(.is-grid)>.credential{display:grid;grid-template-columns:184px minmax(0,1fr);align-items:stretch}
+.workshop-results:not(.is-grid)>.credential>a,
+.workshop-results:not(.is-grid)>.credential>.credential-illustration{display:flex;align-items:center;justify-content:center;align-self:stretch;padding:10px;min-height:112px;border-right:1px solid var(--line)}
+.workshop-results:not(.is-grid)>.credential>a img,
+.workshop-results:not(.is-grid)>.credential>img{height:auto;max-height:148px;width:100%;object-fit:contain}
+.workshop-results:not(.is-grid)>.credential>img{align-self:center;padding:10px}
+.workshop-results:not(.is-grid)>.credential>.credential-illustration img{width:74px;height:74px}
+.workshop-results:not(.is-grid)>.credential>div:not(.credential-illustration){padding:14px 16px;min-width:0;overflow-wrap:anywhere}
+.workshop-results:not(.is-grid)>.credential h3{margin-top:2px}
+@media(max-width:600px){
+  .workshop-results:not(.is-grid)>.credential{grid-template-columns:104px minmax(0,1fr)}
+  .workshop-results:not(.is-grid)>.credential>a,.workshop-results:not(.is-grid)>.credential>.credential-illustration{padding:7px;min-height:84px}
+  .workshop-results:not(.is-grid)>.credential>div:not(.credential-illustration){padding:11px 10px}
+  .workshop-results:not(.is-grid)>.credential>a img,.workshop-results:not(.is-grid)>.credential>img{max-height:100px}
+  .workshop-results:not(.is-grid)>.credential>.credential-illustration img{width:56px;height:56px}
+}

@@ -84,5 +84,15 @@
         "slides": "/assets/presentations/RaDEn_BDCSIntell18.pdf"
       }
     ]
+  },
+  {
+    "title": "IEEE LCW 2017",
+    "venue": "11th IEEE Lebanon Communications Workshop — IEEE ComSoc Lebanon Chapter and Islamic University of Lebanon (Werdanye Campus)",
+    "period": "December 9, 2017",
+    "location": "Werdanye, Lebanon",
+    "sort_date": "2017-12-09",
+    "role": "Attendee",
+    "image": "/assets/img/conferences/lcw-2017-communications.svg",
+    "website": "https://www.iul.edu.lb/sdg-4-quality-education/"
   }
 ]

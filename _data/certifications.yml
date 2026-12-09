@@ -441,26 +441,34 @@
   workshop_type: "Training"
   issuer: "University of Sciences and Arts in Lebanon"
   year: '2017'
-  sort_date: '2017'
+  sort_date: '2017-07-20'
+  issued: "July 20, 2017"
   image: "/assets/certificate/Mobile Application Course.jpg"
 - title: "Ethical Hacking workshop"
   category: workshop
   workshop_type: "Training"
-  issuer: "SAIT Experts"
+  issuer: "SAITE"
   year: '2017'
-  sort_date: '2017'
+  sort_date: '2017-08-16'
+  issued: "August 7–16, 2017"
   image: "/assets/certificate/Ethical Hacking.jpg"
 - title: "System and Network Administration"
   category: workshop
   workshop_type: "Training"
+  issuer: "Craft Incubation"
   year: '2017'
-  sort_date: '2017'
+  sort_date: '2017-09-11'
+  issued: "August 1 – September 11, 2017"
+  duration: "61 hours"
   image: "/assets/certificate/System And Network Administration.jpg"
 - title: "Programming SQL Server"
   category: workshop
   workshop_type: "Training"
+  issuer: "Craft Incubation"
   year: '2016'
-  sort_date: '2016'
+  sort_date: '2016-09-22'
+  issued: "July 12 – September 22, 2016"
+  duration: "60 hours"
   image: "/assets/certificate/Programming SQL Server.jpg"
 
 - title: "VB.NET Programming (.NET Framework 3.5)"
@@ -471,4 +479,4 @@
   sort_date: '2009'
   duration: "30 hours"
   illustration: "/assets/img/tag-icons/vbnet.svg"
-  documentation_note: "Historical training; certificate and event announcement unavailable."
+  documentation_note: "Certificate and event announcement unavailable."

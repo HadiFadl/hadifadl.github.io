@@ -1,0 +1,61 @@
+name: Rotate featured articles
+on:
+  schedule:
+    - cron: '23 6 * * 1'
+    # Daily backup handles delayed or skipped Monday runs without reselecting.
+    - cron: '23 18 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Generate a new selection even if this week already has one
+        type: boolean
+        default: true
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/featured-articles.yml'
+      - '.github/scripts/rotate-featured-articles.py'
+permissions:
+  contents: write
+concurrency:
+  group: featured-articles-rotation
+  cancel-in-progress: false
+jobs:
+  rotate:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          token: ${{ secrets.MEDIUM_SYNC_TOKEN || github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'PyYAML==6.0.2'
+      - name: Test rotation
+        run: python .github/scripts/rotate-featured-articles.py --self-test
+      - name: Select articles
+        env:
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force }}
+        run: |
+          if [ "$FORCE" = "true" ]; then
+            python .github/scripts/rotate-featured-articles.py --force
+          else
+            python .github/scripts/rotate-featured-articles.py
+          fi
+      - name: Publish weekly selection
+        env:
+          HAS_PUBLISH_TOKEN: ${{ secrets.MEDIUM_SYNC_TOKEN != '' }}
+        run: |
+          git add -- _data/featured_articles.json
+          if git diff --cached --quiet; then exit 0; fi
+          if [ "$HAS_PUBLISH_TOKEN" != "true" ]; then
+            echo "::warning::MEDIUM_SYNC_TOKEN not configured; GitHub Pages may not rebuild from a GITHUB_TOKEN push."
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Rotate weekly featured articles"
+          git pull --rebase origin master
+          git push origin HEAD:master

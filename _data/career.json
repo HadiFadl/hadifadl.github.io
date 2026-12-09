@@ -360,10 +360,17 @@
           "period": "2016 – 2017",
           "details": [
             {
-              "text": "Contributed to the Stack Overflow Documentation project. In January 2026, I discovered that my contributions had been incorporated into two community-authored technical books on Microsoft SQL Server."
+              "text": "Contributed to Stack Overflow’s collaborative technical documentation initiative, focused on practical programming examples and reusable technical references."
+            },
+            {
+              "text": "In January 2026, I discovered that some of my contributions had been incorporated into two technical books on Microsoft SQL Server following the project’s discontinuation."
             }
           ],
           "links": [
+            {
+              "label": "About the project",
+              "url": "https://stackoverflow.blog/2016/07/21/introducing-stack-overflow-documentation-beta/"
+            },
             {
               "label": "Book contributions",
               "url": "/articles/#book-contributions"

@@ -241,3 +241,16 @@ html[data-theme=dark] .portfolio-stats>a.stat-books{--card-tone:#d6bdfc;--card-e
 @media(max-width:1100px){.portfolio-stats.portfolio-stats-with-books{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.book-contributions-grid{grid-template-columns:minmax(0,1fr)}.portfolio-stats.portfolio-stats-with-books{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.book-contribution-card{grid-template-columns:72px minmax(0,1fr);gap:12px;padding:14px}}
+
+/* Historical context for Stack Overflow Documentation. */
+.documentation-project{margin:0 0 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--shared-card-radius,16px);overflow:hidden}
+.documentation-project>summary{display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;font-weight:650;list-style:none;line-height:1.4}
+.documentation-project>summary::-webkit-details-marker{display:none}
+.documentation-project>summary img{width:28px;height:28px;object-fit:contain;flex:0 0 28px}
+.documentation-project>summary span{flex:1;min-width:0}
+.documentation-project-chevron{flex:none;color:var(--muted)}
+.documentation-project[open] .documentation-project-chevron{transform:rotate(180deg)}
+.documentation-project>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.documentation-project-body{border-top:1px solid var(--line);padding:12px 16px 16px;color:var(--muted);font-size:.88rem;line-height:1.6}
+.documentation-project-body p{margin:0 0 9px}
+.documentation-project-body .book-contribution-links{margin-top:12px}

@@ -285,6 +285,7 @@
   sort_date: '2019-06-26'
   issued: "June 26, 2019"
   image: /assets/certificate/datacamp-data-analyst-python.jpg
+  badge: /assets/badges/datacamp-data-analyst.webp
   url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/992afaf2faf8f41681fd8bd0430b4d354221f3b4"
   related_courses_note: "Grouped by topic; the exact historical track curriculum has not been fully verified."
   related_courses:
@@ -393,6 +394,7 @@
   sort_date: '2018-03-15'
   issued: "March 15, 2018"
   image: /assets/certificate/datacamp-python-developer.jpg
+  badge: /assets/badges/datacamp-python-programmer.webp
   url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/bc114332e5a40c4329c028994be45c8a6b69915b"
   related_courses_note: "Grouped by topic; the exact historical track curriculum has not been fully verified."
   related_courses:

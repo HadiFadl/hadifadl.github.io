@@ -311,3 +311,19 @@ html[data-theme=dark] #certifications .credential[data-subtype="Certificate Prog
 #certifications .credential[data-subtype]:hover{
   border-color:var(--credential-edge,var(--accent));
 }
+
+/* Workshop filters mirror certification filter cards and the workshop type badge palette. */
+.workshop-overview{grid-template-columns:repeat(5,minmax(0,1fr))}
+.workshop-overview [data-workshop-filter="Workshop"]{--workshop-tone:#1e40af;--workshop-tint:#dbeafe;--workshop-edge:#8eace0}
+.workshop-overview [data-workshop-filter="Training"]{--workshop-tone:#854d0e;--workshop-tint:#fef3c7;--workshop-edge:#d6b36a}
+.workshop-overview [data-workshop-filter="Webinar"]{--workshop-tone:#5b21b6;--workshop-tint:#ede9fe;--workshop-edge:#bba0de}
+.workshop-overview [data-workshop-filter="Hackathon"]{--workshop-tone:#9a3412;--workshop-tint:#ffedd5;--workshop-edge:#e7ab80}
+html[data-theme=dark] .workshop-overview [data-workshop-filter="Workshop"]{--workshop-tone:#b6d2ff;--workshop-tint:#253b5e;--workshop-edge:#668ac3}
+html[data-theme=dark] .workshop-overview [data-workshop-filter="Training"]{--workshop-tone:#f6d58b;--workshop-tint:#493b20;--workshop-edge:#b08d47}
+html[data-theme=dark] .workshop-overview [data-workshop-filter="Webinar"]{--workshop-tone:#e0c7ff;--workshop-tint:#3e3055;--workshop-edge:#9878be}
+html[data-theme=dark] .workshop-overview [data-workshop-filter="Hackathon"]{--workshop-tone:#fdba74;--workshop-tint:#512c15;--workshop-edge:#b57e4d}
+.workshop-overview [data-workshop-filter]:not([data-workshop-filter=""]) .service-count-line,.workshop-overview [data-workshop-filter]:not([data-workshop-filter=""]) strong{color:var(--workshop-tone)}
+.workshop-overview [data-workshop-filter]:not([data-workshop-filter=""]){border-top:3px solid var(--workshop-edge)}
+.workshop-overview [data-workshop-filter]:not([data-workshop-filter=""]):hover{border-color:var(--workshop-edge)}
+.workshop-overview [data-workshop-filter]:not([data-workshop-filter=""])[aria-pressed="true"]{background:linear-gradient(160deg,var(--surface),var(--workshop-tint));border-color:var(--workshop-edge);box-shadow:inset 0 0 0 1px var(--workshop-edge)}
+@media(max-width:640px){.workshop-overview{grid-template-columns:repeat(2,minmax(0,1fr))}.workshop-overview [data-workshop-filter=""]{grid-column:1/-1}}

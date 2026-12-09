@@ -110,3 +110,27 @@ if(location.hash==='#search'){var s=document.querySelector('[data-search]');if(s
   try{var cached=JSON.parse(localStorage.getItem(key));if(cached&&show(cached.data)&&Date.now()-cached.time<86400000)return}catch(e){}
   fetch('https://raw.githubusercontent.com/HadiFadl/hadifadl.github.io/master/assets/data/stackexchange-flair.json',{credentials:'omit'}).then(function(response){if(!response.ok)throw Error('Snapshot unavailable');return response.json()}).then(function(data){if(show(data)){try{localStorage.setItem(key,JSON.stringify({time:Date.now(),data:data}))}catch(e){}}}).catch(function(){/* Keep last valid snapshot or official image. */});
 })();
+
+/* Workshop category filters share the certification card design without affecting course providers. */
+(function(){
+  document.querySelectorAll('.workshop-overview').forEach(function(overview){
+    var results=document.getElementById('workshop-results');
+    if(!results)return;
+    var entries=Array.from(results.querySelectorAll('[data-workshop-type]'));
+    var buttons=Array.from(overview.querySelectorAll('[data-workshop-filter]'));
+    var empty=overview.parentElement.querySelector('[data-workshop-empty]');
+    function select(type){
+      var count=0;
+      entries.forEach(function(entry){
+        var matches=!type||entry.dataset.workshopType===type;
+        entry.hidden=!matches;
+        if(matches)count++;
+      });
+      buttons.forEach(function(button){button.setAttribute('aria-pressed',String(button.dataset.workshopFilter===type));});
+      if(empty)empty.hidden=count!==0;
+    }
+    buttons.forEach(function(button){button.addEventListener('click',function(){select(button.dataset.workshopFilter);});});
+    select('');
+    overview.hidden=false;
+  });
+})();

@@ -1,0 +1,9 @@
+{% assign workshop_types = 'Workshop|Training|Webinar|Hackathon' | split: '|' %}
+<div class="service-overview workshop-overview" role="group" aria-label="Workshop type filters" hidden>
+  <button type="button" data-workshop-filter="" aria-pressed="true" aria-controls="workshop-results"><div class="service-count-line"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><strong>{{ include.workshops.size }}</strong></div><span>All activities</span></button>
+  {% for type in workshop_types %}
+    {% assign matching = include.workshops | where: 'workshop_type', type %}
+    <button type="button" data-workshop-filter="{{ type | escape }}" aria-pressed="false" aria-controls="workshop-results"><div class="service-count-line"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{% case type %}{% when 'Workshop' %}<rect x="3" y="3" width="18" height="12" rx="2"/><path d="M8 21h8m-4-6v6M7 8h10m-10 3h6"/>{% when 'Training' %}<path d="m2 9 10-5 10 5-10 5-10-5zM6 11v6c3 3 9 3 12 0v-6M22 9v7"/>{% when 'Webinar' %}<rect x="2" y="5" width="14" height="14" rx="2"/><path d="m16 10 6-4v12l-6-4z"/>{% when 'Hackathon' %}<path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/>{% endcase %}</svg><strong>{{ matching.size }}</strong></div><span>{% case type %}{% when 'Workshop' %}Workshops{% when 'Training' %}Training courses{% when 'Webinar' %}Webinars{% when 'Hackathon' %}Hackathons{% endcase %}</span></button>
+  {% endfor %}
+</div>
+<p class="empty" data-workshop-empty hidden>No matching activities.</p>

@@ -117,11 +117,13 @@
   image: /assets/certificate/beirut-ai-agri-hackathon.webp
 - title: Beirut AI Bootcamp — Certificate of Completion
   category: workshop
+  issuer: "Beirut AI"
   workshop_type: "Training"
   duration: "5 days"
+  description: "Online bootcamp held in conjunction with Microsoft, covering machine learning, deep learning, computer vision, natural language processing and time series analysis."
   year: '2021'
   sort_date: '2021-01-29'
-  issued: January 29, 2021
+  issued: "January 25–29, 2021"
   image: /assets/certificate/beirut-ai-bootcamp.jpg
 - title: C100DEV - MongoDB Certified Developer Associate Exam
   category: certification
@@ -215,9 +217,11 @@
   category: workshop
   workshop_type: "Training"
   duration: "2 days"
+  description: "Technical track of the first Beirut AI Weekend, consisting of three hands-on workshop sessions."
   issuer: "Beirut AI"
   year: '2020'
-  sort_date: '2020'
+  sort_date: '2020-11-22'
+  issued: "November 21–22, 2020"
   image: "/assets/certificate/AiWeekend.png"
 - title: "Agile Scrum Simulation — Workshop #1"
   category: workshop

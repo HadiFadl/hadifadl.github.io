@@ -176,9 +176,11 @@
 - title: "AI and Computer Vision"
   category: workshop
   workshop_type: "Webinar"
-  issuer: "Microsoft Learn"
+  issuer: "LAU AI Club"
   year: '2021'
-  sort_date: '2021'
+  sort_date: '2021-02-18'
+  issued: "February 18, 2021"
+  description: "An introductory online talk by Rayan Khoury, Microsoft Alpha Student Learn Ambassador, organized by the Lebanese American University AI Club. The session covered artificial intelligence and machine learning fundamentals, machine learning applications, AI in computer vision, and machine learning solutions in Microsoft Azure. No technical background was required."
   image: "/assets/certificate/Microsoft_AI.png"
 - title: "Introduction to AI technical workshop"
   category: workshop

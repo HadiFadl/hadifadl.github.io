@@ -1,6 +1,6 @@
 {
   "author_id": "A5022962261",
-  "citations": 127,
+  "citations": 129,
   "h_index": 6,
   "i10_index": 3,
   "profile_entries": 20,
@@ -22,7 +22,7 @@
       "id": "W4380442492",
       "doi": "https://doi.org/10.1145/3603706",
       "title": "BIGQA: Declarative Big Data Quality Assessment",
-      "citations": 27
+      "citations": 28
     },
     {
       "id": "W4380447145",
@@ -127,5 +127,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-08T15:54:09+00:00"
+  "updated_at": "2026-12-09T18:24:35+00:00"
 }

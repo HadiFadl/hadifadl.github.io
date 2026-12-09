@@ -58,7 +58,7 @@
     },
     "stackoverflow": {
       "initials": "SO",
-      "logo": "/assets/img/avatar-stackoverflow-books.webp"
+      "logo": "/assets/img/tag-icons/stackoverflow.svg"
     }
   },
   "groups": [

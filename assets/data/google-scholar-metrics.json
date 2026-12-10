@@ -1,6 +1,6 @@
 {
   "author_id": "X-tjT_EAAAAJ",
-  "citations": 153,
+  "citations": 154,
   "h_index": 7,
   "i10_index": 4,
   "profile_entries": 22,
@@ -16,7 +16,7 @@
       "id": "X-tjT_EAAAAJ:ufrVoPGSRksC",
       "doi": "10.1145/3603706",
       "title": "BIGQA: Declarative big data quality assessment",
-      "citations": 27
+      "citations": 28
     },
     {
       "id": "X-tjT_EAAAAJ:W7OEmFMy1HYC",
@@ -139,5 +139,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-09T18:56:44.581Z"
+  "updated_at": "2026-12-10T20:53:03.860Z"
 }

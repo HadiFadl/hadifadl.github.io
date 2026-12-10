@@ -1,8 +1,8 @@
 {
   "author_id": "A5022962261",
-  "citations": 129,
+  "citations": 147,
   "h_index": 6,
-  "i10_index": 3,
+  "i10_index": 4,
   "profile_entries": 20,
   "coauthors": 14,
   "works": [
@@ -10,31 +10,31 @@
       "id": "W2941220982",
       "doi": null,
       "title": "RaDEn: A Scalable and Efficient Radiation Data Engineering.",
-      "citations": 9
+      "citations": 10
     },
     {
       "id": "W3037927132",
       "doi": null,
       "title": "ORADIEX: A Big Data Driven Smart Framework for Real-time Surveillance and Analysis of Individual Exposure to Radioactive Pollution.",
-      "citations": 5
+      "citations": 6
     },
     {
       "id": "W4380442492",
       "doi": "https://doi.org/10.1145/3603706",
       "title": "BIGQA: Declarative Big Data Quality Assessment",
-      "citations": 28
+      "citations": 30
     },
     {
       "id": "W4380447145",
       "doi": "https://doi.org/10.1145/3603707",
       "title": "Context-aware Big Data Quality Assessment: A Scoping Review",
-      "citations": 56
+      "citations": 59
     },
     {
       "id": "W4390327853",
       "doi": "https://doi.org/10.1109/imcet59736.2023.10368231",
       "title": "CTXDQ: An Automated Context-Driven Data Quality Assessment",
-      "citations": 11
+      "citations": 13
     },
     {
       "id": "W4390328031",
@@ -46,13 +46,13 @@
       "id": "W4403782920",
       "doi": "https://doi.org/10.1504/ijdmmm.2025.150987",
       "title": "Automated Big Data Quality Assessment using Knowledge Graph Embeddings",
-      "citations": 6
+      "citations": 8
     },
     {
       "id": "W4408402101",
       "doi": "https://doi.org/10.1109/menacomm62946.2025.10910992",
       "title": "FedDQ: An Intelligent Federated Data Quality Assessment for Wireless Sensors Network",
-      "citations": 1
+      "citations": 3
     },
     {
       "id": "W7140199695",
@@ -64,13 +64,13 @@
       "id": "W7162541801",
       "doi": "https://doi.org/10.1109/menacomm69507.2026.11532924",
       "title": "A Retrieval-Augmented Framework for Executable Context-Aware Data Quality Assessment",
-      "citations": 1
+      "citations": 3
     },
     {
       "id": "W7162550993",
       "doi": "https://doi.org/10.1109/menacomm69507.2026.11532938",
       "title": "Agentic AI for Context-Aware and Autonomous Data Quality Assessment",
-      "citations": 2
+      "citations": 4
     },
     {
       "id": "W7164835262",
@@ -88,7 +88,7 @@
       "id": "W7172417692",
       "doi": "https://doi.org/10.2139/ssrn.7159518",
       "title": "From Machine Learning to Agentic AI: A Systematic Survey of Intelligent Data Quality Assessment",
-      "citations": 0
+      "citations": 1
     },
     {
       "id": "W7172424539",
@@ -127,5 +127,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-09T19:23:50+00:00"
+  "updated_at": "2026-12-10T20:11:32+00:00"
 }

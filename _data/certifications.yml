@@ -177,7 +177,7 @@
   issued: "January 12, 2022"
   documentation_note: "Expired Dec 2024"
   url: "https://www.credential.net/41f7f372-3729-40c3-8ba6-1daa6e572576#acc.BMNnQzlJ"
-- title: Beirut AI AGRI Hackathon — Certificate of Participation
+- title: Beirut AI AGRI Hackathon
   category: workshop
   workshop_type: "Hackathon"
   description: "A three-day online competition organized by the Beirut AI community, bringing together 141 participants across 45 teams to develop artificial intelligence solutions for Lebanon’s agriculture sector. Our team presented Intelli-Hydroponics, a proposed compact, portable hydroponic system combining real-time monitoring with convolutional neural networks for image-based plant disease detection and mobile alerts."
@@ -188,12 +188,12 @@
   image: /assets/certificate/beirut-ai-agri-hackathon.webp
   presentation_pdf: "/assets/presentations/IntelliHydroponics_improved.pdf"
   presentation_title: "Intelli-Hydroponics"
-- title: Beirut AI Bootcamp — Certificate of Completion
+- title: Beirut AI Bootcamp
   category: workshop
   issuer: "Beirut AI"
   workshop_type: "Training"
-  duration: "5 days"
-  description: "Five-day online bootcamp held in conjunction with Microsoft, combining AI foundations with hands-on exercises: data science and machine learning using Google Colab to predict medical treatment costs; deep learning with TensorFlow and Keras; image processing and convolutional neural networks using OpenCV and Keras; natural language processing with bag-of-words, recurrent neural networks and IMDb review analysis; and time series analysis through an applied case study."
+  duration: "5 days (10 sessions, 20 training hours)"
+  description: "Five-day online bootcamp held in conjunction with Microsoft, with ten two-hour technical sessions, combining AI foundations with hands-on exercises: data science and machine learning using Google Colab to predict medical treatment costs; deep learning with TensorFlow and Keras; image processing and convolutional neural networks using OpenCV and Keras; natural language processing with bag-of-words, recurrent neural networks and IMDb review analysis; and time series analysis through an applied case study. The schedule also included team formation, project work and presentations on January 30–31."
   year: '2021'
   sort_date: '2021-01-29'
   issued: "January 25–29, 2021"

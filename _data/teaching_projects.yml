@@ -16,6 +16,15 @@
   source: "https://github.com/HadiFadl/cap-lab/tree/main/game"
   action: "Play CAP Challenge"
   topics: ["Gamified learning", "Network partitions", "Consistency"]
+- title: "Everpix Lab — The Dark Side of Cloud Computing"
+  kind: "Interactive case study and simulator"
+  description: "An independent educational project for university cloud computing courses based on the real-world failure of Everpix. Students explore historical business data, cloud infrastructure and the economics of scaling, then manage a virtual startup through a 12-month simulation to understand financial sustainability, break-even analysis and FinOps."
+  image: "/assets/img/teaching/everpix-lab-eclipse.svg"
+  image_alt: "Conceptual Everpix Lab eclipse illustration inspired by the project's visual identity"
+  url: "https://hadifadl.github.io/everpix-lab/"
+  source: "https://github.com/HadiFadl/everpix-lab"
+  action: "Open Everpix Lab"
+  topics: ["Cloud computing", "Cloud economics", "Scalability", "FinOps"]
 - title: "Tech Blog — Student Technical Writing"
   kind: "Student mentoring"
   description: "As co-founder and main editor of Tech Blog, I have helped dozens of students turn their ideas and projects into technical articles, guiding them in communicating their work clearly and sharing their knowledge with a wider audience."

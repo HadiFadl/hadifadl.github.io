@@ -1,3 +1,21 @@
+- title: "Integration of Artificial Intelligence in Higher Education"
+  category: workshop
+  workshop_type: "Training"
+  issuer: "Lebanese University & Agence universitaire de la Francophonie (AUF) — Hadath Campus"
+  year: '2026'
+  sort_date: '2026-12-11'
+  issued: "November 11 – December 14, 2026 (program period)"
+  duration: "20 hours (hybrid)"
+  description: "Faculty training under the AUF project supporting responsible, ethical and effective AI integration in higher education in the Middle East. The program covered AI in teaching and academic research, educational games and gamification, and designing innovative AI-integrated pedagogical scenarios. Hybrid delivery used Microsoft Teams and Moodle."
+  documentation_note: "Training sessions completed December 11, 2026. Final pedagogical project submitted; deadline December 14, 2026. Certificate of participation subject to validation."
+  image: "/assets/img/workshops/auf-lu-ai-higher-education-hadath-2026.webp"
+  event_image: "/assets/img/workshops/auf-lu-ai-higher-education-hadath-2026.webp"
+  event_image_label: "View training brochure"
+  url: "https://www.auf.org/projet/soutien-a-lintegration-de-lintelligence-artificielle-dans-lenseignement-superieur-au-moyen-orient/"
+  link_label: "Official AUF project"
+  secondary_url: "https://www.instagram.com/p/DfPnDIJy9KP/"
+  secondary_link_label: "Instagram announcement"
+
 - title: "From Prompt to Prototype with Replit!"
   category: workshop
   workshop_type: "Webinar"
@@ -280,7 +298,7 @@
 
 - title: "First AI Weekend — Technical Track"
   category: workshop
-  workshop_type: "Training"
+  workshop_type: "Workshop"
   duration: "2 days"
   description: "Technical track of the first Beirut AI Weekend, consisting of three hands-on workshop sessions."
   issuer: "Beirut AI"

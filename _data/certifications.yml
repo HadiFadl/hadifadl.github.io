@@ -298,12 +298,14 @@
   category: workshop
   workshop_type: "Workshop"
   duration: "2 days"
-  description: "Technical track of the first Beirut AI Weekend, consisting of three hands-on workshop sessions."
+  description: "Three hands-on technical workshops: Introduction to Computer Vision (Omar Kaakaji), covering image processing and computer vision with OpenCV; Introduction to Deep Learning in PyTorch (Anis Ismail), focusing on building and training neural networks; and Machine Learning for Time-series Prediction (Reem Mahmoud), covering sensor data preparation and the development and evaluation of predictive models."
   issuer: "Beirut AI"
   year: '2020'
   sort_date: '2020-11-22'
   issued: "November 21–22, 2020"
   image: "/assets/certificate/AiWeekend.png"
+  url: "https://beirutai.org/meet-the-team-technical/"
+  link_label: "Workshop details"
 - title: "Agile Scrum Simulation — Workshop #1"
   category: workshop
   workshop_type: "Workshop"

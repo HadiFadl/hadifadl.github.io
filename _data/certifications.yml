@@ -1,3 +1,39 @@
+- title: Google Certified Educator Level 1
+  category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "Google for Education"
+  year: '2026'
+  sort_date: '2026-12-11'
+  issued: "December 11, 2026"
+  documentation_note: "Valid through December 11, 2029"
+  image: /assets/certificate/google-certified-educator-level-1.webp
+  badge: /assets/badges/google-certified-educator-level-1.webp
+  url: "https://edu.google.accredible.com/60c9ba77-fa02-411a-850f-ab51cfb2b103"
+
+- title: Google Certified Educator Level 2
+  category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "Google for Education"
+  year: '2026'
+  sort_date: '2026-12-11'
+  issued: "December 11, 2026"
+  documentation_note: "Valid through December 11, 2029"
+  image: /assets/certificate/google-certified-educator-level-2.webp
+  badge: /assets/badges/google-certified-educator-level-2.webp
+  url: "https://edu.google.accredible.com/8893f3f7-0c30-4ce3-a268-3ac7d3179360"
+
+- title: Gemini Certified Educator
+  category: certification
+  certification_type: "Professional Certification"
+  certification_provider: "Google for Education"
+  year: '2026'
+  sort_date: '2026-12-11'
+  issued: "December 11, 2026"
+  documentation_note: "Valid through December 11, 2029"
+  image: /assets/certificate/gemini-certified-educator.webp
+  badge: /assets/badges/gemini-certified-educator.webp
+  url: "https://edu.google.accredible.com/745a02c2-26e6-4e5a-a485-74a490354744"
+
 - title: Elsevier Certified Peer Reviewer
   category: certification
   certification_type: "Certificate Program"

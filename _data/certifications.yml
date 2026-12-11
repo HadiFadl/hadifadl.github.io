@@ -1,3 +1,15 @@
+- title: "From Prompt to Prototype with Replit!"
+  category: workshop
+  workshop_type: "Webinar"
+  issuer: "Tech4Impact Labs – AUB iPark"
+  year: '2026'
+  sort_date: '2026-12-11'
+  issued: "December 11, 2026"
+  description: "A hands-on online workshop on building a working application from a prompt using Replit Agent, presented by Shaker Amayreh (MENA Partnerships Lead, Replit), Tayma Ali and Eman Al Shloul (Replit Ambassadors)."
+  image: "/assets/img/workshops/replit-prompt-to-prototype-2026.webp"
+  event_image: "/assets/img/workshops/replit-prompt-to-prototype-2026.webp"
+  event_image_label: "View event poster"
+
 - title: Google Certified Educator Level 1
   category: certification
   certification_type: "Professional Certification"

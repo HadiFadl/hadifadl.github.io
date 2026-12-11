@@ -193,11 +193,13 @@
   issuer: "Beirut AI"
   workshop_type: "Training"
   duration: "5 days"
-  description: "Online bootcamp held in conjunction with Microsoft, covering machine learning, deep learning, computer vision, natural language processing and time series analysis."
+  description: "Five-day online bootcamp held in conjunction with Microsoft, combining AI foundations with hands-on exercises: data science and machine learning using Google Colab to predict medical treatment costs; deep learning with TensorFlow and Keras; image processing and convolutional neural networks using OpenCV and Keras; natural language processing with bag-of-words, recurrent neural networks and IMDb review analysis; and time series analysis through an applied case study."
   year: '2021'
   sort_date: '2021-01-29'
   issued: "January 25–29, 2021"
   image: /assets/certificate/beirut-ai-bootcamp.jpg
+  url: "https://beirutai.org/beirut-ai-community-recap-january-2021/"
+  link_label: "Bootcamp details"
 - title: C100DEV - MongoDB Certified Developer Associate Exam
   category: certification
   certification_type: "Professional Certification"

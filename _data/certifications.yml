@@ -89,11 +89,12 @@
   badge: /assets/badges/acm-certified-reviewer.webp
 - title: "Generative AI in Action: From Creation to Intelligent Agents"
   category: workshop
-  workshop_type: "Workshop"
+  workshop_type: "Webinar"
   issuer: "IEEE PU Student Branch"
   year: '2025'
   issued: "April 7, 2025"
   sort_date: '2025-04-07'
+  description: "A webinar presented by Eng. Jana Kabrit covering the foundations of generative AI, including transformer models; the development of autonomous AI agents capable of reasoning and taking actions; document understanding and summarization for productivity; and retrieval-augmented generation (RAG), which connects generative models with external knowledge sources to produce more grounded responses."
   image: /assets/certificate/ieee-pu-generative-ai-in-action.jpg
 
 - title: QuerySurge Certified BI Tester

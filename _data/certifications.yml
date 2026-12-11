@@ -1,7 +1,7 @@
 - title: "Integration of Artificial Intelligence in Higher Education"
   category: workshop
   workshop_type: "Training"
-  issuer: "Lebanese University & Agence universitaire de la Francophonie (AUF) — Hadath Campus"
+  issuer: "Lebanese University · AUF"
   year: '2026'
   sort_date: '2026-12-11'
   issued: "November 11 – December 14, 2026"
@@ -12,8 +12,6 @@
   event_image_label: "View training brochure"
   url: "https://www.auf.org/projet/soutien-a-lintegration-de-lintelligence-artificielle-dans-lenseignement-superieur-au-moyen-orient/"
   link_label: "Official AUF project"
-  secondary_url: "https://www.instagram.com/p/DfPnDIJy9KP/"
-  secondary_link_label: "Instagram announcement"
 
 - title: "From Prompt to Prototype with Replit!"
   category: workshop

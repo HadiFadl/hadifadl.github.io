@@ -104,7 +104,16 @@ html[data-theme=dark] .service-overview [data-publication-type="Other"]{--card-t
 .learning-paths button .learning-path-icon{color:var(--card-tone,var(--accent))}
 .learning-paths button>span{font-size:.8rem;font-weight:400;line-height:1.4}
 .learning-paths button [data-topic-count]{color:var(--card-tone,var(--accent));font-size:1.12rem;line-height:1.25;font-weight:750;letter-spacing:-.025em;padding-top:8px;margin-top:auto;border-top:1px solid var(--line);width:100%}
-.certification-overview{grid-template-columns:repeat(3,minmax(0,1fr))}
+/* Four compact credential filters on desktop; other fact cards retain their sizing. */
+.certification-overview{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  --shared-card-gap:8px;
+  --shared-card-min-height:80px;
+  --shared-card-padding:10px 6px;
+  --shared-value-size:clamp(1.45rem,2.4vw,1.85rem);
+}
+.certification-overview button{font-size:.78rem;gap:4px}
+.certification-overview button .service-count-line svg{width:18px;height:18px;flex-basis:18px}
 .publication-overview{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
 
 /* One fact-card shell across home, About, learning statistics, and research/peer-review metrics. */
@@ -179,7 +188,7 @@ html[data-theme=dark] .service-overview [data-publication-type="Other"]{--card-t
   :root{--shared-card-gap:8px;--shared-card-min-height:84px;--shared-card-padding:10px 7px;--shared-value-size:clamp(1.4rem,5vw,1.85rem)}
   .service-overview,.learning-paths,.portfolio-stats,.experience-metrics,.learning-stat-grid,.research-impact-grid{gap:var(--shared-card-gap)}
   .service-overview,.publication-overview,.portfolio-stats,.experience-metrics,.learning-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .certification-overview{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .certification-overview{grid-template-columns:repeat(2,minmax(0,1fr));--shared-card-min-height:76px;--shared-value-size:clamp(1.4rem,5vw,1.65rem)}
   .service-overview button,.learning-paths button,.portfolio-stats>a,.experience-metrics .experience-metric,.learning-stat,.research-impact-grid .research-impact-card{font-size:.76rem}
   .service-overview button .service-count-line svg,.learning-paths button .learning-path-icon,.portfolio-stats>a:not(.stat-flair) .stat-icon,.learning-stat .learning-stat-value svg,.experience-metric-value .experience-metric-icon{width:17px;height:17px;flex-basis:17px}
   .learning-paths button{min-height:118px;padding:12px 10px}
@@ -193,7 +202,6 @@ html[data-theme=dark] .service-overview [data-publication-type="Other"]{--card-t
 }
 @media(max-width:420px){
   .certification-overview{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .certification-overview button:first-child{grid-column:1/-1}
   .learning-paths{grid-template-columns:1fr}
   .learning-paths button{min-height:104px}
 }

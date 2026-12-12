@@ -33,6 +33,15 @@
   url: "https://medium.com/munchy-bytes"
   action: "Explore Tech Blog"
   topics: ["Technical writing", "Student mentoring", "Knowledge sharing"]
+- title: "FreeDevCertifications — Making Professional Certifications More Accessible"
+  kind: "Open educational resource & community initiative"
+  description: "An open-source community initiative by Munchy Bytes that helps students, developers, educators, researchers and professionals discover free certification exams, eligible vouchers, assessed credentials and professional development opportunities. The regularly updated directory aims to reduce financial barriers to professional learning."
+  image: "/assets/img/teaching/freedevcertifications-social-preview.webp"
+  image_alt: "FreeDevCertifications by Munchy Bytes — Small bytes. Big opportunities."
+  url: "https://munchy-bytes.github.io/FreeDevCertifications/"
+  source: "https://github.com/munchy-bytes/FreeDevCertifications/"
+  action: "Explore free certifications"
+  topics: ["Open source", "Professional development", "Accessible education"]
 - title: "Microsoft Dashboard in a Day (DIAD)"
   kind: "Course-integrated workshop"
   description: "Delivered Microsoft's Dashboard in a Day (DIAD) workshop as part of my university data visualization courses, helping students develop practical skills in data preparation, modeling, interactive reporting and dashboard design using Power BI."

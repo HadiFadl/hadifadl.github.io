@@ -1,3 +1,14 @@
+- title: "AI Foundation Microcredential (AIFM™)"
+  category: certification
+  certification_type: "Microcredential"
+  certification_provider: "Certiprof"
+  year: '2026'
+  sort_date: '2026-12-12'
+  issued: "December 12, 2026"
+  documentation_note: "Valid through December 12, 2027"
+  image: "/assets/certificate/certiprof-ai-foundation-microcredential.webp"
+  badge: "/assets/badges/certiprof-ai-foundation-microcredential.webp"
+
 - title: "Integration of Artificial Intelligence in Higher Education"
   category: workshop
   workshop_type: "Training"

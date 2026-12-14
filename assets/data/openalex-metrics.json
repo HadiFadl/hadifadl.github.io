@@ -3,7 +3,7 @@
   "citations": 147,
   "h_index": 6,
   "i10_index": 4,
-  "profile_entries": 19,
+  "profile_entries": 20,
   "coauthors": 14,
   "works": [
     {
@@ -109,6 +109,12 @@
       "citations": 0
     },
     {
+      "id": "W7204517479",
+      "doi": "https://doi.org/10.2139/ssrn.7360141",
+      "title": "Revisiting Context-aware Data Quality Assessment in the AI Era",
+      "citations": 0
+    },
+    {
       "id": "W7239351313",
       "doi": "https://doi.org/10.1109/iconet71383.2026.11794683",
       "title": "Benchmarking Prompting Strategies for Agentic Data Quality Assessment",
@@ -121,5 +127,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-13T19:29:47+00:00"
+  "updated_at": "2026-12-14T21:35:09+00:00"
 }

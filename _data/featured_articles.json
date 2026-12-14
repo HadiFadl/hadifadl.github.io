@@ -1,15 +1,20 @@
 {
-  "week": "2026-12-07",
+  "week": "2026-12-14",
   "selected": [
-    "_posts/2023-03-29-chatgpt-de.md",
-    "_posts/2020-12-25-mongodb.md",
-    "_posts/2025-07-23-sql-server-stored-procedure-result-sets.md"
+    "_posts/2024-09-26-powerbionehour.md",
+    "_posts/2020-12-07-sqlserver.md",
+    "_posts/2019-12-09-profiler.md"
   ],
   "history": {
     "2026-12-07": [
       "_posts/2023-03-29-chatgpt-de.md",
       "_posts/2020-12-25-mongodb.md",
       "_posts/2025-07-23-sql-server-stored-procedure-result-sets.md"
+    ],
+    "2026-12-14": [
+      "_posts/2024-09-26-powerbionehour.md",
+      "_posts/2020-12-07-sqlserver.md",
+      "_posts/2019-12-09-profiler.md"
     ]
   }
 }

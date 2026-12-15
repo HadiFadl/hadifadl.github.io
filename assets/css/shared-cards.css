@@ -262,3 +262,63 @@ html[data-theme=dark] .portfolio-stats>a.stat-books{--card-tone:#d6bdfc;--card-e
 .documentation-project-body{border-top:1px solid var(--line);padding:12px 16px 16px;color:var(--muted);font-size:.88rem;line-height:1.6}
 .documentation-project-body p{margin:0 0 9px}
 .documentation-project-body .book-contribution-links{margin-top:12px}
+
+/* Connected knowledge — topic-specific iconography, without changing navigation. */
+.network-icon-defs{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.network-diagram{min-height:350px;padding:12px;gap:10px;background:radial-gradient(circle at center,var(--accent2),transparent 65%),radial-gradient(circle,var(--line) 1px,transparent 1px),var(--surface2);background-size:auto,20px 20px,auto;border:1px solid var(--line)}
+.network-node,.network-topic-panel{--topic-tone:var(--category-research)}
+.node-context,[data-network-panel="context"],.network-edges [data-edge="context"]{--topic-tone:var(--category-teaching)}
+.node-ai,[data-network-panel="ai"],.network-edges [data-edge="ai"]{--topic-tone:var(--category-professional)}
+.node-engineering,[data-network-panel="engineering"],.network-edges [data-edge="engineering"]{--topic-tone:var(--category-research)}
+.node-graph,[data-network-panel="graph"],.network-edges [data-edge="graph"]{--topic-tone:var(--category-teaching)}
+.node-bigdata,[data-network-panel="bigdata"],.network-edges [data-edge="bigdata"]{--topic-tone:var(--category-achievement)}
+.node-sql,[data-network-panel="sql"],.network-edges [data-edge="sql"]{--topic-tone:var(--category-writing)}
+.network-node{min-height:90px;gap:7px;padding:9px 5px;border-radius:14px;box-shadow:0 3px 12px #102c3e0d;background:var(--surface)}
+.network-node .node-dot{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:10px;color:var(--topic-tone);background:var(--surface2);background:color-mix(in srgb,var(--topic-tone) 12%,var(--surface));border:1px solid transparent}
+.network-node .node-dot svg,.network-panel-icon svg{width:21px;height:21px;display:block}
+.network-node.node-quality{min-height:108px;border:1px solid var(--topic-tone);box-shadow:0 0 0 4px var(--creative-glow),var(--shadow)}
+.network-node.node-quality .node-dot{width:42px;height:42px;border-radius:13px}
+.network-node.node-quality .node-dot svg{width:25px;height:25px}
+.network-node:hover,.network-node.is-preview,.network-node[aria-current=true]{border-color:var(--topic-tone);background:var(--surface);background:color-mix(in srgb,var(--topic-tone) 8%,var(--surface));box-shadow:0 0 0 3px var(--creative-glow)}
+.network-node[aria-current=true] .node-dot{border-color:var(--topic-tone)}
+.network-edges path[data-edge]{stroke:var(--topic-tone,var(--accent))}
+.network-edges path[data-edge].is-active{stroke-width:2;opacity:.8}
+.network-edges .network-particle:nth-child(1){fill:var(--category-teaching)}
+.network-edges .network-particle:nth-child(2){fill:var(--category-professional)}
+.network-edges .network-particle:nth-child(3){fill:var(--category-research)}
+.network-edges .network-particle:nth-child(4){fill:var(--category-teaching)}
+.network-edges .network-particle:nth-child(5){fill:var(--category-achievement)}
+.network-edges .network-particle:nth-child(6){fill:var(--category-writing)}
+.network-topic-panel{background:var(--surface);border-top:3px solid var(--topic-tone);box-shadow:var(--shadow)}
+.network-panel-heading{display:flex;align-items:center;gap:11px}
+.network-panel-heading .eyebrow{margin-bottom:3px;color:var(--topic-tone)}
+.network-panel-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;color:var(--topic-tone);background:var(--surface2);background:color-mix(in srgb,var(--topic-tone) 12%,var(--surface));border-radius:12px}
+.network-topic-panel h4{display:flex;align-items:center;gap:6px}
+.network-topic-panel h4 svg{width:15px;height:15px;color:var(--topic-tone);flex:none}
+@media(max-width:760px){.network-diagram{min-height:300px;padding:7px;gap:5px;grid-template-rows:repeat(3,minmax(86px,1fr))}.network-node{min-height:80px;gap:4px;padding:6px 3px}.network-node .node-dot{width:28px;height:28px;border-radius:8px}.network-node .node-dot svg{width:18px;height:18px}.network-node.node-quality{min-height:90px}.network-node.node-quality .node-dot{width:34px;height:34px}.network-node.node-quality .node-dot svg{width:22px;height:22px}}
+/* Book contributions — editorial bookshelf, retaining the original covers and credits. */
+.book-contributions{--book-tone:var(--category-writing)}
+.book-section-heading{display:flex;align-items:center;gap:12px}
+.book-heading-icon{display:grid;place-items:center;flex:0 0 46px;width:46px;height:46px;border-radius:13px;color:var(--book-tone);background:var(--surface2);background:color-mix(in srgb,var(--book-tone) 12%,var(--surface));border:1px solid var(--line)}
+.book-heading-icon svg{width:25px;height:25px}
+.book-contributions .documentation-project{border-left:3px solid var(--book-tone);background:linear-gradient(110deg,var(--surface),var(--surface2))}
+.book-contribution-card{--book-card-tone:var(--category-writing);position:relative;grid-template-columns:112px minmax(0,1fr);align-items:start;gap:18px;padding:20px 18px;border-top:3px solid var(--book-card-tone);background:linear-gradient(145deg,var(--surface),var(--surface2));transition:border-color .2s,box-shadow .2s;overflow:hidden}
+.book-contribution-card:nth-child(even){--book-card-tone:var(--category-professional)}
+.book-contribution-card:hover,.book-contribution-card:focus-within{border-color:var(--book-card-tone);box-shadow:0 9px 24px var(--creative-glow)}
+.book-contribution-cover{border-radius:5px 9px 9px 5px;aspect-ratio:96/132;box-shadow:3px 5px 12px #102c3e24;isolation:isolate}
+.book-contribution-cover::after{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:linear-gradient(90deg,#0003,transparent);pointer-events:none}
+.book-contribution-cover img{object-fit:contain}
+.book-contribution-body .book-role{display:inline-flex;align-items:center;gap:5px;color:var(--book-card-tone);font-size:.69rem;font-weight:700;line-height:1.35;margin:0 0 5px;padding:4px 7px;border-radius:6px;background:var(--surface);border:1px solid var(--line)}
+.book-role svg,.book-metadata svg,.book-contribution-links svg,.book-contribution-note svg{width:15px;height:15px;flex:none}
+.book-contribution-body h3{font-size:1.05rem;line-height:1.35}
+.book-metadata{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.book-metadata>span{display:inline-flex;align-items:center;gap:5px}
+.book-metadata svg{color:var(--book-card-tone)}
+.book-contribution-body .book-contribution-links{gap:7px}
+.book-contribution-body .book-contribution-links a{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--book-card-tone)}
+.book-contribution-body .book-contribution-links a:hover{border-color:var(--book-card-tone);text-decoration:none}
+.book-contribution-note{display:flex;align-items:flex-start;gap:7px}
+.book-contribution-note svg{margin-top:4px;color:var(--book-tone)}
+@media(max-width:900px) and (min-width:701px){.book-contribution-card{grid-template-columns:88px minmax(0,1fr);gap:12px;padding:15px}}
+@media(max-width:420px){.book-contribution-card{grid-template-columns:78px minmax(0,1fr);gap:12px;padding:14px}.book-contribution-body h3{font-size:.96rem}.book-heading-icon{width:40px;height:40px;flex-basis:40px}}
+html:not([data-motion-effective="on"]) .network-node,html:not([data-motion-effective="on"]) .book-contribution-card{transition:none}

@@ -6,6 +6,9 @@
   sort_date: '2026-12-15'
   issued: "December 15, 2026"
   description: "A synchronous online webinar for educators, facilitated by Mike Harb, exploring how Claude can be used to create interactive, animated and dynamic learning experiences. Organized by Online and Professional Studies in the Arts and Sciences, AUB. The session took place from 5:00 to 6:00 PM (Beirut time)."
+  image: "/assets/img/workshops/claude-for-educators-aub-2026.webp"
+  event_image: "/assets/img/workshops/claude-for-educators-aub-2026.webp"
+  event_image_label: "View event poster"
   url: "https://www.instagram.com/p/DgsJWgokVhb/"
   link_label: "View event announcement"
 

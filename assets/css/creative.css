@@ -327,3 +327,39 @@ html[data-theme=dark] .workshop-overview [data-workshop-filter="Hackathon"]{--wo
 .workshop-overview [data-workshop-filter]:not([data-workshop-filter=""]):hover{border-color:var(--workshop-edge)}
 .workshop-overview [data-workshop-filter]:not([data-workshop-filter=""])[aria-pressed="true"]{background:linear-gradient(160deg,var(--surface),var(--workshop-tint));border-color:var(--workshop-edge);box-shadow:inset 0 0 0 1px var(--workshop-edge)}
 @media(max-width:640px){.workshop-overview{grid-template-columns:repeat(2,minmax(0,1fr))}.workshop-overview [data-workshop-filter=""]{grid-column:1/-1}}
+
+/* Illustrated section heroes — self-contained vector art, no image downloads. */
+.page-head.illustrated-page-head{--hero-art-width:clamp(190px,29%,350px);min-height:210px;padding-right:calc(var(--hero-art-width) + clamp(28px,5vw,62px));}
+.page-head.illustrated-page-head>h1{position:relative;max-width:100%;overflow-wrap:break-word;text-wrap:balance}
+.page-head.illustrated-page-head>p{position:relative}
+.page-head.illustrated-page-head>.profile-links{position:relative;flex-wrap:wrap}
+.page-head.illustrated-page-head:after{opacity:.055}
+.page-hero-art{position:absolute;z-index:-1;right:clamp(10px,2vw,28px);top:50%;transform:translateY(-50%);width:var(--hero-art-width);color:var(--creative-page-tone);pointer-events:none;user-select:none}
+.page-hero-art svg{display:block;width:100%;height:auto;overflow:visible}
+.hero-art-card{fill:var(--surface);stroke:currentColor;stroke-width:1.65;stroke-opacity:.83;stroke-linejoin:round}
+.hero-art-line{fill:none;stroke:currentColor;stroke-width:1.7;stroke-opacity:.6;stroke-linecap:round;stroke-linejoin:round}
+.hero-art-accent{fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.hero-art-orbit{fill:none;stroke:currentColor;stroke-opacity:.13;stroke-width:1.1;stroke-dasharray:3 6}
+.hero-art-orbit-inner{stroke-opacity:.08}
+.hero-art-route{fill:none;stroke:currentColor;stroke-opacity:.40;stroke-width:1.5;stroke-dasharray:5 7;stroke-linecap:round}
+.hero-art-dot,.hero-art-spark{fill:currentColor}
+.hero-art-spark{opacity:.5}
+body[data-page="/certification/"] .illustrated-page-head,body[data-page="/workshops/"] .illustrated-page-head,body[data-page="/conference-participation/"] .illustrated-page-head{--hero-art-width:clamp(165px,25%,295px)}
+/* Respect the same global System / On / Off control used throughout the website. */
+html[data-motion-effective="on"] .hero-art-float{animation:page-art-float 5.2s ease-in-out infinite}
+html[data-motion-effective="on"] .hero-art-delay{animation-delay:-2.1s;animation-duration:6.2s}
+html[data-motion-effective="on"] .hero-art-route{animation:page-art-route 5s linear infinite}
+html[data-motion-effective="on"] .hero-art-spark{animation:page-art-spark 3.6s ease-in-out infinite}
+html[data-motion-effective="on"] .hero-art-spark:nth-of-type(even){animation-delay:-1.7s}
+@keyframes page-art-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes page-art-route{to{stroke-dashoffset:-48}}
+@keyframes page-art-spark{0%,100%{opacity:.35}50%{opacity:.9}}
+/* Existing portrait and 404 avatar remain the primary illustrations. */
+.about-profile .about-photo,.not-found-illustration{position:relative;isolation:isolate}
+.about-profile .about-photo::before,.not-found-illustration::before{content:"";position:absolute;z-index:-1;inset:-10px;border-radius:inherit;border:1px dashed var(--creative-page-tone);opacity:.45;pointer-events:none}
+html[data-motion-effective="on"] .about-profile .about-photo::before,html[data-motion-effective="on"] .not-found-illustration::before{animation:page-art-frame 4.5s ease-in-out infinite}
+@keyframes page-art-frame{0%,100%{transform:scale(1);opacity:.3}50%{transform:scale(1.035);opacity:.7}}
+/* The art gets its own compact row on narrow screens; never overlap text. */
+@media(max-width:900px) and (min-width:701px){.page-head.illustrated-page-head{--hero-art-width:clamp(150px,25%,230px);padding-right:calc(var(--hero-art-width) + 35px)}body[data-page="/certification/"] .illustrated-page-head,body[data-page="/workshops/"] .illustrated-page-head,body[data-page="/conference-participation/"] .illustrated-page-head{--hero-art-width:clamp(130px,22%,210px)}}
+@media(max-width:700px){.page-head.illustrated-page-head,body[data-page="/certification/"] .illustrated-page-head,body[data-page="/workshops/"] .illustrated-page-head,body[data-page="/conference-participation/"] .illustrated-page-head{--hero-art-width:clamp(160px,48%,225px);min-height:0;padding:24px 22px calc(28px + var(--hero-art-width) * .56)}.page-head.illustrated-page-head .page-hero-art{top:auto;bottom:10px;right:50%;transform:translateX(50%)}.page-head.illustrated-page-head>h1{font-size:clamp(1.85rem,7vw,2.65rem);text-wrap:initial}.page-head.illustrated-page-head>p{max-width:none}.page-head.illustrated-page-head:after{inset:35% 0 0}}
+@media(max-width:360px){.page-head.illustrated-page-head,body[data-page="/certification/"] .illustrated-page-head,body[data-page="/workshops/"] .illustrated-page-head,body[data-page="/conference-participation/"] .illustrated-page-head{--hero-art-width:154px;padding-left:16px;padding-right:16px}}

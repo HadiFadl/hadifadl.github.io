@@ -231,7 +231,7 @@ html[data-theme=dark] .service-overview [data-publication-type="Other"]{--card-t
 }
 
 /* Book contributions: keep the same card surfaces and responsive fact-card layout. */
-.portfolio-stats.portfolio-stats-with-books{grid-template-columns:repeat(5,minmax(0,1fr)) minmax(226px,1.25fr)}
+.portfolio-stats.portfolio-stats-with-books{grid-template-columns:repeat(5,minmax(0,1fr)) minmax(0,.95fr)}
 .portfolio-stats>a.stat-books{--card-tone:#69449a;--card-edge:#bca6da}
 html[data-theme=dark] .portfolio-stats>a.stat-books{--card-tone:#d6bdfc;--card-edge:#947ab8}
 .book-contributions{scroll-margin-top:100px;margin-bottom:24px}
@@ -322,3 +322,15 @@ html[data-theme=dark] .portfolio-stats>a.stat-books{--card-tone:#d6bdfc;--card-e
 @media(max-width:900px) and (min-width:701px){.book-contribution-card{grid-template-columns:88px minmax(0,1fr);gap:12px;padding:15px}}
 @media(max-width:420px){.book-contribution-card{grid-template-columns:78px minmax(0,1fr);gap:12px;padding:14px}.book-contribution-body h3{font-size:.96rem}.book-heading-icon{width:40px;height:40px;flex-basis:40px}}
 html:not([data-motion-effective="on"]) .network-node,html:not([data-motion-effective="on"]) .book-contribution-card{transition:none}
+
+/* Compact homepage network flair; personal remembrance belongs on About Me. */
+.portfolio-stats>a.stat-flair{padding:7px;min-width:0}
+.portfolio-stats .stat-flair>.stack-flair-image,.portfolio-stats .stat-flair>.stack-flair-custom{width:180px;max-width:100%}
+.portfolio-stats .stat-flair>.stack-flair-custom{grid-template-columns:32px minmax(0,1fr) 15px;gap:4px;padding:5px}
+.portfolio-stats .stat-flair .stack-flair-avatar{width:32px;height:32px}
+.about-memorial-signature{display:flex;align-items:center;justify-content:center;min-width:0;width:100%;margin:12px auto 0}
+.about-memorial-signature a{display:inline-flex;max-width:100%;border-radius:12px;outline-offset:4px}
+.about-memorial-signature img{display:block;width:244px;max-width:100%;height:auto;border-radius:12px}
+.about-memorial-signature a:hover,.about-memorial-signature a:focus-visible{box-shadow:0 0 0 3px #b7836026}
+html[data-motion-effective="on"] .about-memorial-signature a{transition:transform .22s ease,box-shadow .22s ease}
+html[data-motion-effective="on"] .about-memorial-signature a:hover{transform:translateY(-2px)}

@@ -363,3 +363,9 @@ html[data-motion-effective="on"] .about-profile .about-photo::before,html[data-m
 @media(max-width:900px) and (min-width:701px){.page-head.illustrated-page-head{--hero-art-width:clamp(150px,25%,230px);padding-right:calc(var(--hero-art-width) + 35px)}body[data-page="/certification/"] .illustrated-page-head,body[data-page="/workshops/"] .illustrated-page-head,body[data-page="/conference-participation/"] .illustrated-page-head{--hero-art-width:clamp(130px,22%,210px)}}
 @media(max-width:700px){.page-head.illustrated-page-head,body[data-page="/certification/"] .illustrated-page-head,body[data-page="/workshops/"] .illustrated-page-head,body[data-page="/conference-participation/"] .illustrated-page-head{--hero-art-width:clamp(160px,48%,225px);min-height:0;padding:24px 22px calc(28px + var(--hero-art-width) * .56)}.page-head.illustrated-page-head .page-hero-art{top:auto;bottom:10px;right:50%;transform:translateX(50%)}.page-head.illustrated-page-head>h1{font-size:clamp(1.85rem,7vw,2.65rem);text-wrap:initial}.page-head.illustrated-page-head>p{max-width:none}.page-head.illustrated-page-head:after{inset:35% 0 0}}
 @media(max-width:360px){.page-head.illustrated-page-head,body[data-page="/certification/"] .illustrated-page-head,body[data-page="/workshops/"] .illustrated-page-head,body[data-page="/conference-participation/"] .illustrated-page-head{--hero-art-width:154px;padding-left:16px;padding-right:16px}}
+
+/* Community shortcut: same footprint as the search and theme controls. */
+.nav-tools .munchy-bytes-nav{flex:0 0 35px;min-width:35px;min-height:35px;text-decoration:none}
+.munchy-bytes-nav img{display:block;width:24px;height:24px;object-fit:contain}
+.nav-tools .munchy-bytes-nav:hover,.nav-tools .munchy-bytes-nav:focus-visible{border-color:#de914e;background:#e8923018;box-shadow:0 0 0 2px #e892301a;text-decoration:none}
+@media(max-width:420px){.nav-tools{flex-wrap:nowrap;max-width:100%}.nav-tools .icon-btn{flex-shrink:0}}

@@ -1,6 +1,6 @@
 {
   "author_id": "X-tjT_EAAAAJ",
-  "citations": 154,
+  "citations": 156,
   "h_index": 7,
   "i10_index": 4,
   "profile_entries": 22,
@@ -10,7 +10,7 @@
       "id": "X-tjT_EAAAAJ:zYLM7Y9cAGgC",
       "doi": "10.1145/3603707",
       "title": "Context-aware big data quality assessment: a scoping review",
-      "citations": 59
+      "citations": 61
     },
     {
       "id": "X-tjT_EAAAAJ:ufrVoPGSRksC",
@@ -139,5 +139,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-18T11:17:01.065Z"
+  "updated_at": "2026-12-19T10:45:25.272Z"
 }

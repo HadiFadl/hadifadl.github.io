@@ -1,6 +1,6 @@
 {
   "author_id": "A5022962261",
-  "citations": 149,
+  "citations": 151,
   "h_index": 6,
   "i10_index": 4,
   "profile_entries": 20,
@@ -52,7 +52,7 @@
       "id": "W4408402101",
       "doi": "https://doi.org/10.1109/menacomm62946.2025.10910992",
       "title": "FedDQ: An Intelligent Federated Data Quality Assessment for Wireless Sensors Network",
-      "citations": 3
+      "citations": 4
     },
     {
       "id": "W7140199695",
@@ -76,7 +76,7 @@
       "id": "W7164835262",
       "doi": "https://doi.org/10.48550/arxiv.2606.13692",
       "title": "An Agentic Retrieval Framework for Autonomous Context-Aware Data Quality Assessment",
-      "citations": 1
+      "citations": 2
     },
     {
       "id": "W7171331237",
@@ -127,5 +127,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-18T10:47:37+00:00"
+  "updated_at": "2026-12-19T10:17:36+00:00"
 }

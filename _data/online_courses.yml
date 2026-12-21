@@ -161,8 +161,9 @@
   url: "https://inria.fr"
   logo: "/assets/img/websites/220px-Inr_logo_fr_rouge.png"
   items:
-  - title: "Introduction to a Web of Linked data"
-    url: "https://www.fun-mooc.fr/media/attestations/attestation_suivi_course-v1:inria+41013+self-paced_cd5351f969779cd2fcddfed921426b78.pdf"
+  - title: "Introduction to a Web of Linked Data"
+    url: "/assets/certificate/inria-introduction-to-a-web-of-linked-data.pdf"
+    issued: "June 17, 2020"
     group: "Courses"
 - provider: "Springer Nature Editorial Academy"
   logo: "/assets/img/research-logos/springer-nature.webp"

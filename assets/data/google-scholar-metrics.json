@@ -1,6 +1,6 @@
 {
   "author_id": "X-tjT_EAAAAJ",
-  "citations": 156,
+  "citations": 159,
   "h_index": 7,
   "i10_index": 4,
   "profile_entries": 22,
@@ -10,7 +10,7 @@
       "id": "X-tjT_EAAAAJ:zYLM7Y9cAGgC",
       "doi": "10.1145/3603707",
       "title": "Context-aware big data quality assessment: a scoping review",
-      "citations": 61
+      "citations": 63
     },
     {
       "id": "X-tjT_EAAAAJ:ufrVoPGSRksC",
@@ -85,6 +85,12 @@
       "citations": 2
     },
     {
+      "id": "X-tjT_EAAAAJ:KlAtU1dfN6UC",
+      "doi": "10.2139/ssrn.7159518",
+      "title": "From Machine Learning to Agentic AI: A Systematic Survey of Intelligent Data Quality Assessment",
+      "citations": 1
+    },
+    {
       "id": "X-tjT_EAAAAJ:kNdYIx-mwKoC",
       "doi": "10.2139/ssrn.7159578",
       "title": "A Conceptual Reference Architecture for Closed-Loop Intelligent Data Quality Governance",
@@ -127,17 +133,11 @@
       "citations": 0
     },
     {
-      "id": "X-tjT_EAAAAJ:KlAtU1dfN6UC",
-      "doi": "10.2139/ssrn.7159518",
-      "title": "From Machine Learning to Agentic AI: A Systematic Survey of Intelligent Data Quality Assessment",
-      "citations": 0
-    },
-    {
       "id": "X-tjT_EAAAAJ:Tyk-4Ss8FVUC",
       "doi": null,
       "title": "Data and Information Quality",
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-21T12:57:17.298Z"
+  "updated_at": "2026-12-22T12:41:26.478Z"
 }

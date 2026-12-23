@@ -2,15 +2,15 @@
   "author_id": "90642309",
   "citations": 81,
   "h_index": 5,
-  "i10_index": 2,
-  "profile_entries": 18,
+  "i10_index": 3,
+  "profile_entries": 19,
   "coauthors": 14,
   "works": [
     {
       "id": "20166b1463c0f5eb3e463ddbe48684aa7ca8de00",
       "doi": "10.1145/3603707",
       "title": "Context-aware Big Data Quality Assessment: A Scoping Review",
-      "citations": 40
+      "citations": 41
     },
     {
       "id": "2e7dc81ab664cff8596b357269f376bb3c1f7f6a",
@@ -31,22 +31,28 @@
       "citations": 5
     },
     {
+      "id": "5449ae66f6629fee32002e249c2248631d854082",
+      "doi": "10.2139/ssrn.7318259",
+      "title": "A Benchmark and Evaluation Framework for Autonomous Context-Aware Data Quality Assessment",
+      "citations": 0
+    },
+    {
       "id": "6073a9159ee5cbc9c36fd89153dca2f5a221c840",
       "doi": "10.1109/MENACOMM69507.2026.11532938",
       "title": "Agentic AI for Context-Aware and Autonomous Data Quality Assessment",
-      "citations": 1
+      "citations": 2
     },
     {
       "id": "6cfd55c238c17b2358efbbf7408844d18899010d",
       "doi": "10.48550/arXiv.2606.13692",
       "title": "An Agentic Retrieval Framework for Autonomous Context-Aware Data Quality Assessment",
-      "citations": 0
+      "citations": 1
     },
     {
       "id": "724a583d56c4511e192ca2275dddc5d4b1e8f2ff",
       "doi": "10.1109/MENACOMM69507.2026.11532924",
       "title": "A Retrieval-Augmented Framework for Executable Context-Aware Data Quality Assessment",
-      "citations": 0
+      "citations": 1
     },
     {
       "id": "775fc39728e56334e93854beec2fc9039af98a53",
@@ -58,7 +64,7 @@
       "id": "785a4c486cb4871747d9309aedf0eb28bab42aa8",
       "doi": "10.1504/IJDMMM.2025.150987",
       "title": "Automated big data quality assessment using knowledge graph embeddings",
-      "citations": 2
+      "citations": 3
     },
     {
       "id": "86befd8eca23f3a4d178301a55ee7c504b1efdb1",
@@ -70,7 +76,7 @@
       "id": "9416cf8a2d76805a2e453a3d960d722b37c2001c",
       "doi": "10.1109/IMCET59736.2023.10368231",
       "title": "CTXDQ: An Automated Context-Driven Data Quality Assessment",
-      "citations": 6
+      "citations": 7
     },
     {
       "id": "9d82ff8639976c18316024fbc6839fd13be7f3f6",
@@ -94,7 +100,7 @@
       "id": "c8ab6c9707b49b167ef09d65986196cca3f32dc7",
       "doi": null,
       "title": "RaDEn: A Scalable and Efficient Radiation Data Engineering",
-      "citations": 9
+      "citations": 10
     },
     {
       "id": "d6688dc27feba3065c23862c1c2d00f533d56859",
@@ -115,5 +121,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-21T13:26:17+00:00"
+  "updated_at": "2026-12-23T12:36:10+00:00"
 }

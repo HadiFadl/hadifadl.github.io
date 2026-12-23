@@ -1,6 +1,6 @@
 {
   "author_id": "A5022962261",
-  "citations": 151,
+  "citations": 152,
   "h_index": 6,
   "i10_index": 4,
   "profile_entries": 20,
@@ -28,7 +28,7 @@
       "id": "W4380447145",
       "doi": "https://doi.org/10.1145/3603707",
       "title": "Context-aware Big Data Quality Assessment: A Scoping Review",
-      "citations": 61
+      "citations": 62
     },
     {
       "id": "W4390327853",
@@ -127,5 +127,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-22T12:04:48+00:00"
+  "updated_at": "2026-12-23T11:49:22+00:00"
 }

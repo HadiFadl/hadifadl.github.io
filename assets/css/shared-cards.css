@@ -334,3 +334,11 @@ html:not([data-motion-effective="on"]) .network-node,html:not([data-motion-effec
 .about-memorial-signature a:hover,.about-memorial-signature a:focus-visible{box-shadow:0 0 0 3px #b7836026}
 html[data-motion-effective="on"] .about-memorial-signature a{transition:transform .22s ease,box-shadow .22s ease}
 html[data-motion-effective="on"] .about-memorial-signature a:hover{transform:translateY(-2px)}
+
+/* Quiet memorial gesture: two warm pulses, then rest; never delay the artwork. */
+.about-memorial-signature a{position:relative}
+.about-memorial-signature a::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:0 0 0 3px #b7836040,0 0 14px #b7836033;opacity:0}
+@keyframes about-memorial-halo{0%,42%,58%,100%{opacity:0;transform:scale(1)}20%,78%{opacity:1;transform:scale(1.015)}}
+@keyframes about-memorial-breathe{0%,42%,58%,100%{transform:translateY(0)}20%,78%{transform:translateY(-2px)}}
+html[data-motion-effective="on"] .about-memorial-signature a::after{animation:about-memorial-halo 4.8s ease-in-out .5s 1}
+html[data-motion-effective="on"] .about-memorial-signature img{animation:about-memorial-breathe 4.8s ease-in-out .5s 1}

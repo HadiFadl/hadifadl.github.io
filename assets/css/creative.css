@@ -369,3 +369,9 @@ html[data-motion-effective="on"] .about-profile .about-photo::before,html[data-m
 .munchy-bytes-nav img{display:block;width:24px;height:24px;object-fit:contain}
 .nav-tools .munchy-bytes-nav:hover,.nav-tools .munchy-bytes-nav:focus-visible{border-color:#de914e;background:#e8923018;box-shadow:0 0 0 2px #e892301a;text-decoration:none}
 @media(max-width:420px){.nav-tools{flex-wrap:nowrap;max-width:100%}.nav-tools .icon-btn{flex-shrink:0}}
+
+/* Match the Munchy Bytes memorial button's two finite gestures and halo. */
+@keyframes mb-nav-logo-sway{0%,42%,58%,100%{transform:rotate(0) scale(1)}7%,65%{transform:rotate(-22deg) scale(1.13)}14%,72%{transform:rotate(20deg) scale(1.15)}21%,79%{transform:rotate(-15deg) scale(1.1)}28%,86%{transform:rotate(11deg) scale(1.06)}35%,93%{transform:rotate(-5deg) scale(1.02)}}
+@keyframes mb-nav-logo-halo{0%,42%,58%,100%{box-shadow:0 0 0 0 rgba(193,103,75,0)}10%,68%{box-shadow:0 0 0 3px rgba(193,103,75,.42),0 0 9px rgba(193,103,75,.25)}32%,90%{box-shadow:0 0 0 8px rgba(193,103,75,0),0 0 15px rgba(193,103,75,0)}}
+html[data-motion-effective="on"] .site-header .nav-tools .munchy-bytes-nav{animation:mb-nav-logo-halo 2.6s ease-out .65s 1}
+html[data-motion-effective="on"] .site-header .nav-tools .munchy-bytes-nav>img{transform-origin:50% 78%;animation:mb-nav-logo-sway 2.6s ease-in-out .65s 1}

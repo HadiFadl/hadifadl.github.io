@@ -13,10 +13,10 @@ description: Published technical article series across different blogs.
 {% assign platforms = all_series | map: 'publisher' | uniq %}
 <section id="published-series" class="series-library" aria-label="Published article series">
   <div id="series-catalog">
-    <div class="series-overview" aria-label="Published series at a glance">
-      <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1"/><rect x="11" y="4" width="4" height="16" rx="1"/><path d="m17 5 4 15M5 8h3M5 16h3"/></svg><span><strong>{{ all_series.size }}</strong> Article series</span></div>
-      <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h4M9 12h7m-7 4h7"/></svg><span><strong>{{ article_total }}</strong> Articles</span></div>
-      <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"/></svg><span><strong>{{ platforms.size }}</strong> Publishing platforms</span></div>
+    <div class="learning-stat-grid series-overview" aria-label="Published series at a glance">
+      <div class="learning-stat"><div class="learning-stat-value"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1"/><rect x="11" y="4" width="4" height="16" rx="1"/><path d="m17 5 4 15M5 8h3M5 16h3"/></svg><strong>{{ all_series.size }}</strong></div><span>Article series</span></div>
+      <div class="learning-stat"><div class="learning-stat-value"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h4M9 12h7m-7 4h7"/></svg><strong>{{ article_total }}</strong></div><span>Articles</span></div>
+      <div class="learning-stat"><div class="learning-stat-value"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"/></svg><strong>{{ platforms.size }}</strong></div><span>Publishing platforms</span></div>
     </div>
     <div class="series-toolbar" data-series-controls hidden>
       <div class="series-toolbar-top">
@@ -38,20 +38,19 @@ description: Published technical article series across different blogs.
       </div>
       <p class="series-results-status" data-series-status role="status" aria-live="polite" aria-atomic="true"></p>
     </div>
-    <div class="series-results is-grid" id="series-results">
+    <div class="article-grid series-results is-grid" id="series-results">
       {% for series in all_series %}
-      <article class="series-card" data-series-card="{{ series.id | escape }}" data-topics="{{ series.topics | join: ' ' | escape }}" data-title="{{ series.title | escape }}" data-search-text="{{ series.title | append: ' ' | append: series.description | append: ' ' | append: series.summary | append: ' ' | append: series.publisher | escape }}">
-        <div class="series-card-main">
-          <div class="series-artwork"><img src="{% include thumbnail-url.html image=series.logo size=400 %}" data-original-image="{{ series.logo | relative_url | escape }}" width="112" height="112" alt="" loading="lazy" decoding="async"></div>
-          <div class="series-card-copy">
-            <div class="series-card-meta"><span class="series-publisher"><img src="{{ series.publisher_logo | relative_url | escape }}" alt="" width="18" height="18" loading="lazy">{{ series.publisher | escape }}</span><span class="series-count">{{ series.items.size }} articles</span></div>
-            <h2>{{ series.title | escape }}</h2>
-            <p>{{ series.summary | escape }}</p>
-            <div class="series-tags">{% for tag in series.tags %}<span>{{ tag | escape }}</span>{% endfor %}</div>
-          </div>
+      <article class="entry standard series-card" data-series-card="{{ series.id | escape }}" data-topics="{{ series.topics | join: ' ' | escape }}" data-title="{{ series.title | escape }}" data-search-text="{{ series.title | append: ' ' | append: series.description | append: ' ' | append: series.summary | append: ' ' | append: series.publisher | escape }}">
+        <a class="entry-photo" href="#series-{{ series.id | escape }}" tabindex="-1" aria-hidden="true"><img src="{% include thumbnail-url.html image=series.logo size=400 %}" data-original-image="{{ series.logo | relative_url | escape }}" width="76" height="76" alt="" loading="lazy" decoding="async"></a>
+        <div class="entry-body">
+          <div class="entry-meta"><span class="kind kind-article">{{ series.items.size }} articles</span></div>
+          <h3><a data-series-open="{{ series.id | escape }}" href="#series-{{ series.id | escape }}">{{ series.title | escape }}</a></h3>
+          <p class="source series-publisher"><img src="{{ series.publisher_logo | relative_url | escape }}" alt="" width="18" height="18" loading="lazy">{{ series.publisher | escape }}</p>
+          <p class="excerpt">{{ series.summary | escape }}</p>
+          <div class="entry-actions"><a class="series-open" data-series-open="{{ series.id | escape }}" href="#series-{{ series.id | escape }}" aria-label="Explore {{ series.title | escape }}">Explore series →</a></div>
+          <div class="tags series-tags">{% for tag in series.tags %}<span>{{ tag | escape }}</span>{% endfor %}</div>
+          <div class="series-match-preview" data-series-matches hidden></div>
         </div>
-        <div class="series-match-preview" data-series-matches hidden></div>
-        <div class="series-card-footer"><a class="series-open" data-series-open="{{ series.id | escape }}" href="#series-{{ series.id | escape }}" aria-label="Explore {{ series.title | escape }}">Explore series <span aria-hidden="true">→</span></a></div>
       </article>
       {% endfor %}
     </div>
@@ -67,7 +66,7 @@ description: Published technical article series across different blogs.
           <div class="series-card-meta"><span class="series-publisher"><img src="{{ series.publisher_logo | relative_url | escape }}" alt="" width="18" height="18" loading="lazy">{{ series.publisher | escape }}</span><span class="series-count">{{ series.items.size }} articles</span></div>
           <h2 id="series-title-{{ series.id | escape }}" tabindex="-1">{{ series.title | escape }}</h2>
           <p>{{ series.description | escape }}</p>
-          <div class="series-tags">{% for tag in series.tags %}<span>{{ tag | escape }}</span>{% endfor %}</div>
+          <div class="tags series-tags">{% for tag in series.tags %}<span>{{ tag | escape }}</span>{% endfor %}</div>
         </div>
       </header>
       <div class="series-reading-body">

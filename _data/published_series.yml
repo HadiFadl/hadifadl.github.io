@@ -1,4 +1,12 @@
 - title: "SSIS Bad Habits"
+  id: "ssis-bad-habits"
+  publisher: "MSSQLTips"
+  publisher_logo: "/assets/img/aboutme/mssql_logo.png"
+  topics: ["ssis-etl"]
+  tags: ["SSIS","Performance tuning"]
+  summary: "Common SSIS performance pitfalls, their side effects and practical ways to avoid them."
+  sequential: false
+  related: ["ssis-features-face-to-face","learn-biml"]
   logo: "/assets/img/avatar-smoking.jpg"
   description: "I have been working with SSIS for more than ten years and answering related questions on Stack Overflow for more than five years. During this period, I noted several bad practices that may affect the package performance used by SSIS users. I decided to start writing a series to explain those practices’ side effects and provide valuable resources."
   items:
@@ -15,6 +23,14 @@
   - title: "SSIS Bad Habits: Decreasing SSIS Package Performance"
     url: "https://www.mssqltips.com/sqlservertip/7475/ssis-performance-tuning-design-etl-pipelines/?utm_source=HadiFadlallah"
 - title: "SSIS features face-to-face"
+  id: "ssis-features-face-to-face"
+  publisher: "SQLShack"
+  publisher_logo: "/assets/img/tag-icons/sqlshack.webp"
+  topics: ["ssis-etl"]
+  tags: ["SSIS","Component comparisons"]
+  summary: "Side-by-side comparisons of similar SSIS components, tasks and features."
+  sequential: false
+  related: ["ssis-bad-habits","learn-biml"]
   logo: "/assets/img/avatar-armwrestling.jpg"
   description: "A series that aims to remove any confusion and to illustrate some of the differences between similar features provided by SQL Server Integration Services."
   items:
@@ -55,6 +71,14 @@
   - title: "SSIS term extraction vs. term lookup"
     url: "https://www.sqlshack.com/ssis-term-extraction-vs-term-lookup/"
 - title: "Learn Biml"
+  id: "learn-biml"
+  publisher: "SQLShack"
+  publisher_logo: "/assets/img/tag-icons/sqlshack.webp"
+  topics: ["ssis-etl"]
+  tags: ["Biml","Automation"]
+  summary: "Build and automate business intelligence solutions with Biml, C# and SSIS."
+  sequential: true
+  related: ["ssis-bad-habits","ssis-features-face-to-face"]
   logo: "/assets/img/avatar-biml.jpg"
   description: "An introduction to Business Intelligence Markup Language (BIML)."
   items:
@@ -79,6 +103,14 @@
   - title: "Building SSAS Tabular models using Biml"
     url: "https://www.sqlshack.com/building-ssas-tabular-models-using-biml/"
 - title: "SSIS Hadoop Components"
+  id: "ssis-hadoop-components"
+  publisher: "SQLShack"
+  publisher_logo: "/assets/img/tag-icons/sqlshack.webp"
+  topics: ["ssis-etl","big-data"]
+  tags: ["SSIS","Hadoop"]
+  summary: "Use SQL Server Integration Services to connect to Hadoop, Hive and Pig."
+  sequential: false
+  related: ["hadoop-windows","hadoop-ubuntu"]
   logo: "/assets/img/avatar-elephant.jpg"
   description: "A series that explains the SSIS Hadoop features added in SQL Server 2016."
   items:
@@ -89,6 +121,14 @@
   - title: "Connecting to Apache Hive and Apache Pig using SSIS Hadoop components"
     url: "https://www.sqlshack.com/connecting-to-apache-hive-and-apache-pig-using-ssis-hadoop-components/"
 - title: "Sphinx search engine"
+  id: "sphinx-search-engine"
+  publisher: "SQLShack"
+  publisher_logo: "/assets/img/tag-icons/sqlshack.webp"
+  topics: ["nosql-search"]
+  tags: ["Full-text search","SQL Server"]
+  summary: "Install Sphinx, build full-text indexes and explore its successor, Manticore Search."
+  sequential: false
+  related: ["sql-server-nosql"]
   logo: "/assets/img/avatar-sphinx.jpg"
   description: "A series that explains how to install and use this search engine to create full-text indexes over relational databases (SQL Server)."
   items:
@@ -99,6 +139,14 @@
   - title: "Manticore search: a continuation of the Sphinx search engine"
     url: "https://www.sqlshack.com/manticore-search-a-continuation-of-the-sphinx-search-engine/"
 - title: "Integrating SQL Server with NoSQL databases"
+  id: "sql-server-nosql"
+  publisher: "SQLShack"
+  publisher_logo: "/assets/img/tag-icons/sqlshack.webp"
+  topics: ["nosql-search"]
+  tags: ["SQL Server","NoSQL"]
+  summary: "Connect SQL Server with MongoDB, Neo4j and ArangoDB through practical integration and migration examples."
+  sequential: false
+  related: ["sphinx-search-engine","ssis-hadoop-components"]
   logo: "/assets/img/avatar-avocado.jpg"
   description: "A series that explains different NoSQL database technologies, and how to integrate them with SQL Server databases"
   items:
@@ -113,6 +161,14 @@
   - title: "Migrating SQL Server graph databases to ArangoDB"
     url: "https://www.sqlshack.com/migrating-sql-server-graph-databases-to-arangodb/"
 - title: "Installing Hadoop ecosystem technologies on Windows"
+  id: "hadoop-windows"
+  publisher: "Medium"
+  publisher_logo: "/assets/img/tag-icons/medium.svg"
+  topics: ["big-data"]
+  tags: ["Hadoop","Windows"]
+  summary: "Set up Hadoop, Hive and Pig on Windows, and understand the limitations of this environment."
+  sequential: false
+  related: ["hadoop-ubuntu","ssis-hadoop-components"]
   logo: "/assets/img/avatar-elephant.jpg"
   description: "A series that helps system administrator or data engineers while installing Big Data technologies on Windows operating system"
   items:
@@ -125,6 +181,14 @@
   - title: "Reasons to not install Hadoop on Windows"
     url: "https://medium.com/munchy-bytes/reasons-to-not-install-hadoop-on-windows-5bf22f3f0005"
 - title: "Installing Hadoop ecosystem technologies on Ubuntu"
+  id: "hadoop-ubuntu"
+  publisher: "Medium"
+  publisher_logo: "/assets/img/tag-icons/medium.svg"
+  topics: ["big-data"]
+  tags: ["Hadoop","Ubuntu"]
+  summary: "Set up a multi-node Hadoop cluster and work with Kafka, Flume, Spark and PySpark on Ubuntu."
+  sequential: false
+  related: ["hadoop-windows","ssis-hadoop-components"]
   logo: "/assets/img/avatar-elephant.jpg"
   description: "A series that helps system administrator or data engineers while installing Big Data technologies on Ubuntu operating system"
   items:

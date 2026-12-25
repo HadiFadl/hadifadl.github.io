@@ -1,6 +1,6 @@
 {
   "author_id": "X-tjT_EAAAAJ",
-  "citations": 159,
+  "citations": 160,
   "h_index": 7,
   "i10_index": 4,
   "profile_entries": 22,
@@ -55,6 +55,12 @@
       "citations": 4
     },
     {
+      "id": "X-tjT_EAAAAJ:WF5omc3nYNoC",
+      "doi": "10.1109/menacomm62946.2025.10910992",
+      "title": "FedDQ: An Intelligent Federated Data Quality Assessment for Wireless Sensors Network",
+      "citations": 4
+    },
+    {
       "id": "X-tjT_EAAAAJ:UebtZRa9Y70C",
       "doi": "10.1109/menacomm69507.2026.11532924",
       "title": "A Retrieval-Augmented Framework for Executable Context-Aware Data Quality Assessment",
@@ -64,12 +70,6 @@
       "id": "X-tjT_EAAAAJ:LkGwnXOMwfcC",
       "doi": "10.1016/j.procs.2026.03.101",
       "title": "Next-Generation Multimodal Data Governance in Healthcare: Integrating Blockchain, Quality Assurance, and Semantic Intelligence",
-      "citations": 3
-    },
-    {
-      "id": "X-tjT_EAAAAJ:WF5omc3nYNoC",
-      "doi": "10.1109/menacomm62946.2025.10910992",
-      "title": "FedDQ: An Intelligent Federated Data Quality Assessment for Wireless Sensors Network",
       "citations": 3
     },
     {
@@ -139,5 +139,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-24T12:26:16.954Z"
+  "updated_at": "2026-12-25T12:12:20.596Z"
 }

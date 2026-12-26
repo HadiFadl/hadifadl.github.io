@@ -1,6 +1,6 @@
 {
   "author_id": "A5022962261",
-  "citations": 153,
+  "citations": 157,
   "h_index": 6,
   "i10_index": 4,
   "profile_entries": 20,
@@ -28,13 +28,13 @@
       "id": "W4380447145",
       "doi": "https://doi.org/10.1145/3603707",
       "title": "Context-aware Big Data Quality Assessment: A Scoping Review",
-      "citations": 63
+      "citations": 64
     },
     {
       "id": "W4390327853",
       "doi": "https://doi.org/10.1109/imcet59736.2023.10368231",
       "title": "CTXDQ: An Automated Context-Driven Data Quality Assessment",
-      "citations": 13
+      "citations": 14
     },
     {
       "id": "W4390328031",
@@ -70,7 +70,7 @@
       "id": "W7162550993",
       "doi": "https://doi.org/10.1109/menacomm69507.2026.11532938",
       "title": "Agentic AI for Context-Aware and Autonomous Data Quality Assessment",
-      "citations": 4
+      "citations": 5
     },
     {
       "id": "W7164835262",
@@ -88,7 +88,7 @@
       "id": "W7172417692",
       "doi": "https://doi.org/10.2139/ssrn.7159518",
       "title": "From Machine Learning to Agentic AI: A Systematic Survey of Intelligent Data Quality Assessment",
-      "citations": 1
+      "citations": 2
     },
     {
       "id": "W7172424539",
@@ -127,5 +127,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-25T11:47:38+00:00"
+  "updated_at": "2026-12-26T11:15:36+00:00"
 }

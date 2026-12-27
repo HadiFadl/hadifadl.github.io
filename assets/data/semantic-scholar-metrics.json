@@ -10,7 +10,7 @@
       "id": "20166b1463c0f5eb3e463ddbe48684aa7ca8de00",
       "doi": "10.1145/3603707",
       "title": "Context-aware Big Data Quality Assessment: A Scoping Review",
-      "citations": 42
+      "citations": 43
     },
     {
       "id": "2e7dc81ab664cff8596b357269f376bb3c1f7f6a",
@@ -40,13 +40,13 @@
       "id": "6073a9159ee5cbc9c36fd89153dca2f5a221c840",
       "doi": "10.1109/MENACOMM69507.2026.11532938",
       "title": "Agentic AI for Context-Aware and Autonomous Data Quality Assessment",
-      "citations": 2
+      "citations": 3
     },
     {
       "id": "6cfd55c238c17b2358efbbf7408844d18899010d",
       "doi": "10.48550/arXiv.2606.13692",
       "title": "An Agentic Retrieval Framework for Autonomous Context-Aware Data Quality Assessment",
-      "citations": 1
+      "citations": 2
     },
     {
       "id": "724a583d56c4511e192ca2275dddc5d4b1e8f2ff",
@@ -76,7 +76,7 @@
       "id": "9416cf8a2d76805a2e453a3d960d722b37c2001c",
       "doi": "10.1109/IMCET59736.2023.10368231",
       "title": "CTXDQ: An Automated Context-Driven Data Quality Assessment",
-      "citations": 7
+      "citations": 8
     },
     {
       "id": "9d82ff8639976c18316024fbc6839fd13be7f3f6",
@@ -121,5 +121,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-26T11:52:36+00:00"
+  "updated_at": "2026-12-27T11:58:37+00:00"
 }

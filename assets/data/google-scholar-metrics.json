@@ -1,6 +1,6 @@
 {
   "author_id": "X-tjT_EAAAAJ",
-  "citations": 160,
+  "citations": 163,
   "h_index": 7,
   "i10_index": 4,
   "profile_entries": 22,
@@ -22,7 +22,7 @@
       "id": "X-tjT_EAAAAJ:W7OEmFMy1HYC",
       "doi": "10.1109/imcet59736.2023.10368231",
       "title": "CTXDQ: An automated context-driven data quality assessment",
-      "citations": 13
+      "citations": 14
     },
     {
       "id": "X-tjT_EAAAAJ:u-x6o8ySG0sC",
@@ -52,7 +52,7 @@
       "id": "X-tjT_EAAAAJ:Se3iqnhoufwC",
       "doi": "10.1109/menacomm69507.2026.11532938",
       "title": "Agentic AI for Context-Aware and Autonomous Data Quality Assessment",
-      "citations": 4
+      "citations": 5
     },
     {
       "id": "X-tjT_EAAAAJ:WF5omc3nYNoC",
@@ -79,6 +79,12 @@
       "citations": 2
     },
     {
+      "id": "X-tjT_EAAAAJ:MXK_kJrjxJIC",
+      "doi": "10.48550/arxiv.2606.13692",
+      "title": "An Agentic Retrieval Framework for Autonomous Context-Aware Data Quality Assessment",
+      "citations": 2
+    },
+    {
       "id": "X-tjT_EAAAAJ:3fE2CSJIrl8C",
       "doi": "10.13140/rg.2.2.24319.98721",
       "title": "An Integrated Context-Aware Framework for Data Quality in the Domain of Big Data",
@@ -94,12 +100,6 @@
       "id": "X-tjT_EAAAAJ:kNdYIx-mwKoC",
       "doi": "10.2139/ssrn.7159578",
       "title": "A Conceptual Reference Architecture for Closed-Loop Intelligent Data Quality Governance",
-      "citations": 1
-    },
-    {
-      "id": "X-tjT_EAAAAJ:MXK_kJrjxJIC",
-      "doi": "10.48550/arxiv.2606.13692",
-      "title": "An Agentic Retrieval Framework for Autonomous Context-Aware Data Quality Assessment",
       "citations": 1
     },
     {
@@ -139,5 +139,5 @@
       "citations": 0
     }
   ],
-  "updated_at": "2026-12-27T11:47:17.481Z"
+  "updated_at": "2026-12-28T14:14:34.245Z"
 }

@@ -14,10 +14,21 @@ class SnapshotTests(unittest.TestCase):
 
     def test_counts(self):
         data = semantic.snapshot(self.fixture())
+        self.assertEqual(data["citations"], 12)
+        self.assertEqual(data["author_api_citations"], 12)
         self.assertEqual(data["i10_index"], 1)
         self.assertEqual(data["profile_entries"], 2)
         self.assertEqual(data["works"][1]["citations"], 0)
         self.assertEqual(data["works"][0]["doi"], "10.1234/example")
+
+    def test_citation_discrepancy_uses_complete_paper_total(self):
+        data = self.fixture()
+        for author_count in (8, 20):
+            with self.subTest(author_count=author_count):
+                data["citationCount"] = author_count
+                result = semantic.snapshot(data)
+                self.assertEqual(result["citations"], 12)
+                self.assertEqual(result["author_api_citations"], author_count)
 
     def test_distinct_coauthors(self):
         self.assertEqual(semantic.snapshot(self.fixture())["coauthors"], 2)

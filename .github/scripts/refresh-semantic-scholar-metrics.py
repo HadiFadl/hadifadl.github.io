@@ -47,7 +47,12 @@ def snapshot(data):
             raise ValueError("Invalid DOI")
         works.append({"id": ident, "doi": doi, "title": title,
                       "citations": integer(row["citationCount"])})
-    return {"author_id": AUTHOR, "citations": integer(data["citationCount"]),
+    # The author aggregate may lag behind the publication-level counts.
+    # Sum the complete, deduplicated paper list to match the profile total.
+    author_api_citations = integer(data["citationCount"])
+    citations = sum(w["citations"] for w in works)
+    return {"author_id": AUTHOR, "citations": citations,
+            "author_api_citations": author_api_citations,
             "h_index": integer(data["hIndex"]),
             "i10_index": sum(w["citations"] >= 10 for w in works),
             "profile_entries": count, "coauthors": len(coauthors) if author_lists_available else None,
@@ -67,6 +72,9 @@ def main():
         temp = DEST.with_suffix(".tmp")
         temp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         temp.replace(DEST)
+        if data["author_api_citations"] != data["citations"]:
+            print(f"Semantic Scholar citation discrepancy: author API={data['author_api_citations']}, "
+                  f"paper total={data['citations']}; using paper total.")
         print(f"Semantic Scholar snapshot refreshed: {data['profile_entries']} indexed records, {data['citations']} citations.")
     except urllib.error.HTTPError as exc:
         print(f"Semantic Scholar request failed (HTTP {exc.code}); keeping previous snapshot.", file=sys.stderr)
